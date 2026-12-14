@@ -1,18 +1,32 @@
 {
  "pinned": 200,
- "generated_at": "2026-12-12T04:16Z",
+ "generated_at": "2026-12-14T19:13Z",
  "scanned": 1000,
  "found": 369,
  "listed": 200,
  "median": 60.0,
- "passing": 49,
+ "passing": 48,
  "method": "Top public non-archived repositories by stars from the GitHub search API. Root AGENTS.md on the default branch, fetched at the pinned commit. Symlinks are followed. Scored with scripts/check_agents.py.",
  "repos": [
   {
+   "repo": "deepseek-ai/deepseek-harness",
+   "stars": 295005,
+   "description": "DeepSeek Harness: Everything is a Plugin.",
+   "sha": "5cbf6b8d614020bb10f4c1343b0f26c61a40767f",
+   "branch": "master",
+   "score": 95,
+   "lines": 129,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading"
+   ],
+   "stale": []
+  },
+  {
    "repo": "infiniflow/ragflow",
-   "stars": 95458,
+   "stars": 95541,
    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-   "sha": "fd3ad51bc307a177ad13fe66a9a89d2f899e353d",
+   "sha": "d10fbff9754966daf296fd71c7faeb3e7fcadee0",
    "branch": "main",
    "score": 95,
    "lines": 173,
@@ -28,9 +42,9 @@
   },
   {
    "repo": "tw93/Mole",
-   "stars": 77877,
+   "stars": 78129,
    "description": "\ud83d\udc39 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-   "sha": "a9fe903e9326037b74f69241251091418903ca56",
+   "sha": "48482cbd13727ce19fbf38b6887b4379cf684164",
    "branch": "main",
    "score": 95,
    "lines": 155,
@@ -38,31 +52,13 @@
    "missing": [
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 3: `CLAUDE.md` was not found in the repo",
-    "line 129: `WORKLOG.md` was not found in the repo"
-   ]
-  },
-  {
-   "repo": "deepseek-ai/deepseek-harness",
-   "stars": 293634,
-   "description": "DeepSeek Harness: Everything is a Plugin.",
-   "sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90",
-   "branch": "master",
-   "score": 90,
-   "lines": 192,
-   "symlink_to": null,
-   "missing": [
-    "no scope line or scope heading",
-    "long: 192 lines (over 180 misses the length points)"
-   ],
    "stale": []
   },
   {
    "repo": "microsoft/PowerToys",
-   "stars": 142120,
+   "stars": 142253,
    "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-   "sha": "13ce65c1e76bf32f82c92095f1dbbade47567526",
+   "sha": "1fe15a521dbab7b16b93fe40a1d055268b9f31c0",
    "branch": "main",
    "score": 90,
    "lines": 198,
@@ -75,7 +71,7 @@
   },
   {
    "repo": "ruvnet/RuView",
-   "stars": 107070,
+   "stars": 107390,
    "description": "\u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection \u2014 all without a sin",
    "sha": "ac573401e290f894bae13bf01d4b7cbda71b5995",
    "branch": "main",
@@ -89,10 +85,25 @@
    "stale": []
   },
   {
+   "repo": "ChrisTitusTech/winutil",
+   "stars": 67759,
+   "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
+   "sha": "7a08b9683b053f75883619d59b4a65645e7b6284",
+   "branch": "main",
+   "score": 90,
+   "lines": 193,
+   "symlink_to": null,
+   "missing": [
+    "no scope line or scope heading",
+    "long: 193 lines (over 180 misses the length points)"
+   ],
+   "stale": []
+  },
+  {
    "repo": "2dust/v2rayNG",
-   "stars": 67569,
+   "stars": 67724,
    "description": "A V2Ray client for Android, support Xray core and v2fly core",
-   "sha": "ea08ab06671a72de70b3c915d512e7ff06de1f44",
+   "sha": "acffdd53f168905607303ba848f05f56648f1307",
    "branch": "master",
    "score": 90,
    "lines": 188,
@@ -106,25 +117,10 @@
    ]
   },
   {
-   "repo": "ChrisTitusTech/winutil",
-   "stars": 67567,
-   "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
-   "sha": "763bf3ac3984ff73f72dea562544ffd871cbc746",
-   "branch": "main",
-   "score": 90,
-   "lines": 193,
-   "symlink_to": null,
-   "missing": [
-    "no scope line or scope heading",
-    "long: 193 lines (over 180 misses the length points)"
-   ],
-   "stale": []
-  },
-  {
    "repo": "usememos/memos",
-   "stars": 65045,
+   "stars": 65084,
    "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays you",
-   "sha": "078258001899b672b46499c14fcf47e4f353f2a2",
+   "sha": "390e815dc6ea0ecb0eb592aa28775fc61056e100",
    "branch": "main",
    "score": 90,
    "lines": 192,
@@ -133,14 +129,11 @@
     "no scope line or scope heading",
     "long: 192 lines (over 180 misses the length points)"
    ],
-   "stale": [
-    "line 31: `BRAND.md` was not found in the repo",
-    "line 138: `custom-components.md` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "herdrdev/herdr",
-   "stars": 55234,
+   "stars": 55472,
    "description": "the runtime your coding agents live on",
    "sha": "fc0f99a5c54e40e60270c4f91c20ebaef03bb924",
    "branch": "master",
@@ -156,9 +149,9 @@
   },
   {
    "repo": "NousResearch/hermes-agent",
-   "stars": 270755,
+   "stars": 272181,
    "description": "The agent that grows with you",
-   "sha": "757397ca53b5e07b14cee32868bbf7bd0ad849e9",
+   "sha": "9a8f5e4f4c97d445bf555fec11b80fecbc801f0b",
    "branch": "main",
    "score": 80,
    "lines": 171,
@@ -174,9 +167,9 @@
   },
   {
    "repo": "ultraworkers/claw-code",
-   "stars": 194621,
+   "stars": 194488,
    "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex \u2014 developed and maintained with no human intervention.",
-   "sha": "f16061c53f35ba4f84868a9e7f1f4c2ada6583e8",
+   "sha": "f52aebb5c26738edb32bb5f55d7fbbb0010dcc66",
    "branch": "main",
    "score": 80,
    "lines": 92,
@@ -191,61 +184,61 @@
   },
   {
    "repo": "langchain-ai/langchain",
-   "stars": 150675,
+   "stars": 150797,
    "description": "The agent engineering platform.",
-   "sha": "f2904444fb3cb8fed68116f858ccfff21c9f152f",
+   "sha": "5273feafcef3bb996aedbd1ba518778817c3e542",
    "branch": "master",
    "score": 80,
-   "lines": 390,
+   "lines": 376,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 390 lines (agents will skim or truncate it)"
+    "too long: 376 lines (agents will skim or truncate it)"
    ],
    "stale": []
   },
   {
    "repo": "vercel/next.js",
-   "stars": 143997,
+   "stars": 144022,
    "description": "The React Framework",
-   "sha": "2b11162c804dbff92b5b9e8314ff9de3a3994258",
+   "sha": "5de43cc0db275f11c57d0e154ae3ebd6f350c94f",
    "branch": "canary",
    "score": 80,
-   "lines": 533,
+   "lines": 537,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 533 lines (agents will skim or truncate it)"
+    "too long: 537 lines (agents will skim or truncate it)"
    ],
    "stale": [
     "line 50: `turbopack/crates/README.md` was not found in the repo",
-    "line 263: `vercel/next.js` was not found in the repo",
-    "line 333: `.husky/post-checkout` was not found in the repo",
-    "line 506: `packages/next-swc/native` was not found in the repo",
-    "line 529: `docs/README.md` was not found in the repo",
-    "line 531: `crates/turborepo-cli/src/cli/agent_guidance.rs` was not found in the repo"
+    "line 264: `vercel/next.js` was not found in the repo",
+    "line 334: `.husky/post-checkout` was not found in the repo",
+    "line 510: `packages/next-swc/native` was not found in the repo",
+    "line 533: `docs/README.md` was not found in the repo",
+    "line 535: `crates/turborepo-cli/src/cli/agent_guidance.rs` was not found in the repo"
    ]
   },
   {
    "repo": "ggml-org/llama.cpp",
-   "stars": 138857,
+   "stars": 139254,
    "description": "LLM inference in C/C++",
-   "sha": "a48159cd9903ccaaa585f393ec086a0a921d89b5",
+   "sha": "db5c8a04f6c143eab10a606a52c8ed47a45b74de",
    "branch": "master",
    "score": 80,
-   "lines": 250,
+   "lines": 259,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 250 lines (agents will skim or truncate it)"
+    "too long: 259 lines (agents will skim or truncate it)"
    ],
    "stale": []
   },
   {
    "repo": "pbakaus/impeccable",
-   "stars": 125504,
+   "stars": 126505,
    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "sha": "b1f13fb119aae2a19c84545bc2f57d71c6cd2a20",
+   "sha": "18e651c0df336f40b6950aac4f59471803ee5161",
    "branch": "main",
    "score": 80,
    "lines": 117,
@@ -255,13 +248,12 @@
     "no scope line or scope heading"
    ],
    "stale": [
-    "line 56: `skill/scripts/live-browser` was not found in the repo",
-    "line 105: `AI_PR_NOTICE.txt` was not found in the repo"
+    "line 56: `skill/scripts/live-browser` was not found in the repo"
    ]
   },
   {
    "repo": "microsoft/generative-ai-for-beginners",
-   "stars": 125235,
+   "stars": 125404,
    "description": "21 Lessons, Get Started Building with Generative AI ",
    "sha": "0402ad36af1378cd1d226750e69ae3e5d27d4a36",
    "branch": "main",
@@ -276,9 +268,9 @@
   },
   {
    "repo": "microsoft/TypeScript",
-   "stars": 112063,
+   "stars": 112049,
    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-   "sha": "9cb19ed126c7a88004cb64ef52b2ecbf26f56b42",
+   "sha": "c8be1578c92abc221c94c6e8d9a7a6749a377e11",
    "branch": "main",
    "score": 80,
    "lines": 164,
@@ -291,26 +283,24 @@
   },
   {
    "repo": "microsoft/ML-For-Beginners",
-   "stars": 92748,
+   "stars": 92817,
    "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
-   "sha": "f95d1c7f4b6087d1bd5e6c84e715a00e8dafa57f",
+   "sha": "85988824debace5f01a9fef79f1f5cb9f862f81a",
    "branch": "main",
    "score": 80,
-   "lines": 331,
+   "lines": 141,
    "symlink_to": null,
    "missing": [
-    "no scope line or scope heading",
-    "too long: 331 lines (agents will skim or truncate it)"
+    "no done/verify/validation section",
+    "no scope line or scope heading"
    ],
-   "stale": [
-    "line 207: `.github/workflows/co-op-translator.yml` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "mermaid-js/mermaid",
-   "stars": 91417,
+   "stars": 91450,
    "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
-   "sha": "37aed1afb1cba9288486adfc4e586b4785714bb1",
+   "sha": "e2e06a77f4848819172415fadcc1640fd97d216e",
    "branch": "develop",
    "score": 80,
    "lines": 166,
@@ -323,9 +313,9 @@
   },
   {
    "repo": "microsoft/ai-agents-for-beginners",
-   "stars": 82878,
+   "stars": 83199,
    "description": "18 Lessons to Get Started Building AI Agents",
-   "sha": "50ed8a361f51bbb9cce3cc70814b048e66a4d568",
+   "sha": "645f056ee3d15485211d1a0347d233931f35356b",
    "branch": "main",
    "score": 80,
    "lines": 314,
@@ -338,32 +328,24 @@
   },
   {
    "repo": "netdata/netdata",
-   "stars": 81869,
+   "stars": 81909,
    "description": "Full-stack observability \u00b7 Metrics \u00b7 Logs \u00b7 Traces \u00b7 Flows \u00b7 Topology \u00b7 Infrastructure \u00b7 APM \u00b7 NPM \u00b7 DBM \u00b7 RUM \u00b7 Synthetics \u00b7 Cloud \u00b7 AI SRE",
-   "sha": "a3161efeec271c077a3220bcae3bff854b471da3",
+   "sha": "a6d6426111ee1808af4b83a0b62f7464582804d0",
    "branch": "master",
    "score": 80,
-   "lines": 930,
+   "lines": 127,
    "symlink_to": null,
    "missing": [
-    "fewer than four commands listed",
-    "too long: 930 lines (agents will skim or truncate it)"
+    "no fenced block with commands",
+    "fewer than four commands listed"
    ],
-   "stale": [
-    "line 232: `.agents/sow/q/active` was not found in the repo",
-    "line 275: `.agents/sow/q/current` was not found in the repo",
-    "line 324: `.agents/sow/q/done` was not found in the repo",
-    "line 545: `path.md` was not found in the repo",
-    "line 627: `.agents/sow/specs/README.md` was not found in the repo",
-    "line 802: `ingest.yml` was not found in the repo",
-    "line 844: `src/ai-skills` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "colbymchenry/codegraph",
-   "stars": 80080,
+   "stars": 80191,
    "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, ",
-   "sha": "c0d1192d2d2464d136f3b4b60c8ba8d4c25a3fc9",
+   "sha": "6b9839fe13e62d8ea2836f49dbd043b0ef05b398",
    "branch": "main",
    "score": 80,
    "lines": 309,
@@ -373,16 +355,14 @@
     "too long: 309 lines (agents will skim or truncate it)"
    ],
    "stale": [
-    "line 46: `lib/adapter.js` was not found in the repo",
-    "line 81: `route.ts` was not found in the repo",
-    "line 156: `App.tsx` was not found in the repo"
+    "line 46: `lib/adapter.js` was not found in the repo"
    ]
   },
   {
    "repo": "docling-project/docling",
-   "stars": 71856,
+   "stars": 71960,
    "description": "Get your documents ready for gen AI",
-   "sha": "8020a63ab69d73335a8f2d50ff5a58f24eca3fb4",
+   "sha": "180f9de72daf20f7c5d04a336f8dc7438d3f6910",
    "branch": "main",
    "score": 80,
    "lines": 107,
@@ -410,9 +390,9 @@
   },
   {
    "repo": "coollabsio/coolify",
-   "stars": 68199,
+   "stars": 68304,
    "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack a",
-   "sha": "3d00c4a8e9f1c7c64412f47bf504544a97a142d8",
+   "sha": "0dd856f40e9b132ab09f4f76048aa62f3bef2d6c",
    "branch": "main",
    "score": 80,
    "lines": 630,
@@ -428,7 +408,7 @@
   },
   {
    "repo": "ayghri/i-have-adhd",
-   "stars": 66132,
+   "stars": 66473,
    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
    "sha": "658a9d0ff51e087300d864d8fa3569426337f997",
    "branch": "main",
@@ -445,9 +425,9 @@
   },
   {
    "repo": "marktext/marktext",
-   "stars": 64895,
+   "stars": 64941,
    "description": "\ud83d\udcddA simple and elegant markdown editor, available for Linux, macOS and Windows.",
-   "sha": "95961973c99ecb8ce2a41b6b7b295d7201c6f9b2",
+   "sha": "285d14d72eea79c3f223c48517670ac779bf9edc",
    "branch": "develop",
    "score": 80,
    "lines": 301,
@@ -460,12 +440,12 @@
   },
   {
    "repo": "ultralytics/ultralytics",
-   "stars": 64201,
+   "stars": 64257,
    "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 \u2014 object detection, instance segmentation, semantic segmentation, image classification, pose esti",
-   "sha": "0330288e917017ccb2c4a48a32899ca07edc093d",
+   "sha": "7f12771e555e4aba3baf9d44da5ddfe1b1631e7f",
    "branch": "main",
    "score": 80,
-   "lines": 100,
+   "lines": 89,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
@@ -475,9 +455,9 @@
   },
   {
    "repo": "pathwaycom/pathway",
-   "stars": 61899,
+   "stars": 61878,
    "description": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
-   "sha": "900a1c1b08ef20a0437ee4cab4c1c3cd733c307a",
+   "sha": "895d11dc746c86f30803433a3b40d9ec1b8eb404",
    "branch": "main",
    "score": 80,
    "lines": 523,
@@ -486,13 +466,11 @@
     "no scope line or scope heading",
     "too long: 523 lines (agents will skim or truncate it)"
    ],
-   "stale": [
-    "line 319: `readme.md` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "rclone/rclone",
-   "stars": 61714,
+   "stars": 61762,
    "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azur",
    "sha": "ef60470c51e7256375de14f0cf7276f2b32e230a",
    "branch": "master",
@@ -503,16 +481,13 @@
     "no done/verify/validation section",
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 21: `file_internal_test.go` was not found in the repo",
-    "line 21: `file_feature_test.go` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "MemPalace/mempalace",
-   "stars": 60915,
+   "stars": 60933,
    "description": "The best-benchmarked open-source AI memory system. And it's free.",
-   "sha": "4b446e965a3bcac02bc6416a7b437e486453f2af",
+   "sha": "bcfca4e6cfe6f060912d5cd87ca771d5e7babe7a",
    "branch": "develop",
    "score": 80,
    "lines": 136,
@@ -525,12 +500,12 @@
   },
   {
    "repo": "multica-ai/multica",
-   "stars": 60181,
+   "stars": 60441,
    "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-   "sha": "d6acf71909f4e7c69940141542e98b601f2d87a9",
+   "sha": "ed01369eac1a75de0bf2c033bf6e18b3f9d92acb",
    "branch": "main",
    "score": 80,
-   "lines": 65,
+   "lines": 66,
    "symlink_to": null,
    "missing": [
     "no fenced block with commands",
@@ -542,9 +517,9 @@
   },
   {
    "repo": "aaif-goose/goose",
-   "stars": 57556,
+   "stars": 57656,
    "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
-   "sha": "b87aff279222ebf269f228651120043023c749bf",
+   "sha": "6c4ab23bb97632e3a166c87c98bfd5fdb9c194a8",
    "branch": "main",
    "score": 80,
    "lines": 132,
@@ -554,31 +529,14 @@
     "no scope line or scope heading"
    ],
    "stale": [
-    "line 21: `server.json` was not found in the repo",
     "line 105: `ui/desktop/src/api` was not found in the repo"
    ]
   },
   {
-   "repo": "n8n-io/n8n",
-   "stars": 213891,
-   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ",
-   "sha": "51a1e384065dee75257fb14c660a43f416024f45",
-   "branch": "master",
-   "score": 75,
-   "lines": 546,
-   "symlink_to": null,
-   "missing": [
-    "no scope line or scope heading",
-    "too long: 546 lines (agents will skim or truncate it)",
-    "vague rule: \"best practices\" (line 237)"
-   ],
-   "stale": []
-  },
-  {
    "repo": "avelino/awesome-go",
-   "stars": 199068,
+   "stars": 199583,
    "description": "A curated list of awesome Go frameworks, libraries and software",
-   "sha": "7ab0e53fd037e8c6c03958d4be7072f5324841ef",
+   "sha": "d3d517bf8eb44120c565ccb225db11c3a4163761",
    "branch": "main",
    "score": 75,
    "lines": 54,
@@ -592,9 +550,9 @@
   },
   {
    "repo": "koala73/worldmonitor",
-   "stars": 93032,
+   "stars": 94718,
    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, ",
-   "sha": "36c10a0d98be74f59926a1b213d55b94674d3599",
+   "sha": "054411a6ad21e6dbfe5a396d63abe7ae3acc74f4",
    "branch": "main",
    "score": 75,
    "lines": 125,
@@ -608,9 +566,9 @@
   },
   {
    "repo": "lobehub/lobehub",
-   "stars": 86607,
+   "stars": 86671,
    "description": "\ud83e\udd2f LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better e",
-   "sha": "44d8b620381ebf2cde95c9600171e7866ffdde38",
+   "sha": "6bfec753ecc7484901ae3136185337f3cbbd7f69",
    "branch": "canary",
    "score": 75,
    "lines": 201,
@@ -624,9 +582,9 @@
   },
   {
    "repo": "mvanhorn/last30days-skill",
-   "stars": 83599,
+   "stars": 84414,
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ source",
-   "sha": "3c8e96b510eff2d42de2b87468ea3210670a10b9",
+   "sha": "930df75c30e135cb812d0284cbf1a33d536b7f07",
    "branch": "main",
    "score": 75,
    "lines": 119,
@@ -636,15 +594,13 @@
     "no scope line or scope heading",
     "vague rule: \"best practices\" (line 10)"
    ],
-   "stale": [
-    "line 119: `BETA.md` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "grafana/grafana",
-   "stars": 78530,
+   "stars": 78546,
    "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Promet",
-   "sha": "d7c37f0bb06361a4834cdbdea0fdc27f4cad8cf7",
+   "sha": "f293200029fa95d6a11f2e41be737520e671df44",
    "branch": "main",
    "score": 75,
    "lines": 190,
@@ -658,9 +614,9 @@
   },
   {
    "repo": "coreyhaines31/marketingskills",
-   "stars": 65837,
+   "stars": 66300,
    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-   "sha": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "sha": "913b9028f33948979784d5fe012f604d42eb9b7c",
    "branch": "main",
    "score": 75,
    "lines": 293,
@@ -674,9 +630,9 @@
   },
   {
    "repo": "tw93/Pake",
-   "stars": 64400,
+   "stars": 64453,
    "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
-   "sha": "c71382688cb2559e5ba66ac6bf8c5e27da3ca6f2",
+   "sha": "5bbee0a7ebf4f3cbea5f06ba315efaf87a23e82b",
    "branch": "main",
    "score": 75,
    "lines": 141,
@@ -690,9 +646,9 @@
   },
   {
    "repo": "rustdesk/rustdesk",
-   "stars": 134722,
+   "stars": 135352,
    "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-   "sha": "5a22fc24c1a6ad0112ada72a3c8d899a8bca211c",
+   "sha": "8405eaedbe4d817a3bd7dc1defe109944f9cd64c",
    "branch": "master",
    "score": 70,
    "lines": 248,
@@ -703,16 +659,14 @@
    ],
    "stale": [
     "line 94: `flutter/web/js` was not found in the repo",
-    "line 99: `flutter/web/js/src` was not found in the repo",
-    "line 205: `RustDesk.toml` was not found in the repo",
-    "line 205: `RustDesk2.toml` was not found in the repo"
+    "line 99: `flutter/web/js/src` was not found in the repo"
    ]
   },
   {
    "repo": "paperclipai/paperclip",
-   "stars": 121185,
+   "stars": 121885,
    "description": "The open-source app everyone uses to manage agents at work",
-   "sha": "dcdccc1b058f3ef17916ab54f1f3632b88def9ea",
+   "sha": "f2310483434c548385e897b7ebea182f8ea447cd",
    "branch": "master",
    "score": 70,
    "lines": 222,
@@ -725,9 +679,9 @@
   },
   {
    "repo": "nexu-io/open-design",
-   "stars": 111986,
+   "stars": 112234,
    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, present",
-   "sha": "5898d2fe6b4fe3696dac5b813a52a2ddeabbff45",
+   "sha": "b7b1fc18b5e15c70f8fc50b183a04c4325bcea8b",
    "branch": "main",
    "score": 70,
    "lines": 504,
@@ -740,16 +694,14 @@
     "line 21: `apps/nextjs` was not found in the repo",
     "line 38: `packages/shared` was not found in the repo",
     "line 38: `apps/landing-page` was not found in the repo",
-    "line 122: `media-config.json` was not found in the repo",
-    "line 320: `tools/pr` was not found in the repo",
-    "line 370: `Component.module.css` was not found in the repo"
+    "line 320: `tools/pr` was not found in the repo"
    ]
   },
   {
    "repo": "zed-industries/zed",
-   "stars": 96644,
+   "stars": 96843,
    "description": "Code at the speed of thought \u2013 Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-   "sha": "3eac46f51dbe8de1931d2d6a617278879551c5fd",
+   "sha": "635c316ad0416d98d06e4d6f2262bb8b85fc6e43",
    "branch": "main",
    "score": 70,
    "lines": 186,
@@ -764,9 +716,9 @@
   },
   {
    "repo": "nvm-sh/nvm",
-   "stars": 96317,
+   "stars": 96336,
    "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-   "sha": "94999796b28c6e512e026ea7c030d45fbad337b9",
+   "sha": "2c3c81460220c3164d991cfcd68f130dc85e25e2",
    "branch": "master",
    "score": 70,
    "lines": 471,
@@ -781,9 +733,9 @@
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "stars": 88020,
+   "stars": 88489,
    "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly",
-   "sha": "3f8970ac1b7c2abf40572a1469d86fc28a64eecb",
+   "sha": "51f070815866c31d53b59750bc60e1df2cb54af3",
    "branch": "main",
    "score": 70,
    "lines": 273,
@@ -792,16 +744,13 @@
     "no heading saying what this repo is",
     "too long: 273 lines (agents will skim or truncate it)"
    ],
-   "stale": [
-    "line 32: `story-bank.md` was not found in the repo",
-    "line 50: `MEMORY.md` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "apache/superset",
-   "stars": 75889,
+   "stars": 75921,
    "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
-   "sha": "f7ada19d0d9decea79a6851fc4d177baca4146e3",
+   "sha": "53b8637fdd37466dbf38c34ee1562409b230e053",
    "branch": "master",
    "score": 70,
    "lines": 335,
@@ -816,7 +765,7 @@
   },
   {
    "repo": "thedaviddias/Front-End-Checklist",
-   "stars": 74984,
+   "stars": 75013,
    "description": "\ud83d\uddc2 The essential checklist for modern web development, for humans and AI agents",
    "sha": "4bab469fa87246679a299596e619e730a174e1f9",
    "branch": "main",
@@ -833,9 +782,9 @@
   },
   {
    "repo": "affaan-m/ECC",
-   "stars": 321420,
+   "stars": 322836,
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code",
-   "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+   "sha": "a708b41a936c9aeb073f5cf0baaa4b5ff003f7ad",
    "branch": "main",
    "score": 65,
    "lines": 223,
@@ -849,25 +798,25 @@
   },
   {
    "repo": "anomalyco/opencode",
-   "stars": 232540,
+   "stars": 233055,
    "description": "The open source coding agent.",
-   "sha": "6e3381f210234778d6e0a339b9dc78746cc9bf57",
+   "sha": "4c71b4768e725fbc71c39a58a43428ca2a08b0fe",
    "branch": "dev",
    "score": 65,
-   "lines": 231,
+   "lines": 232,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading",
-    "too long: 231 lines (agents will skim or truncate it)"
+    "too long: 232 lines (agents will skim or truncate it)"
    ],
    "stale": []
   },
   {
    "repo": "f/prompts.chat",
-   "stars": 179866,
+   "stars": 180027,
    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organizat",
-   "sha": "38fd8a9bf209f16a90cfe988a0e1905a2d0cf110",
+   "sha": "0b5fb18b0302d9d49e22eb5b7c9ab071885bf468",
    "branch": "main",
    "score": 65,
    "lines": 268,
@@ -881,9 +830,9 @@
   },
   {
    "repo": "garrytan/gstack",
-   "stars": 143656,
+   "stars": 144015,
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and ot",
-   "sha": "e0a65c4fbc806f1d6a4b44790c52ca7b8d7b6dac",
+   "sha": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
    "branch": "main",
    "score": 65,
    "lines": 278,
@@ -897,7 +846,7 @@
   },
   {
    "repo": "kubernetes/kubernetes",
-   "stars": 128883,
+   "stars": 128900,
    "description": "Production-Grade Container Scheduling and Management",
    "sha": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210",
    "branch": "master",
@@ -913,7 +862,7 @@
   },
   {
    "repo": "JuliusBrussee/caveman",
-   "stars": 126243,
+   "stars": 126742,
    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original reco",
    "sha": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
    "branch": "main",
@@ -926,13 +875,12 @@
     "no scope line or scope heading"
    ],
    "stale": [
-    "line 83: `settings.json` was not found in the repo",
     "line 101: uses `npm`, but the repo is locked with pnpm-lock.yaml (pnpm)"
    ]
   },
   {
    "repo": "browser-use/browser-use",
-   "stars": 123268,
+   "stars": 123462,
    "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
    "sha": "b9e14693e63f32154d30ba1959d7f83ac35800ab",
    "branch": "main",
@@ -948,9 +896,9 @@
   },
   {
    "repo": "mrdoob/three.js",
-   "stars": 120918,
+   "stars": 121170,
    "description": "JavaScript 3D Library.",
-   "sha": "540bf9f0ec6c373477560b5d8dff2c91fae65b63",
+   "sha": "3aa5a9dd62b4f17087edbcc8a60a2477f12662d5",
    "branch": "dev",
    "score": 65,
    "lines": 43,
@@ -964,9 +912,9 @@
   },
   {
    "repo": "supabase/supabase",
-   "stars": 115906,
+   "stars": 115972,
    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-   "sha": "6cf74b7e208c3682e80d6fc0046357675a48177d",
+   "sha": "e9556b7752affe9891c16e0e2671a8045ac4c34f",
    "branch": "master",
    "score": 65,
    "lines": 72,
@@ -982,9 +930,9 @@
   },
   {
    "repo": "localsend/localsend",
-   "stars": 103397,
+   "stars": 103910,
    "description": "An open-source cross-platform alternative to AirDrop",
-   "sha": "6220ad62af652cb72d4cac0b466ef505230877f2",
+   "sha": "c9c3e3fc01fbf96a835838b067a30f51787344bc",
    "branch": "main",
    "score": 65,
    "lines": 144,
@@ -998,9 +946,9 @@
   },
   {
    "repo": "microsoft/playwright",
-   "stars": 102346,
+   "stars": 102509,
    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
-   "sha": "dcbcc870499b8c4f05da35d9a52cc9c930cc5b7a",
+   "sha": "5b2e4316f09a0dd4f2284ada2fbbbdd5eac1efb2",
    "branch": "main",
    "score": 65,
    "lines": 195,
@@ -1014,9 +962,9 @@
   },
   {
    "repo": "mui/material-ui",
-   "stars": 99479,
+   "stars": 99485,
    "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
-   "sha": "0ef25dcbca0fd35483b97f62c66446d4d23619f5",
+   "sha": "18d0d93883e52ef6ce731b00105ef40b811315a2",
    "branch": "master",
    "score": 65,
    "lines": 268,
@@ -1030,9 +978,9 @@
   },
   {
    "repo": "Stirling-Tools/Stirling-PDF",
-   "stars": 98659,
+   "stars": 98840,
    "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
-   "sha": "a3d0ee0447054da8affce1ad995a01cfc5b3a5ec",
+   "sha": "bc6f10b5f00bc3b0d723ad5fa32b8ffbbf8c2a54",
    "branch": "main",
    "score": 65,
    "lines": 563,
@@ -1048,9 +996,9 @@
   },
   {
    "repo": "Ebony-Vinyl/dsh-our-free-model",
-   "stars": 97321,
+   "stars": 98300,
    "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, ",
-   "sha": "62e5037b4e98b7354031a6a3e3d6bc359d9d7d01",
+   "sha": "f1445642d010f7b262e1b6347259a759df068de1",
    "branch": "main",
    "score": 65,
    "lines": 76,
@@ -1060,16 +1008,13 @@
     "fewer than four commands listed",
     "no testing instructions"
    ],
-   "stale": [
-    "line 21: `DELIVERY_PLAN.md` was not found in the repo",
-    "line 21: `REQUIREMENTS.md` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "cheaper-inference/OmniRoute",
-   "stars": 93583,
-   "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware ",
-   "sha": "d2c44510cac2ed7898cdbb4f96417cd80d45d5c0",
+   "stars": 94068,
+   "description": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware ",
+   "sha": "e78369b51c62d2012dd5c6fdb946ad1da474b9c4",
    "branch": "release/v3.8.56",
    "score": 65,
    "lines": 333,
@@ -1079,15 +1024,13 @@
     "no scope line or scope heading",
     "too long: 333 lines (agents will skim or truncate it)"
    ],
-   "stale": [
-    "line 281: `localDb.ts` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "sveltejs/svelte",
-   "stars": 90222,
+   "stars": 90240,
    "description": "web development for the rest of us",
-   "sha": "d404d7ac04e577cb0c2f8acd44a19c685ce8cb82",
+   "sha": "d45ebd9cbd32f35fe87addef609491f4a4857cdf",
    "branch": "main",
    "score": 65,
    "lines": 53,
@@ -1101,9 +1044,9 @@
   },
   {
    "repo": "storytold/photocraft",
-   "stars": 84183,
+   "stars": 84510,
    "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-   "sha": "e62621c5ccad2c8ac4e4df78dd70eb767092e4f7",
+   "sha": "3dfa69e08820bc35a672e5a2cbedf3ee7e8c5b1d",
    "branch": "main",
    "score": 65,
    "lines": 99,
@@ -1117,9 +1060,9 @@
   },
   {
    "repo": "ruvnet/ruflo",
-   "stars": 84133,
+   "stars": 84320,
    "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. ",
-   "sha": "c509778f9c44eae601d848232682de4aa850a4b1",
+   "sha": "9c032d260830b225d9c75e995d664b1a8cdfe625",
    "branch": "main",
    "score": 65,
    "lines": 707,
@@ -1134,45 +1077,24 @@
    ]
   },
   {
-   "repo": "hugohe3/ppt-master",
-   "stars": 84000,
-   "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and table",
-   "sha": "f266a32917550b9adbeff692883c3068f8732c4a",
-   "branch": "main",
-   "score": 65,
-   "lines": 89,
-   "symlink_to": null,
-   "missing": [
-    "no testing instructions",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
    "repo": "rohitg00/ai-engineering-from-scratch",
-   "stars": 83055,
+   "stars": 83243,
    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-   "sha": "01eb60d5c8146f802016a4190e9a1952139eb2d8",
+   "sha": "ac53ac7987889b1889f08c5a34f339c024f314cd",
    "branch": "main",
    "score": 65,
-   "lines": 351,
+   "lines": 359,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading",
-    "too long: 351 lines (agents will skim or truncate it)"
+    "too long: 359 lines (agents will skim or truncate it)"
    ],
-   "stale": [
-    "line 197: `CLAUDE-CERTIFICATION.md` was not found in the repo",
-    "line 212: `INTERVIEW-LEARNING.md` was not found in the repo",
-    "line 286: `lesson-seo.json` was not found in the repo",
-    "line 286: `certification-seo.json` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "caddyserver/caddy",
-   "stars": 80132,
+   "stars": 80193,
    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
    "sha": "23ef0d17ecbf79da414e48e2918886d4d1356d34",
    "branch": "master",
@@ -1188,9 +1110,9 @@
   },
   {
    "repo": "elastic/elasticsearch",
-   "stars": 79489,
+   "stars": 79499,
    "description": "Free and Open Source, Distributed, RESTful Search Engine",
-   "sha": "0b84b8b597c5541d4a761a1ca13af3265b061776",
+   "sha": "deb3d99552f3920e3941d7a3fd77ff049906003e",
    "branch": "main",
    "score": 65,
    "lines": 201,
@@ -1206,9 +1128,9 @@
   },
   {
    "repo": "strapi/strapi",
-   "stars": 73616,
+   "stars": 73629,
    "description": "\ud83d\ude80 Strapi is the leading open-source headless CMS. It\u2019s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
-   "sha": "de396317f65d847a50a6e7770184b67595b582c4",
+   "sha": "384e51578c1bbdaecb128a4281f4ba044b330101",
    "branch": "develop",
    "score": 65,
    "lines": 271,
@@ -1219,31 +1141,30 @@
     "too long: 271 lines (agents will skim or truncate it)"
    ],
    "stale": [
-    "line 64: `packages/core/content-manager/server/src/content-types` was not found in the repo",
-    "line 267: `validate-migration.js` was not found in the repo"
+    "line 63: `packages/core/content-manager/server/src/content-types` was not found in the repo"
    ]
   },
   {
    "repo": "microsoft/AI-For-Beginners",
-   "stars": 71746,
+   "stars": 71837,
    "description": "12 Weeks, 24 Lessons, AI for All!",
-   "sha": "fa365c0942d4822172aec0abcd03d98846a67ede",
+   "sha": "433206068533e1c1e8703b5ddfc3a621f540867c",
    "branch": "main",
    "score": 65,
-   "lines": 312,
+   "lines": 238,
    "symlink_to": null,
    "missing": [
-    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 312 lines (agents will skim or truncate it)"
+    "too long: 238 lines (agents will skim or truncate it)"
    ],
    "stale": []
   },
   {
    "repo": "code-yeongyu/oh-my-openagent",
-   "stars": 71487,
+   "stars": 71518,
    "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
-   "sha": "b51b4a710c2aadc4b6d678a5d4b6ec33b3dfb7a2",
+   "sha": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
    "branch": "dev",
    "score": 65,
    "lines": 471,
@@ -1254,12 +1175,7 @@
     "too long: 471 lines (agents will skim or truncate it)"
    ],
    "stale": [
-    "line 25: `config.toml` was not found in the repo",
-    "line 205: `state.json` was not found in the repo",
     "line 223: `.agents/plugins/marketplace.json` was not found in the repo",
-    "line 325: `helpers.ts` was not found in the repo",
-    "line 454: `file-size-architectural-smell.md` was not found in the repo",
-    "line 454: `typescript-programmer.md` was not found in the repo",
     "line 462: `.cursor/rules` was not found in the repo",
     "line 462: `.github/instructions` was not found in the repo",
     "line 462: `.github/copilot-instructions.md` was not found in the repo"
@@ -1267,7 +1183,7 @@
   },
   {
    "repo": "mem0ai/mem0",
-   "stars": 70373,
+   "stars": 70486,
    "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
    "sha": "50d6f4435b39a94fcc410fc25b45e237849d3bc5",
    "branch": "main",
@@ -1283,7 +1199,7 @@
   },
   {
    "repo": "Nutlope/hallmark",
-   "stars": 69556,
+   "stars": 70267,
    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
    "sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
    "branch": "main",
@@ -1299,9 +1215,9 @@
   },
   {
    "repo": "prometheus/prometheus",
-   "stars": 68445,
+   "stars": 68455,
    "description": "The Prometheus monitoring system and time series database.",
-   "sha": "d1b193ef81573662daefb7d03f52f08eb9f25d11",
+   "sha": "c7aa3888fe32ff20ef13a0c40c3a1e291b2f20fc",
    "branch": "main",
    "score": 65,
    "lines": 176,
@@ -1315,9 +1231,9 @@
   },
   {
    "repo": "warpdotdev/warp",
-   "stars": 66299,
+   "stars": 66321,
    "description": "Warp is an agentic development environment, born out of the terminal.",
-   "sha": "36f2de5563d7282759328cc5babd5f8e97c26e73",
+   "sha": "54f0b85805bb112c7b23693bd81753bc1897d731",
    "branch": "master",
    "score": 65,
    "lines": 252,
@@ -1328,13 +1244,11 @@
     "too long: 252 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 226)"
    ],
-   "stale": [
-    "line 178: `model.lock` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "traefik/traefik",
-   "stars": 66021,
+   "stars": 66049,
    "description": "The Cloud Native Application Proxy",
    "sha": "6b49c6ccf77487cdbf05b3ff225d0b0721797d50",
    "branch": "master",
@@ -1349,26 +1263,10 @@
    "stale": []
   },
   {
-   "repo": "twentyhq/twenty",
-   "stars": 62162,
-   "description": "The open alternative to Salesforce, designed for AI.",
-   "sha": "6479621e9671c10b176d370280b775c7271da445",
-   "branch": "main",
-   "score": 65,
-   "lines": 62,
-   "symlink_to": "CLAUDE.md",
-   "missing": [
-    "no heading saying what this repo is",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": null
-  },
-  {
    "repo": "Niko1221/Strata",
-   "stars": 60811,
+   "stars": 63365,
    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia",
-   "sha": "7db50583baa0cb355bcb156cd51651260c771546",
+   "sha": "53f58154dc32c889d34be7ccd2a0985fc4fa97c7",
    "branch": "main",
    "score": 65,
    "lines": 104,
@@ -1381,10 +1279,26 @@
    "stale": []
   },
   {
+   "repo": "twentyhq/twenty",
+   "stars": 62251,
+   "description": "The open alternative to Salesforce, designed for AI.",
+   "sha": "8f77c52463cdbba53083e5497785623cf61e4853",
+   "branch": "main",
+   "score": 65,
+   "lines": 62,
+   "symlink_to": "CLAUDE.md",
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ],
+   "stale": null
+  },
+  {
    "repo": "router-for-me/CLIProxyAPI",
-   "stars": 60504,
+   "stars": 60665,
    "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing",
-   "sha": "f54522960e1330dbc1f7431bc9c68d0f2ad31972",
+   "sha": "466d4c96b57575601b078317a09e5ee12a142f54",
    "branch": "main",
    "score": 65,
    "lines": 64,
@@ -1401,9 +1315,9 @@
   },
   {
    "repo": "K-Dense-AI/scientific-agent-skills",
-   "stars": 60292,
+   "stars": 60550,
    "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use val",
-   "sha": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
    "branch": "main",
    "score": 65,
    "lines": 380,
@@ -1413,15 +1327,13 @@
     "no scope line or scope heading",
     "too long: 380 lines (agents will skim or truncate it)"
    ],
-   "stale": [
-    "line 32: `mcp.json` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "ultralytics/yolov5",
-   "stars": 58380,
+   "stars": 58381,
    "description": "Ultralytics YOLOv5 in PyTorch for object detection, instance segmentation, classification, training, and export.",
-   "sha": "2e701cb1bb6e2d5d3f2a9bb1cca08588e860b2eb",
+   "sha": "97def9862e929708fa79f680ce9292490de75543",
    "branch": "master",
    "score": 65,
    "lines": 56,
@@ -1435,9 +1347,9 @@
   },
   {
    "repo": "remix-run/react-router",
-   "stars": 56664,
+   "stars": 56669,
    "description": "Declarative routing for React",
-   "sha": "954972db6b9c329b705e49d0f178470383a45cdf",
+   "sha": "aac4c5987ae2ed537d38f1e26279d12b65805595",
    "branch": "main",
    "score": 65,
    "lines": 167,
@@ -1447,15 +1359,13 @@
     "no done/verify/validation section",
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 93: `settings.profile.tsx` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "vercel-labs/agent-browser",
-   "stars": 56132,
+   "stars": 56271,
    "description": "Browser automation CLI for AI agents",
-   "sha": "ba0a27f66c7a6e592a80c537e40495503f1880c9",
+   "sha": "d0f06133e8e30f699c6ac7d435e4dd04c899beea",
    "branch": "main",
    "score": 65,
    "lines": 170,
@@ -1465,30 +1375,11 @@
     "no done/verify/validation section",
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 45: `SessionTree.tsx` was not found in the repo"
-   ]
-  },
-  {
-   "repo": "openclaw/openclaw",
-   "stars": 396024,
-   "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-   "sha": "a1c92cb60d02f00e6f289ee705374a17187ec722",
-   "branch": "main",
-   "score": 60,
-   "lines": 130,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no scope line or scope heading"
-   ],
-   "stale": null
+   "stale": []
   },
   {
    "repo": "obra/superpowers",
-   "stars": 336507,
+   "stars": 337779,
    "description": "An agentic skills framework & software development methodology that works.",
    "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "branch": "main",
@@ -1505,7 +1396,7 @@
   },
   {
    "repo": "TheAlgorithms/Python",
-   "stars": 226764,
+   "stars": 226809,
    "description": "All Algorithms implemented in Python",
    "sha": "9059f70e80e3be3c987b9e7c20d63f5053b0d440",
    "branch": "master",
@@ -1518,15 +1409,13 @@
     "no done/verify/validation section",
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 41: `requirements.txt` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "ohmyzsh/ohmyzsh",
-   "stars": 191172,
+   "stars": 191205,
    "description": "\ud83d\ude43 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git,",
-   "sha": "8e3f188f0163b652e8c899bc47aae5ba66cfce45",
+   "sha": "119916dfc2629d3878b9b7ab33282249ac1856e1",
    "branch": "master",
    "score": 60,
    "lines": 34,
@@ -1541,7 +1430,7 @@
   },
   {
    "repo": "Significant-Gravitas/AutoGPT",
-   "stars": 188465,
+   "stars": 188511,
    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own inf",
    "sha": "985cf6eeb973637f7b77c41e94830c247014b891",
    "branch": "master",
@@ -1554,13 +1443,11 @@
     "no done/verify/validation section",
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 106: `agent.json` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "langflow-ai/langflow",
-   "stars": 157250,
+   "stars": 157278,
    "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
    "sha": "cd11f71272941a78ba40f7139026988d90a47eaf",
    "branch": "main",
@@ -1580,7 +1467,7 @@
   },
   {
    "repo": "yangshun/tech-interview-handbook",
-   "stars": 143932,
+   "stars": 143955,
    "description": "Curated coding interview preparation materials for busy software engineers",
    "sha": "e1d28e8886c0b6ff3e50da991ce0e895134ddc59",
    "branch": "main",
@@ -1597,9 +1484,9 @@
   },
   {
    "repo": "react/react-native",
-   "stars": 127098,
+   "stars": 127120,
    "description": "A framework for building native applications using React",
-   "sha": "8b1684f4f16634ed538323d4a22bbf3d48eee857",
+   "sha": "29bc5eae94a3263f43e280c468e934ce8d40c91d",
    "branch": "main",
    "score": 60,
    "lines": 97,
@@ -1614,7 +1501,7 @@
   },
   {
    "repo": "addyosmani/agent-skills",
-   "stars": 124242,
+   "stars": 124739,
    "description": "Production-grade engineering skills for AI coding agents.",
    "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
    "branch": "main",
@@ -1631,9 +1518,9 @@
   },
   {
    "repo": "vllm-project/vllm",
-   "stars": 98692,
+   "stars": 98878,
    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-   "sha": "f5f31fa185807b8d4d1c323e0dac5e8f6bdc299e",
+   "sha": "5ebc2038b252942fcd2a7c50f688deedf48dea31",
    "branch": "main",
    "score": 60,
    "lines": 67,
@@ -1648,7 +1535,7 @@
   },
   {
    "repo": "microsoft/Web-Dev-For-Beginners",
-   "stars": 97309,
+   "stars": 97332,
    "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
    "sha": "7e700814d51ec0ad2fad6e17283db404c1130733",
    "branch": "main",
@@ -1665,9 +1552,9 @@
   },
   {
    "repo": "OpenHands/OpenHands",
-   "stars": 95384,
+   "stars": 95547,
    "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
-   "sha": "cbd7cddeade81faf9e16058eb8bdb6f0279cc187",
+   "sha": "ac6aaa08b3795f7bcbf6342fe9fa2f5f7a5ec553",
    "branch": "main",
    "score": 60,
    "lines": 136,
@@ -1681,25 +1568,8 @@
    "stale": []
   },
   {
-   "repo": "home-assistant/core",
-   "stars": 92816,
-   "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
-   "sha": "3ca27646d32954a7e31c490ecd71a5b817aff29e",
-   "branch": "dev",
-   "score": 60,
-   "lines": 81,
-   "symlink_to": null,
-   "missing": [
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
    "repo": "modelcontextprotocol/servers",
-   "stars": 92775,
+   "stars": 92867,
    "description": "Model Context Protocol Reference Servers",
    "sha": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
    "branch": "main",
@@ -1717,10 +1587,27 @@
    ]
   },
   {
+   "repo": "home-assistant/core",
+   "stars": 92860,
+   "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+   "sha": "3c7ba817d7a7439c4f8e299aa23ee8b3945ac29c",
+   "branch": "dev",
+   "score": 60,
+   "lines": 83,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ],
+   "stale": []
+  },
+  {
    "repo": "protocolbuffers/protobuf",
-   "stars": 72223,
+   "stars": 72226,
    "description": "Protocol Buffers - Google's data interchange format",
-   "sha": "1fac2d32e3a90300ec59c4e55b2d12f9bda2f127",
+   "sha": "a97ef5618e399db962d9504693ed969030e65a22",
    "branch": "main",
    "score": 60,
    "lines": 160,
@@ -1735,7 +1622,7 @@
   },
   {
    "repo": "apache/echarts",
-   "stars": 67929,
+   "stars": 67946,
    "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
    "sha": "0be78660a549db06a1539282430509ba92ab8dfe",
    "branch": "master",
@@ -1754,9 +1641,9 @@
   },
   {
    "repo": "ChromeDevTools/chrome-devtools-mcp",
-   "stars": 63434,
+   "stars": 63627,
    "description": "Chrome DevTools for coding agents",
-   "sha": "09ccf1c00bcbe3fa8d4d89fd1313c6cca69bc0e9",
+   "sha": "111def7863257b7a41e67f84f6a59dbb005f639a",
    "branch": "main",
    "score": 60,
    "lines": 152,
@@ -1768,17 +1655,14 @@
     "no scope line or scope heading"
    ],
    "stale": [
-    "line 22: `PRESUBMIT.py` was not found in the repo",
-    "line 47: `browser.js` was not found in the repo",
-    "line 52: runs `McpContext.js`, which was not found in the repo",
-    "line 53: `eslint.config.mjs` was not found in the repo"
+    "line 52: runs `McpContext.js`, which was not found in the repo"
    ]
   },
   {
    "repo": "penpot/penpot",
-   "stars": 63411,
+   "stars": 63471,
    "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
-   "sha": "31c139b49f349699cb838968c8504f0f6813a360",
+   "sha": "1e4ee553129f09ca604859244bece37bbb647d6d",
    "branch": "develop",
    "score": 60,
    "lines": 103,
@@ -1793,7 +1677,7 @@
   },
   {
    "repo": "pi-hole/pi-hole",
-   "stars": 62685,
+   "stars": 62735,
    "description": "A black hole for Internet advertisements",
    "sha": "f7c0220e63e753c664a1ec08d42d6b647b86005d",
    "branch": "master",
@@ -1810,9 +1694,9 @@
   },
   {
    "repo": "alibaba/open-code-review",
-   "stars": 59264,
+   "stars": 59416,
    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis",
-   "sha": "d924178d2637413fbf924d138922a59a778c2c5a",
+   "sha": "868682e1f1e2203a330e5f1b1ea10741ecfec850",
    "branch": "main",
    "score": 60,
    "lines": 72,
@@ -1827,9 +1711,9 @@
   },
   {
    "repo": "rails/rails",
-   "stars": 59066,
+   "stars": 59068,
    "description": "Ruby on Rails",
-   "sha": "2f43647cb57f2101b269b235041929c7176635ea",
+   "sha": "4c82917a1c498b5c8d4538b4a73d0441107eed3b",
    "branch": "main",
    "score": 60,
    "lines": 200,
@@ -1846,7 +1730,7 @@
   },
   {
    "repo": "FuelLabs/fuel-core",
-   "stars": 56713,
+   "stars": 56711,
    "description": "Rust full node implementation of the Fuel v2 protocol.",
    "sha": "e8288c121da2ada2210ded38a3aeec2c979ab108",
    "branch": "master",
@@ -1859,15 +1743,13 @@
     "no testing instructions",
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 42: `CONTEXT.md` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "bmad-code-org/BMAD-METHOD",
-   "stars": 56557,
+   "stars": 56688,
    "description": "Breakthrough Method for Agile Ai Driven Development",
-   "sha": "5b9138e610fb5f9d16e302b4be3f5f031f440864",
+   "sha": "466d3822ba28eeff215d08a52500b2aa4df06cf3",
    "branch": "main",
    "score": 60,
    "lines": 42,
@@ -1882,9 +1764,9 @@
   },
   {
    "repo": "CherryHQ/cherry-studio",
-   "stars": 54345,
+   "stars": 54424,
    "description": "Your AI workspace for models, agents, and productivity.",
-   "sha": "0f984161b26d8fe661e810a6421f29dfd975d31b",
+   "sha": "b16ccf0464fc91565ba7b3a90f1373bbb000c4b6",
    "branch": "main",
    "score": 60,
    "lines": 71,
@@ -1899,9 +1781,9 @@
   },
   {
    "repo": "mozilla/pdf.js",
-   "stars": 54278,
+   "stars": 54289,
    "description": "PDF Reader in JavaScript",
-   "sha": "d7e0eed1287350acd99860c6c01277102750757a",
+   "sha": "9c6a8476a30115733b887ae7b4ba5b7d0bdd6f40",
    "branch": "master",
    "score": 60,
    "lines": 204,
@@ -1913,17 +1795,15 @@
     "long: 204 lines (over 180 misses the length points)"
    ],
    "stale": [
-    "line 80: `font.js` was not found in the repo",
-    "line 113: `pdf_sidebar.js` was not found in the repo",
     "line 118: `web/viewer.mjs` was not found in the repo",
     "line 180: `test/ref` was not found in the repo"
    ]
   },
   {
    "repo": "huggingface/transformers",
-   "stars": 169732,
+   "stars": 169815,
    "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, f",
-   "sha": "228fb4590c2bb124b01671631881fe1e2b120884",
+   "sha": "0f49b1993d31c9fa375b8d224783ac0ed821e182",
    "branch": "main",
    "score": 55,
    "lines": 48,
@@ -1939,9 +1819,9 @@
   },
   {
    "repo": "pingdotgg/t3code",
-   "stars": 97237,
+   "stars": 100417,
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "sha": "3cc5aa270d81899ec1b9820df9de7791886d0f6f",
+   "sha": "e7db19382281c708eda98c300fc618bb0ddb9fbe",
    "branch": "main",
    "score": 55,
    "lines": 157,
@@ -1957,9 +1837,9 @@
   },
   {
    "repo": "jesseduffield/lazygit",
-   "stars": 84468,
+   "stars": 84507,
    "description": "simple terminal UI for git commands",
-   "sha": "aa9d893321abbbbd5ef1d99ed748b4d42c3345ad",
+   "sha": "1b9b9c4289f1dc62db863c7ebb3914a5e5cc4bc6",
    "branch": "master",
    "score": 55,
    "lines": 274,
@@ -1973,9 +1853,9 @@
   },
   {
    "repo": "usestrix/strix",
-   "stars": 80079,
+   "stars": 80431,
    "description": "Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
-   "sha": "0ac7e0ee646a00a29edbd771ef265141e39dc207",
+   "sha": "394a652971850271bb838fd6e3976199bc7415ef",
    "branch": "main",
    "score": 55,
    "lines": 69,
@@ -1986,17 +1866,13 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 36: `run.json` was not found in the repo",
-    "line 37: `penetration_test_report.md` was not found in the repo",
-    "line 37: `vulnerabilities.json` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "crewAIInc/crewAI",
-   "stars": 61766,
+   "stars": 61871,
    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work toge",
-   "sha": "a9ede40f0bf3a2be53fb946dee2a100f8e9e0340",
+   "sha": "f80a0fc2ef2704db64432ff11b74a7ee33db0915",
    "branch": "main",
    "score": 55,
    "lines": 45,
@@ -2014,12 +1890,12 @@
   },
   {
    "repo": "stablyai/orca",
-   "stars": 176090,
+   "stars": 182595,
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r",
-   "sha": "dd0a60749552765f0155783820250462e6811009",
+   "sha": "32e0e731254ee7bec8899a09f9d5ced9fd49d568",
    "branch": "main",
    "score": 50,
-   "lines": 52,
+   "lines": 53,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
@@ -2032,9 +1908,9 @@
   },
   {
    "repo": "github/spec-kit",
-   "stars": 155207,
+   "stars": 155541,
    "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
-   "sha": "425e9b14305d3e19547f36b9371c849c96fe6a74",
+   "sha": "bc409e192640678d744d52857b557ae1a798b63c",
    "branch": "main",
    "score": 50,
    "lines": 82,
@@ -2049,9 +1925,9 @@
   },
   {
    "repo": "pytorch/pytorch",
-   "stars": 105933,
+   "stars": 105988,
    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-   "sha": "baee9fdf968b24ba0c29f1c3cdd4741af43af78e",
+   "sha": "cc9022f112bf4e428e788385cd51314b3b194334",
    "branch": "main",
    "score": 50,
    "lines": 381,
@@ -2067,9 +1943,9 @@
   },
   {
    "repo": "oven-sh/bun",
-   "stars": 97365,
+   "stars": 97368,
    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager \u2013 all in one",
-   "sha": "68995647081e18b232e9d4a84f275f3dd18c310c",
+   "sha": "390ff3d114005d990c20c00f8c5828caed93e5bc",
    "branch": "main",
    "score": 50,
    "lines": 248,
@@ -2084,9 +1960,9 @@
   },
   {
    "repo": "bytedance/deer-flow",
-   "stars": 86377,
+   "stars": 86448,
    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, suba",
-   "sha": "71d6e30cacc98974c800b7b0c01bc5d6f8cf4514",
+   "sha": "f9b8a5936662b1ae33973ca0b6519c8abc3f9b1c",
    "branch": "main",
    "score": 50,
    "lines": 126,
@@ -2103,9 +1979,9 @@
   },
   {
    "repo": "remotion-dev/remotion",
-   "stars": 79018,
+   "stars": 79484,
    "description": "\ud83c\udfa5      Make videos programmatically with React",
-   "sha": "0105051984155e424cd72ed16858f833008e7ee3",
+   "sha": "6334849095ea853a2a3b1ef50c96ec52372b801c",
    "branch": "main",
    "score": 50,
    "lines": 49,
@@ -2120,9 +1996,9 @@
   },
   {
    "repo": "ZhuLinsen/daily_stock_analysis",
-   "stars": 77181,
+   "stars": 77340,
    "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time n",
-   "sha": "97b4f708c03d46a2631260e73b3c73719d8fb779",
+   "sha": "c3baa0690c4043e7ce240bda608554fa1d10d58c",
    "branch": "main",
    "score": 50,
    "lines": 124,
@@ -2137,9 +2013,9 @@
   },
   {
    "repo": "cline/cline",
-   "stars": 72192,
+   "stars": 72252,
    "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-   "sha": "e75f316da78292d15add2865b89eec8503f24b55",
+   "sha": "df56020eed56a6f375e39f04746968d41d0b4df6",
    "branch": "main",
    "score": 50,
    "lines": 34,
@@ -2157,9 +2033,9 @@
   },
   {
    "repo": "withastro/astro",
-   "stars": 64633,
+   "stars": 64676,
    "description": "The web framework for content-driven websites.",
-   "sha": "131575e703d4a4b911e569453babbde7529533a9",
+   "sha": "92e75abb84820c3882dadfc02afe98b7bae371b2",
    "branch": "main",
    "score": 50,
    "lines": 173,
@@ -2175,9 +2051,9 @@
   },
   {
    "repo": "appwrite/appwrite",
-   "stars": 58861,
+   "stars": 58911,
    "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-   "sha": "5232c66a98889ae0950d3b01ee4e226ddd02630e",
+   "sha": "788300e6bb0374a093d9201a4171bd06f3d5c785",
    "branch": "main",
    "score": 50,
    "lines": 335,
@@ -2192,9 +2068,9 @@
   },
   {
    "repo": "morluto/rea",
-   "stars": 496781,
+   "stars": 499352,
    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://",
-   "sha": "33786eb74e425441e5e14628cc9372e8021e1a0f",
+   "sha": "8484551fbb1d00cafe77460425f727d003ccb4d3",
    "branch": "main",
    "score": 45,
    "lines": 99,
@@ -2209,10 +2085,28 @@
    "stale": []
   },
   {
+   "repo": "openclaw/openclaw",
+   "stars": 396165,
+   "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
+   "sha": "8721f1fa83378533e48f5ca82c3b50134d2ce9f5",
+   "branch": "main",
+   "score": 45,
+   "lines": 51,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ],
+   "stale": null
+  },
+  {
    "repo": "twbs/bootstrap",
-   "stars": 175188,
+   "stars": 175194,
    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-   "sha": "3afaea9d371c1604f59d94bcb18d900362adcdcb",
+   "sha": "8fa855b5e91124cf57e43dfe6545450b7d23fb61",
    "branch": "main",
    "score": 45,
    "lines": 112,
@@ -2224,15 +2118,13 @@
     "no done/verify/validation section",
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 3: `CLAUDE.md` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "clash-verge-rev/clash-verge-rev",
-   "stars": 163829,
+   "stars": 164472,
    "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-   "sha": "0ab23e89596d5931b082b97c1d4331a2500e983e",
+   "sha": "bc185b9465bfa9d17ed76c15641df4eebdb2149f",
    "branch": "dev",
    "score": 45,
    "lines": 81,
@@ -2248,9 +2140,9 @@
   },
   {
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 162672,
+   "stars": 163710,
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "sha": "24355cfcc5296872bd9ebda9fe523f8b92230075",
+   "sha": "8b1c52645dde6310ec1e2635b26ee59cd54a28c1",
    "branch": "main",
    "score": 45,
    "lines": 86,
@@ -2268,9 +2160,9 @@
   },
   {
    "repo": "harry0703/MoneyPrinterTurbo",
-   "stars": 148840,
+   "stars": 149177,
    "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
-   "sha": "d498a7606355b7c816745bf9cadd48a79a1e1a93",
+   "sha": "7f2ab08431a6c2c867852418a40554f37c1830f5",
    "branch": "main",
    "score": 45,
    "lines": 27,
@@ -2285,10 +2177,28 @@
    "stale": []
   },
   {
+   "repo": "debpalash/VoiceStudio",
+   "stars": 127781,
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & ",
+   "sha": "a9855fc026b9344b87f33d2ed39dc3a520329451",
+   "branch": "main",
+   "score": 45,
+   "lines": 111,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ],
+   "stale": []
+  },
+  {
    "repo": "earendil-works/pi",
-   "stars": 126819,
+   "stars": 127134,
    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-   "sha": "8d3d0b452c1f4fabe4bdd277df1a5dc616523fc2",
+   "sha": "2950b7420264c0f81581fd78f12ac5ef5bc21371",
    "branch": "main",
    "score": 45,
    "lines": 162,
@@ -2303,30 +2213,10 @@
    "stale": []
   },
   {
-   "repo": "debpalash/VoiceStudio",
-   "stars": 126132,
-   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & ",
-   "sha": "6d7dfb1099035a70059fed4ac99ac5992705f1aa",
-   "branch": "main",
-   "score": 45,
-   "lines": 111,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": [
-    "line 111: `CONTEXT.md` was not found in the repo"
-   ]
-  },
-  {
    "repo": "nodejs/node",
-   "stars": 123653,
+   "stars": 123677,
    "description": "Node.js JavaScript runtime \u2728\ud83d\udc22\ud83d\ude80\u2728",
-   "sha": "ffbf2e322106f1bdd770835d5dab9a9b01102821",
+   "sha": "cd30a4c66fdb047c7bbb8bb025b4a83b9aa8935c",
    "branch": "main",
    "score": 45,
    "lines": 60,
@@ -2342,9 +2232,9 @@
   },
   {
    "repo": "papers-we-love/papers-we-love",
-   "stars": 112309,
+   "stars": 112386,
    "description": "Papers from the computer science community to read and discuss.",
-   "sha": "4d01c6b0969d29b6b512e910e7a379aa6262cf06",
+   "sha": "17d2a55e256274004544529f562a5d98c18085b7",
    "branch": "main",
    "score": 45,
    "lines": 58,
@@ -2359,8 +2249,26 @@
    "stale": []
   },
   {
+   "repo": "tt-a1i/archify",
+   "stars": 110222,
+   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P",
+   "sha": "3383334ae2d443457af080e4f611e94c26cf12a6",
+   "branch": "main",
+   "score": 45,
+   "lines": 23,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ],
+   "stale": []
+  },
+  {
    "repo": "axios/axios",
-   "stars": 109390,
+   "stars": 109394,
    "description": "Promise based HTTP client for the browser and node.js",
    "sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
    "branch": "v1.x",
@@ -2377,26 +2285,8 @@
    "stale": []
   },
   {
-   "repo": "tt-a1i/archify",
-   "stars": 108029,
-   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P",
-   "sha": "98ca311b23c457f831cc03a2f95b7a80de6934ba",
-   "branch": "main",
-   "score": 45,
-   "lines": 23,
-   "symlink_to": null,
-   "missing": [
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "fewer than two explicit never/do-not rules",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
    "repo": "iluwatar/java-design-patterns",
-   "stars": 94915,
+   "stars": 94909,
    "description": "Design patterns implemented in Java",
    "sha": "4cabb204f240240bea319605a5ffa46ded728001",
    "branch": "master",
@@ -2414,9 +2304,9 @@
   },
   {
    "repo": "storybookjs/storybook",
-   "stars": 91962,
+   "stars": 91947,
    "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
-   "sha": "952a3a588d1c77f3a619d114d5745d38d35b57ce",
+   "sha": "d366992e94c789bf564faf7daee692283e7e0a6e",
    "branch": "next",
    "score": 45,
    "lines": 51,
@@ -2428,13 +2318,29 @@
     "no done/verify/validation section",
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 50: `CLAUDE.md` was not found in the repo"
-   ]
+   "stale": []
+  },
+  {
+   "repo": "hugohe3/ppt-master",
+   "stars": 84624,
+   "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and table",
+   "sha": "ed319aafd559e41cf7980ef70ab84ec24f68c059",
+   "branch": "main",
+   "score": 45,
+   "lines": 28,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "no scope line or scope heading"
+   ],
+   "stale": []
   },
   {
    "repo": "abi/screenshot-to-code",
-   "stars": 81754,
+   "stars": 81789,
    "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
    "sha": "f2e5bbdd1dd5d93c259548d9bccf54e2a5f06a30",
    "branch": "main",
@@ -2452,7 +2358,7 @@
   },
   {
    "repo": "openai/openai-cookbook",
-   "stars": 77796,
+   "stars": 78053,
    "description": "Examples and guides for using the OpenAI API",
    "sha": "70ddb44b10ae224e8ae03e4c8a046c41957a7462",
    "branch": "main",
@@ -2470,7 +2376,7 @@
   },
   {
    "repo": "nektos/act",
-   "stars": 72918,
+   "stars": 72930,
    "description": "Run your GitHub Actions locally \ud83d\ude80",
    "sha": "9ae6f10002ba61c3af7112d2a2df1458e22d872a",
    "branch": "main",
@@ -2488,7 +2394,7 @@
   },
   {
    "repo": "concord-net/FlClash",
-   "stars": 68845,
+   "stars": 69387,
    "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
    "sha": "3a209900f81149df978c3daa5052bc05b38975d1",
    "branch": "main",
@@ -2508,27 +2414,27 @@
   },
   {
    "repo": "HKUDS/DeepTutor",
-   "stars": 66966,
-   "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
-   "sha": "9fb92e0e84b9c5bebf684438964a3750c2a4ec5d",
+   "stars": 67431,
+   "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
+   "sha": "1961fbe95a16f03c9e0b79834c4b9344454e42a0",
    "branch": "main",
    "score": 45,
-   "lines": 186,
+   "lines": 190,
    "symlink_to": null,
    "missing": [
     "no testing instructions",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "long: 186 lines (over 180 misses the length points)"
+    "long: 190 lines (over 180 misses the length points)"
    ],
    "stale": []
   },
   {
    "repo": "webpack/webpack",
-   "stars": 66042,
+   "stars": 66024,
    "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the applicati",
-   "sha": "3bcf1b121397d61323889111d8b7c9634e78bc51",
+   "sha": "cc328b4d454f3cb1af2aa9c7e66089fd550fbc1f",
    "branch": "main",
    "score": 45,
    "lines": 343,
@@ -2544,7 +2450,7 @@
   },
   {
    "repo": "scrapy/scrapy",
-   "stars": 65869,
+   "stars": 65889,
    "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
    "sha": "d890731bd74d2da560df5d1e77e7004400fc1e82",
    "branch": "master",
@@ -2562,9 +2468,9 @@
   },
   {
    "repo": "ghostty-org/ghostty",
-   "stars": 65161,
+   "stars": 65245,
    "description": "\ud83d\udc7b Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-   "sha": "90c60853de95b1131cb560f443e429b22950bf1f",
+   "sha": "c390e717dcda5a6ea85895c5bb3de9b768de85f2",
    "branch": "main",
    "score": 45,
    "lines": 40,
@@ -2580,9 +2486,9 @@
   },
   {
    "repo": "makeplane/plane",
-   "stars": 64139,
+   "stars": 64230,
    "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs,",
-   "sha": "0c7325d5a055aa1b0803eba96c1e9497fccfa80a",
+   "sha": "af01bf06263484716ebf021602f069062dee184d",
    "branch": "preview",
    "score": 45,
    "lines": 67,
@@ -2598,9 +2504,9 @@
   },
   {
    "repo": "spring-projects/spring-framework",
-   "stars": 60349,
+   "stars": 60358,
    "description": "Spring Framework",
-   "sha": "c4ba29fd168efee91a5640c32604ee53363c071f",
+   "sha": "0f5917c1f22796e71dfaba6b81f2afd563e2c64c",
    "branch": "main",
    "score": 45,
    "lines": 72,
@@ -2616,9 +2522,9 @@
   },
   {
    "repo": "TryGhost/Ghost",
-   "stars": 56020,
+   "stars": 56040,
    "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
-   "sha": "4d1efe8748cd861d394c21fd293d22b351c787a0",
+   "sha": "a6db6c8e0896437fcb8dc6e1299637f576939a09",
    "branch": "main",
    "score": 45,
    "lines": 118,
@@ -2634,9 +2540,9 @@
   },
   {
    "repo": "angular/angular",
-   "stars": 101596,
+   "stars": 101555,
    "description": "Deliver web apps with confidence \ud83d\ude80",
-   "sha": "5dd2c450a1caaaadb11ccdb9b323b3f152883375",
+   "sha": "7364b427d6f29441a0e62ff4756051b97636a210",
    "branch": "main",
    "score": 40,
    "lines": 41,
@@ -2653,9 +2559,9 @@
   },
   {
    "repo": "headroomlabs-ai/headroom",
-   "stars": 81931,
+   "stars": 82072,
    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JS",
-   "sha": "2557fee94988c48e4ef0629599841373e63f2e53",
+   "sha": "05dbaa127d21d807e4ae0890dcc88bdfb946a630",
    "branch": "main",
    "score": 40,
    "lines": 41,
@@ -2671,7 +2577,7 @@
   },
   {
    "repo": "meta/docusaurus",
-   "stars": 66898,
+   "stars": 66906,
    "description": "Easy to maintain open source documentation websites.",
    "sha": "b8aafafdb7e5fc621926b8f409c928a2931af89b",
    "branch": "main",
@@ -2690,9 +2596,9 @@
   },
   {
    "repo": "Gathin23/cleanyourtv",
-   "stars": 64354,
+   "stars": 64787,
    "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-   "sha": "e63c72080a417a129c555c1c275c7c733bf718ac",
+   "sha": "30b33f18004ff56db85a6c015cdfa75e6cf711fd",
    "branch": "main",
    "score": 40,
    "lines": 186,
@@ -2708,10 +2614,29 @@
    "stale": []
   },
   {
+   "repo": "n8n-io/n8n",
+   "stars": 214145,
+   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ",
+   "sha": "b8ff973a875211ae94221516877afbe91aff97e3",
+   "branch": "master",
+   "score": 35,
+   "lines": 21,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading"
+   ],
+   "stale": []
+  },
+  {
    "repo": "DietrichGebert/ponytail",
-   "stars": 209550,
+   "stars": 213070,
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "sha": "ebd1742556064e4e87d94a8060ab19626d48bef8",
+   "sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
    "branch": "main",
    "score": 35,
    "lines": 32,
@@ -2728,9 +2653,9 @@
   },
   {
    "repo": "thedotmack/claude-mem",
-   "stars": 122614,
+   "stars": 122907,
    "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and inject",
-   "sha": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+   "sha": "68927ba2ebfc1053f7930629a8a1b34b72b187fe",
    "branch": "main",
    "score": 35,
    "lines": 39,
@@ -2747,9 +2672,9 @@
   },
   {
    "repo": "rust-lang/rust",
-   "stars": 122536,
+   "stars": 122682,
    "description": "Empowering everyone to build reliable and efficient software.",
-   "sha": "cb1dc3302d6e598161c726988f4a6257fe5f2a74",
+   "sha": "302d110fc42b0fea59a6282c00584462f2d7d541",
    "branch": "main",
    "score": 35,
    "lines": 278,
@@ -2766,9 +2691,9 @@
   },
   {
    "repo": "immich-app/immich",
-   "stars": 121234,
+   "stars": 121435,
    "description": "High performance self-hosted photo and video management solution.",
-   "sha": "faaed4412ce05bfe79b67ca7d6f56a0318a6f95c",
+   "sha": "b7f4c807a1bd94d3569484bc5a6d0265df8631b0",
    "branch": "main",
    "score": 35,
    "lines": 21,
@@ -2781,15 +2706,13 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading"
    ],
-   "stale": [
-    "line 11: `router.gr.dart` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "ant-design/ant-design",
-   "stars": 100548,
+   "stars": 100587,
    "description": "An enterprise-class UI design language and React UI library",
-   "sha": "e0e9166fe8436dc5486be113c3e6fd7ad338ac65",
+   "sha": "faa7d54054edd75a51cc3038871c3e54701a8ef0",
    "branch": "master",
    "score": 35,
    "lines": 298,
@@ -2808,9 +2731,9 @@
   },
   {
    "repo": "astral-sh/uv",
-   "stars": 93211,
+   "stars": 93293,
    "description": "An extremely fast Python package and project manager, written in Rust.",
-   "sha": "02f0d85f2358964a18114c08cb2260cc06684c43",
+   "sha": "4f534b810d38a466d065f7e99b8931ed9e66c30e",
    "branch": "main",
    "score": 35,
    "lines": 55,
@@ -2827,12 +2750,12 @@
   },
   {
    "repo": "gohugoio/hugo",
-   "stars": 90692,
+   "stars": 90722,
    "description": "The world\u2019s fastest framework for building websites.",
-   "sha": "165d80eb578f80f71d88d12393d17895e259a52e",
+   "sha": "2e8494f12b74cc8201807a00e6273aec00972f08",
    "branch": "master",
    "score": 35,
-   "lines": 25,
+   "lines": 26,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
@@ -2843,15 +2766,15 @@
     "no scope line or scope heading"
    ],
    "stale": [
-    "line 14: `layouts/_default/single.html` was not found in the repo",
-    "line 14: `layouts/_default/list.html` was not found in the repo"
+    "line 15: `layouts/_default/single.html` was not found in the repo",
+    "line 15: `layouts/_default/list.html` was not found in the repo"
    ]
   },
   {
    "repo": "python/cpython",
-   "stars": 77946,
+   "stars": 77947,
    "description": "The Python programming language",
-   "sha": "5f1ab6d1e485585e334317d63d96459608a43713",
+   "sha": "0446d208f301395a8dae1a2734029d874024eda9",
    "branch": "main",
    "score": 35,
    "lines": 29,
@@ -2868,9 +2791,9 @@
   },
   {
    "repo": "go-gitea/gitea",
-   "stars": 59594,
+   "stars": 59632,
    "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration,",
-   "sha": "9cf23ed5696d6135289d5eed47f437ecd9b3d7c9",
+   "sha": "3a5634350e41b24abd74551521a4fb3a6a15bf4e",
    "branch": "main",
    "score": 35,
    "lines": 27,
@@ -2887,9 +2810,9 @@
   },
   {
    "repo": "Comfy-Org/ComfyUI",
-   "stars": 150943,
+   "stars": 151319,
    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the w",
-   "sha": "35415aed11de69d5aee991790e29648e3dabfacd",
+   "sha": "e397b0e0dc042f392df32aa03f6ae94638980bd2",
    "branch": "master",
    "score": 30,
    "lines": 404,
@@ -2906,9 +2829,9 @@
   },
   {
    "repo": "fatedier/frp",
-   "stars": 111173,
+   "stars": 111225,
    "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
-   "sha": "5a499076f8e89fd98d1afe5749cff90d44db0b6f",
+   "sha": "435405bc61c4c5b816a14c012a38ddc56537f3b7",
    "branch": "dev",
    "score": 30,
    "lines": 39,
@@ -2925,9 +2848,9 @@
   },
   {
    "repo": "microsoft/terminal",
-   "stars": 105637,
+   "stars": 105658,
    "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
-   "sha": "8ca70c978e5d08341afb62843bb20520cf04c900",
+   "sha": "669b3e3ce1aaf0bfe5ae2a96f4fd1ea693e6b21d",
    "branch": "main",
    "score": 30,
    "lines": 39,
@@ -2944,9 +2867,9 @@
   },
   {
    "repo": "louislam/uptime-kuma",
-   "stars": 95437,
+   "stars": 95549,
    "description": "A fancy self-hosted monitoring tool",
-   "sha": "345293f809d2baa6dfb7f9368fa40b4327c69d94",
+   "sha": "43ee942d84296e34a64399821987b7abe77d9356",
    "branch": "master",
    "score": 30,
    "lines": 70,
@@ -2963,9 +2886,9 @@
   },
   {
    "repo": "spring-projects/spring-boot",
-   "stars": 81927,
+   "stars": 81915,
    "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
-   "sha": "1e2393bdd5d150bbc9b8defdcc8385f798785c3c",
+   "sha": "cdbfc33cddc8d1809f6b8c343ce824c30aa5cb10",
    "branch": "main",
    "score": 30,
    "lines": 53,
@@ -2982,12 +2905,12 @@
   },
   {
    "repo": "blader/humanizer",
-   "stars": 79629,
+   "stars": 80675,
    "description": "Agent skill that removes signs of AI-generated writing from text",
-   "sha": "a32f24407364c74c812b43c15926d638bee1e072",
+   "sha": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
    "branch": "main",
    "score": 30,
-   "lines": 55,
+   "lines": 56,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
@@ -3001,7 +2924,7 @@
   },
   {
    "repo": "ggml-org/whisper.cpp",
-   "stars": 56119,
+   "stars": 56188,
    "description": "Port of OpenAI's Whisper model in C/C++",
    "sha": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
    "branch": "master",
@@ -3020,9 +2943,9 @@
   },
   {
    "repo": "ollama/ollama",
-   "stars": 189918,
+   "stars": 190234,
    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "sha": "1d3e7b7cc6b70af7816cf832f30f6901d66a06bb",
+   "sha": "b02e68f02fdd82ac8ec696137a16f712d5a73454",
    "branch": "main",
    "score": 25,
    "lines": 21,
@@ -3039,7 +2962,7 @@
   },
   {
    "repo": "laravel/laravel",
-   "stars": 85429,
+   "stars": 85442,
    "description": "Laravel is a web application framework with expressive, elegant syntax. We\u2019ve already laid the foundation for your next big idea \u2014 freeing y",
    "sha": "9a374465724e2e6d2d6c93ed4a607748dedafc89",
    "branch": "13.x",
@@ -3058,9 +2981,9 @@
   },
   {
    "repo": "BerriAI/litellm",
-   "stars": 64996,
+   "stars": 65110,
    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l",
-   "sha": "fc2b43835891da5858af6958ce3a3f8d9727d823",
+   "sha": "b6c9b1e24757174856f43f2796cdc29e70ffab0b",
    "branch": "main",
    "score": 25,
    "lines": 154,
@@ -3079,9 +3002,9 @@
   },
   {
    "repo": "mattpocock/skills",
-   "stars": 345121,
+   "stars": 347079,
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+   "sha": "665a2d04a818b88e57e5f535f958794134857c25",
    "branch": "main",
    "score": 20,
    "lines": 33,
@@ -3099,7 +3022,7 @@
   },
   {
    "repo": "vinta/awesome-python",
-   "stars": 339510,
+   "stars": 340104,
    "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
    "sha": "f2af461e0d43c89e5999f8c9c4fc3671fe8b0f90",
    "branch": "master",
@@ -3119,9 +3042,9 @@
   },
   {
    "repo": "firecrawl/firecrawl",
-   "stars": 219524,
+   "stars": 220349,
    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of",
-   "sha": "97f726cb4723b3c6c4733a5e4d0763b5d24d7208",
+   "sha": "3f2a2b64f582cdd7c313852d9594f13194ffe2de",
    "branch": "main",
    "score": 20,
    "lines": 19,
@@ -3139,9 +3062,9 @@
   },
   {
    "repo": "opencv/opencv",
-   "stars": 91993,
+   "stars": 92049,
    "description": "Open Source Computer Vision Library",
-   "sha": "4071f770472f2157f69f6f67fc3b27c5389c8647",
+   "sha": "96c6e045db12e19df5d92cac33de7bee18a17667",
    "branch": "5.x",
    "score": 20,
    "lines": 35,
@@ -3159,9 +3082,9 @@
   },
   {
    "repo": "opendatalab/MinerU",
-   "stars": 85090,
+   "stars": 85197,
    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-   "sha": "543e88a7572e71547f57fdf885cf7adfee42a8f3",
+   "sha": "b9dce50fb3e5abd057003d83032cc7728e776df7",
    "branch": "master",
    "score": 20,
    "lines": 239,
@@ -3178,9 +3101,9 @@
   },
   {
    "repo": "boykopovar/AnyPS5",
-   "stars": 63900,
+   "stars": 63928,
    "description": "Tool for automatic PS5 executables porting to Linux and Windows",
-   "sha": "3a91b527e19e8fe3adfbd21a357b4abee0d67022",
+   "sha": "29a25f914149b7c06b0aad9255d13c313c110e93",
    "branch": "main",
    "score": 20,
    "lines": 16,
@@ -3198,12 +3121,12 @@
   },
   {
    "repo": "meilisearch/meilisearch",
-   "stars": 60194,
+   "stars": 60215,
    "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
-   "sha": "0f6d9a31754406c36b9414e56edaa3fb189d0d0c",
+   "sha": "2044d3f2cd3844e0375c0b0e8ca34ae16c5b0092",
    "branch": "main",
    "score": 20,
-   "lines": 29,
+   "lines": 31,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
@@ -3218,9 +3141,9 @@
   },
   {
    "repo": "scikit-learn/scikit-learn",
-   "stars": 68489,
+   "stars": 68509,
    "description": "scikit-learn: machine learning in Python",
-   "sha": "d42ef1273969e650154eeb0239fe51b740c35e87",
+   "sha": "2bd2297bd3b211633ebdb77ff5e01163ef3f4e6f",
    "branch": "main",
    "score": 15,
    "lines": 28,
@@ -3238,9 +3161,9 @@
   },
   {
    "repo": "topjohnwu/Magisk",
-   "stars": 64722,
+   "stars": 64783,
    "description": "The Magic Mask for Android",
-   "sha": "14b01f9ee6d057f9b7b91255c4787572e16405ca",
+   "sha": "5ac1a11142c4211d371b08edf2a60d67650d0adc",
    "branch": "master",
    "score": 15,
    "lines": 25,
@@ -3258,9 +3181,9 @@
   },
   {
    "repo": "torvalds/linux",
-   "stars": 257725,
+   "stars": 257958,
    "description": "Linux kernel source tree",
-   "sha": "c7e6e95444f8ce006354c276220cbcf1948d086a",
+   "sha": "741be8d29b7ed4f9410ff8e70589e93b816f150a",
    "branch": "master",
    "score": 5,
    "lines": 168,
@@ -3279,9 +3202,9 @@
   },
   {
    "repo": "microsoft/vscode",
-   "stars": 195542,
+   "stars": 195590,
    "description": "Visual Studio Code",
-   "sha": "b761d86e2cfb74b72d397567fe525000887c1e76",
+   "sha": "2c904cd7119bb37fc72594287a859d307ca03706",
    "branch": "main",
    "score": 5,
    "lines": 7,
@@ -3300,9 +3223,9 @@
   },
   {
    "repo": "excalidraw/excalidraw",
-   "stars": 137279,
+   "stars": 137416,
    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-   "sha": "0d9da45cd4662f75a024acaf31d35f4384b1df40",
+   "sha": "3eeb6026bc7f25884491fbadc1941aaffe0ed104",
    "branch": "master",
    "score": 5,
    "lines": 20,
@@ -3321,9 +3244,9 @@
   },
   {
    "repo": "neovim/neovim",
-   "stars": 104313,
+   "stars": 104364,
    "description": "Vim-fork focused on extensibility and usability",
-   "sha": "d7178fb4939f128d9d62b08e347a1c290277a64f",
+   "sha": "f6ee388daee1c62c023de6107b1886764b5942e4",
    "branch": "master",
    "score": 5,
    "lines": 7,
@@ -3342,9 +3265,9 @@
   },
   {
    "repo": "cathrynlavery/diagram-design",
-   "stars": 81571,
+   "stars": 82093,
    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML",
-   "sha": "65ed6104138fe07f21a5dd044241b81fa58d91a3",
+   "sha": "649625125295c9befca4151a6c06838d2f735fd4",
    "branch": "main",
    "score": 5,
    "lines": 24,
@@ -3363,12 +3286,12 @@
   },
   {
    "repo": "langgenius/dify",
-   "stars": 162876,
+   "stars": 163059,
    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho",
-   "sha": "f8087aee46c92b972f299eaaac5b62ee5b7314bc",
+   "sha": "e3f7da09e621a7a526a4adecba8cc9a2124b783d",
    "branch": "main",
    "score": 0,
-   "lines": 18,
+   "lines": 19,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
@@ -3379,15 +3302,15 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 18 lines, too little for an agent to act on"
+    "very thin: 19 lines, too little for an agent to act on"
    ],
    "stale": []
   },
   {
    "repo": "Graphify-Labs/graphify",
-   "stars": 159957,
+   "stars": 160902,
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Curso",
-   "sha": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a",
+   "sha": "27692ddcecec0e183315329e8f418a7c1ff62244",
    "branch": "v8",
    "score": 0,
    "lines": 8,
@@ -3407,9 +3330,9 @@
   },
   {
    "repo": "ripienaar/free-for-dev",
-   "stars": 145341,
+   "stars": 145557,
    "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-   "sha": "02175412c97c0d777884cdfe9b96fbfe29ad5d86",
+   "sha": "8a48cafae538f9c027381f5763f5fd1981f849a5",
    "branch": "master",
    "score": 0,
    "lines": 9,
@@ -3429,9 +3352,9 @@
   },
   {
    "repo": "heygen-com/hyperframes",
-   "stars": 98793,
+   "stars": 103728,
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM",
-   "sha": "4bad3c687bc90052fc2b092a8257f14a85585d83",
+   "sha": "e0a4b0c22b87814ccaff510751074a779c33cd75",
    "branch": "main",
    "score": 0,
    "lines": 7,
@@ -3451,9 +3374,9 @@
   },
   {
    "repo": "OpenMontageInc/OpenMontage",
-   "stars": 87079,
+   "stars": 87595,
    "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge f",
-   "sha": "816c0f8aa4ab23ca1b0363282592a6441a1efd28",
+   "sha": "f0daa67bde51d5b018c095a0ebb175379cf3cc15",
    "branch": "main",
    "score": 0,
    "lines": 9,
@@ -3473,7 +3396,7 @@
   },
   {
    "repo": "eternity4719/HowToLiveBetter",
-   "stars": 79052,
+   "stars": 79238,
    "description": "\u9ad8\u6027\u4ef7\u6bd4\u4eba\u751f\u6307\u5357: \u957f\u5bff\u9632\u75c5\u3001\u6025\u6551\u3001\u7701\u94b1\u7406\u8d22\u3001\u6cd5\u5f8b\u7ea2\u7ebf\u3001\u5931\u4e1a\u4e0e\u5de5\u4f24\u3001\u533b\u4fdd\u793e\u4fdd\u3001\u604b\u7231\u5a5a\u80b2\u3001\u6000\u5b55\u80b2\u513f\u3001\u521b\u4e1a\u4e0e\u505a\u5e73\u53f0\u5408\u89c4\u3001\u51fa\u56fd\u4e0e\u6280\u80fd\u3002\u6bcf\u6761\u5199\u660e\u6210\u672c\u3001\u6536\u76ca\u3001\u8bc1\u636e\u7b49\u7ea7\u548c\u539f\u59cb\u51fa\u5904\uff0c\u53ea\u5f15\u671f\u520a\u8bba\u6587\u4e0e\u5b98\u65b9\u6587\u4ef6\u3002",
    "sha": "2e42ee1ff7cc41a76794dea07e78f6efb6226cc4",
    "branch": "main",
@@ -3495,9 +3418,9 @@
   },
   {
    "repo": "Fission-AI/OpenSpec",
-   "stars": 76941,
+   "stars": 77076,
    "description": "Spec-driven development (SDD) for AI coding assistants.",
-   "sha": "051247716d725b5752d00274990cdafc6e5d6322",
+   "sha": "f0c26a9584064f615d520e5589d070adaaaafc78",
    "branch": "main",
    "score": 0,
    "lines": 0,
@@ -3517,9 +3440,9 @@
   },
   {
    "repo": "ai-job-search-dev/ai-job-search",
-   "stars": 75641,
+   "stars": 75953,
    "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover lett",
-   "sha": "143aa6c00e5bf0faa8838619449953fb4e468af6",
+   "sha": "dcab18872bcddce5147ccfa95cdc9b14be95b051",
    "branch": "master",
    "score": 0,
    "lines": 19,
@@ -3538,32 +3461,10 @@
    "stale": []
   },
   {
-   "repo": "moby/moby",
-   "stars": 72384,
-   "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
-   "sha": "846d7a951669cdda9ca6989e02a066ab91cbac87",
-   "branch": "master",
-   "score": 0,
-   "lines": 12,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no testing instructions",
-    "fewer than two explicit never/do-not rules",
-    "no done/verify/validation section",
-    "fewer than three level-2 headings",
-    "no scope line or scope heading",
-    "very thin: 12 lines, too little for an agent to act on"
-   ],
-   "stale": []
-  },
-  {
    "repo": "hindsightai/hindsight",
-   "stars": 70912,
+   "stars": 73190,
    "description": "Hindsight: Agent Memory That Learns",
-   "sha": "fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+   "sha": "49085270bc55a0170b03d5a01460766e7ec16bbf",
    "branch": "main",
    "score": 0,
    "lines": 3,
@@ -3582,10 +3483,32 @@
    "stale": []
   },
   {
+   "repo": "moby/moby",
+   "stars": 72381,
+   "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+   "sha": "30f94a5c7fc70fcffdcd9fa6db6095adc72b334f",
+   "branch": "master",
+   "score": 0,
+   "lines": 12,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 12 lines, too little for an agent to act on"
+   ],
+   "stale": []
+  },
+  {
    "repo": "nuxt/nuxt",
-   "stars": 61133,
+   "stars": 61138,
    "description": "The full-stack Vue framework.",
-   "sha": "25a8392c5bc57978f80b4da17ed902e72b61286f",
+   "sha": "6a5746121ca6ef8c5cf9c1f6e98558d0621c22d0",
    "branch": "main",
    "score": 0,
    "lines": 11,
@@ -3605,9 +3528,9 @@
   },
   {
    "repo": "agalwood/Motrix",
-   "stars": 59487,
+   "stars": 59647,
    "description": "A full-featured download manager.",
-   "sha": "129a6cd9655375b4f59cee3514356dd3cff6bd58",
+   "sha": "2131cfae68b645e22af59c96ad1fb96c32e5dee5",
    "branch": "main",
    "score": 0,
    "lines": 18,
@@ -3627,9 +3550,9 @@
   },
   {
    "repo": "WerWolv/ImHex",
-   "stars": 56280,
+   "stars": 56318,
    "description": "\ud83d\udd0d A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
-   "sha": "752e4f2afbd77b019120d05e22bd779083f6d848",
+   "sha": "e58bb51bac498f01e7594b009ed7c23734165f7e",
    "branch": "master",
    "score": 0,
    "lines": 7,
