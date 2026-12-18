@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agents-md-pack",
+  "version": "1.1.0",
+  "description": "Starter AGENTS.md files for real stacks plus a linter that scores your own and checks its commands and paths exist.",
+  "author": {
+    "name": "Sachin Jain",
+    "url": "https://github.com/jains99"
+  },
+  "homepage": "https://jains99.github.io/agents-md-pack/",
+  "repository": "https://github.com/jains99/agents-md-pack",
+  "license": "MIT",
+  "keywords": [
+    "agents-md",
+    "coding-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "copilot",
+    "linter",
+    "templates"
+  ]
+}

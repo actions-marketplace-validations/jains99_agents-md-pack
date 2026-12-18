@@ -55,6 +55,12 @@ pnpm changeset                  # describe a user-visible change
 - Do not bump `version` in `package.json` by hand; changesets does it at release.
 - Never use npm or yarn here; they would create a second lockfile next to `pnpm-lock.yaml`.
 
+## Code Review Rules
+
+- Never change or remove a public export without a `major` changeset.
+- No `any` in exported types; narrow `unknown` instead, and keep the ESM and CJS type checks passing.
+- No runtime dependency is added, and the only lockfile stays `pnpm-lock.yaml`.
+
 ## Done means
 
 1. `pnpm lint`, `pnpm typecheck` and `pnpm test` pass.

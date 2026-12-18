@@ -38,6 +38,7 @@ The rubric awards points for the things a coding agent can act on without guessi
 
 ## Caveats, stated plainly
 
+- Not scored: a `## Code Review Rules` section is reported separately because only Codex code review reads it. Every example template in this repo carries one.
 - For the 200 most-starred repos with an AGENTS.md, updated weekly, see the [leaderboard](https://jains99.github.io/agents-md-pack/leaderboard.html). This page stays a pinned snapshot of the five signatory repos.
 - Some files do a different job on purpose, such as telling agents a project does not accept AI contributions, or pointing to other docs. They can score low and still be the right file for that project.
 

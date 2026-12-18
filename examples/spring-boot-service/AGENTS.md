@@ -55,6 +55,12 @@ docker compose up -d postgres   # local database on port 5432
 - Do not upgrade the Spring Boot plugin version or Java toolchain in `build.gradle.kts` as part of a feature change.
 - Do not call `./gradlew` with `--offline` or edit `gradle/wrapper/` files.
 
+## Code Review Rules
+
+- An already merged Flyway migration is never edited; add a new `V<next>__*.sql` file instead.
+- Controllers return DTOs, never JPA entities, and request validation lives on the input records.
+- Transactions are declared on service methods, never on controllers or repositories.
+
 ## Done means
 
 1. `./gradlew build` passes, including `spotlessCheck`.

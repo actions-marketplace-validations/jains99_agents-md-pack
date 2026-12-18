@@ -7,6 +7,11 @@
 <meta name="description" content="Paste an AGENTS.md or enter a GitHub repo and get a score out of 100 on what a coding agent can act on. Runs locally in your browser.">
 <meta property="og:title" content="AGENTS.md scorer">
 <meta property="og:description" content="Score any AGENTS.md out of 100 on what a coding agent can act on. Runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jains99.github.io/agents-md-pack/">
+<meta property="og:image" content="https://jains99.github.io/agents-md-pack/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jains99.github.io/agents-md-pack/">
 <style>
   :root {
     --bg: #ffffff; --fg: #1b1f24; --muted: #59636e; --line: #d1d9e0; --panel: #f6f8fa;
@@ -46,7 +51,7 @@
   ul.notes { list-style: none; padding: 0; margin: 0; }
   ul.notes li { padding: 3px 0; display: flex; gap: 10px; }
   .tag { font-family: ui-monospace, monospace; font-size: 12px; font-weight: 700; width: 36px; flex: none; padding-top: 2px; }
-  .tag.ok { color: var(--ok); } .tag.warn { color: var(--warn); } .tag.fail { color: var(--fail); }
+  .tag.ok { color: var(--ok); } .tag.warn { color: var(--warn); } .tag.fail { color: var(--fail); } .tag.note { color: var(--muted); }
   pre { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px; overflow-x: auto; margin: 8px 0; }
   .next { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
   footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
@@ -104,7 +109,7 @@
     min-score: 70</pre>
 
   <h2>Start from a template</h2>
-  <p>Eight examples that score 100: <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/nextjs-app">Next.js</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/fastapi-service">FastAPI</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/go-service">Go</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/monorepo">pnpm monorepo</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/flutter-app">Flutter</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/python-library">Python library</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/typescript-library">TypeScript library</a> and <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/spring-boot-service">Spring Boot</a>. See how the big repos score in the <a href="https://github.com/jains99/agents-md-pack/blob/main/SCORECARD.md">scorecard</a>.</p>
+  <p>Thirteen examples that score 100: <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/nextjs-app">Next.js</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/fastapi-service">FastAPI</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/django">Django</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/go-service">Go</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/monorepo">pnpm monorepo</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/flutter-app">Flutter</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/swiftui">SwiftUI</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/laravel">Laravel</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/rails">Rails</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/rust-cargo">Rust</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/python-library">Python library</a>, <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/typescript-library">TypeScript library</a> and <a href="https://github.com/jains99/agents-md-pack/tree/main/examples/spring-boot-service">Spring Boot</a>. See how the big repos score in the <a href="https://github.com/jains99/agents-md-pack/blob/main/SCORECARD.md">scorecard</a>.</p>
 
   <footer>MIT licensed. <a href="https://github.com/jains99/agents-md-pack">Source on GitHub</a>. If the score helped, a star helps other people find it.</footer>
 </main>
@@ -220,7 +225,7 @@ def _repo(text, paths_json, contents_json):
     $("badge").style.display = "none";
     $("repo-match").style.display = "none";
     const next = $("next"); next.replaceChildren();
-    const fails = notes.filter(([k]) => k !== "ok").length;
+    const fails = notes.filter(([k]) => k === "fail" || k === "warn").length;
     lastScore = score;
     const p = document.createElement("p");
     p.textContent = fails

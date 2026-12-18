@@ -53,6 +53,12 @@ dart format --set-exit-if-changed lib test
 - Do not touch `android/` or `ios/` unless the task is explicitly about platform integration.
 - Never commit secrets or `google-services.json` for release builds.
 
+## Code Review Rules
+
+- No `BuildContext` is used across an `await` gap without a `mounted` check first.
+- Widgets do not call APIs or hold business logic; state lives in Riverpod providers.
+- Generated files such as `*.g.dart`, `*.freezed.dart` and l10n output are regenerated with their tool, never edited by hand.
+
 ## Done means
 
 - `flutter analyze` reports no issues.

@@ -56,6 +56,12 @@ uv build                        # sdist and wheel into dist/
 - Do not bump the version in `pyproject.toml`; releases are cut by a maintainer.
 - Never import from `_internal` in tests of the public API; test through the public names.
 
+## Code Review Rules
+
+- A public signature or export is not changed or removed without a deprecation warning and a CHANGELOG entry.
+- No runtime dependency is added; the library stays on the standard library only.
+- Errors raised to callers are documented exception types such as `ParseError`, never a bare `KeyError` or `IndexError`.
+
 ## Done means
 
 1. `uv run ruff check .`, `uv run ruff format --check .` and `uv run mypy src` pass with no new ignores.

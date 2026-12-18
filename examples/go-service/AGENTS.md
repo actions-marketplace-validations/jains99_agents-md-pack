@@ -65,6 +65,12 @@ make migrate-up
 - Do not add a dependency for functionality the standard library covers (HTTP, JSON, slog, testing).
 - Do not change `go.mod` Go version; it is pinned to match the build image.
 
+## Code Review Rules
+
+- Errors are wrapped with context and tested with `errors.Is` or `errors.As`, never compared as strings.
+- A query change is applied with `sqlc generate`; generated `*.sql.go` files are never edited by hand.
+- Functions that do IO take `context.Context` first and return an error instead of panicking or exiting.
+
 ## Done means
 
 - `go build ./...`, `go vet ./...`, `go test ./... -race` and `golangci-lint run ./...` pass.

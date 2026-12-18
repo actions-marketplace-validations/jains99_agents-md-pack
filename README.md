@@ -11,6 +11,12 @@ Battle-tested `AGENTS.md` files for real stacks, plus a linter that scores your 
 
 **Let your agent write it:** `npx skills add jains99/agents-md-pack` installs a skill that reads your repo, writes an AGENTS.md from the closest template, scores it and fixes it until it passes. Works in Claude Code, Codex, Cursor and other agents the [skills CLI](https://github.com/vercel-labs/skills) supports.
 
+**Or from the site:** `npx skills add https://jains99.github.io/agents-md-pack --skill agents-md` reads the same skill from the discovery index at `docs/.well-known/agent-skills/index.json` instead of cloning the repo, and checks the archive digest before writing anything.
+
+**Agent Plugins package:** the root `plugin.json` follows the Agent Plugins 1.0.0 spec, so any client that implements it can load the `agents-md` skill straight from `skills/`.
+
+<img width="520" alt="The browser scorer showing 100/100 for jains99/agents-md-pack" src="docs/demo.png">
+
 | How the big repos score ([scorecard](SCORECARD.md)) | Score |
 |---|---:|
 | openai/openai-python | **95** |
@@ -39,9 +45,14 @@ Then edit two things: your package manager and your test command. Everything els
 |---|---|---|
 | `nextjs-app` | Next.js App Router, TypeScript, pnpm, Playwright | Server components by default, typed boundaries, screenshot proof for UI changes |
 | `fastapi-service` | FastAPI, SQLAlchemy, Alembic, pytest, ruff, mypy | Routers stay thin, migrations are reversible, every endpoint has 4xx tests |
+| `django` | Django 5, Python 3.12, uv, pytest-django, ruff | Views stay thin, settings come from the environment, migrations are never hand-edited |
 | `go-service` | Go, chi, sqlc, golangci-lint | Error wrapping, context propagation, generated code is never hand-edited |
+| `rust-cargo` | Rust, Cargo workspace, clippy, rustfmt, cargo test | Workspace lints, no `unsafe` without a safety comment, money in minor units, one test command per crate |
 | `monorepo` | pnpm, Turborepo | Change only the target package and its dependents, no cross-app imports |
 | `flutter-app` | Flutter, Riverpod, go_router | Feature folders, no build context across async gaps, widget test per screen |
+| `swiftui` | SwiftUI, Xcode, Swift Package Manager, XCTest or Swift Testing, SwiftLint | Thin SwiftUI views, NavigationStack navigation, never edit `.xcodeproj` internals by hand |
+| `laravel` | Laravel 12, PHP 8.3, Composer, Pest, Pint | Thin controllers, reversible migrations, never edit `vendor/` |
+| `rails` | Rails 8, Ruby 3.3, Bundler, Minitest, RuboCop | Thin controllers, reversible migrations, never hand-edit `db/schema.rb` |
 | `python-library` | Python library, uv, pytest, ruff, mypy, nox | Public API is frozen without a deprecation, no runtime dependencies, doctested examples |
 | `typescript-library` | TypeScript npm package, pnpm, tsup, Vitest, changesets | Named exports only, ESM and CJS types checked, no hand version bumps |
 | `spring-boot-service` | Spring Boot 3, Java 21, Gradle, JPA, Flyway, Testcontainers | Append-only migrations, DTOs not entities, real Postgres in integration tests |
@@ -124,6 +135,7 @@ Not on the board? [Score your repo](https://jains99.github.io/agents-md-pack/) a
 - What the project is (15), a fenced block of real commands (15, plus 5 for four or more), how to test (15), at least two explicit never/do-not boundaries (15), a done or verification section (15), three or more level-2 headings (10) and a scope line (5).
 - Vague rules that an agent cannot act on, such as "follow best practices" or "be careful", cost points.
 - Length: under 20 lines or over 220 costs points, because agents skim or truncate long files.
+- Reported without scoring: whether the file has a `## Code Review Rules` section, which Codex code review reads, and how many rules it holds. Every example in this repo carries one.
 - The full rubric and its caveats are in [SCORECARD.md](SCORECARD.md#what-the-score-means).
 
 ## What good looks like

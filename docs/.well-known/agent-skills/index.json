@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "agents-md",
+      "type": "archive",
+      "description": "Write, score and fix the AGENTS.md for the current repository. Use when the user asks to create, improve, audit or lint an AGENTS.md (or agent instructions for Codex, Claude Code, Cursor, Copilot or Gemini CLI), or when a repo has no AGENTS.md and an agent keeps guessing its commands.",
+      "url": "agents-md.tar.gz",
+      "digest": "sha256:cc309b24207c42549cdb38a60abd9c369693bc25d4346a5ac11e31765edf2248"
+    }
+  ]
+}

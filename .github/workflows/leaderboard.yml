@@ -19,13 +19,18 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit the snapshot
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A docs/leaderboard.json docs/badge
-          git diff --cached --quiet && exit 0
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git commit -m "chore: weekly leaderboard $(date -u +%F)"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Submit the new snapshot to IndexNow
+        if: steps.commit.outputs.changed == 'true'
+        run: python3 scripts/indexnow.py --force-path docs/leaderboard.html
       - name: Rebuild the site
         continue-on-error: true
         run: gh api -X POST repos/${{ github.repository }}/pages/builds

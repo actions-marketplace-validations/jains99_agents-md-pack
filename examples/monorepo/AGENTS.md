@@ -58,6 +58,12 @@ Use `--filter` for everything. Running a task across the whole repo without a fi
 - Do not add a workspace-wide script without asking; it will run in CI for everyone.
 - Do not "fix" unrelated type errors that appear during a run; report them instead.
 
+## Code Review Rules
+
+- No app imports another app's source; shared code belongs in a package.
+- A change stays inside the target package and its dependents; unrelated type errors are reported, not fixed.
+- Lockfile and `dist/` changes come from the package manager and the build, never from hand edits.
+
 ## Done means
 
 - `pnpm turbo run lint typecheck test --filter=...[HEAD^1]` passes for everything you touched.

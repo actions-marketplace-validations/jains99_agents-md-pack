@@ -63,6 +63,12 @@ Never run `pnpm test:e2e` for a single component change; use `pnpm test` and say
 - One logical change per PR. If you touched unrelated files, split the commit.
 - PR description: what changed, why, how you verified it.
 
+## Code Review Rules
+
+- Never put a secret in a Client Component or a `NEXT_PUBLIC_` variable; server code reads it from the environment.
+- Every server action validates its input with its schema before it calls the database.
+- A UI change ships with a Playwright screenshot of the affected route in the pull request.
+
 ## Done means
 
 - `pnpm lint`, `pnpm typecheck` and `pnpm test` pass.

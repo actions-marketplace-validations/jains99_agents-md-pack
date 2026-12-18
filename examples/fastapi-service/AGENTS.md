@@ -65,6 +65,12 @@ uv run pytest -q tests/api/test_orders.py::test_rejects_partial_refund
 - Do not add a dependency without checking it against Python 3.12 and our license allowlist.
 - Do not touch `infra/` in this repository; deployments are managed elsewhere.
 
+## Code Review Rules
+
+- Every new endpoint has 4xx tests for invalid input and missing auth, not only a happy path.
+- Every migration has a working `downgrade()` that restores the previous schema.
+- Routers stay thin: business logic lives in services and returns typed schemas, never raw dicts.
+
 ## Done means
 
 - `ruff check`, `mypy` and `pytest` pass locally.

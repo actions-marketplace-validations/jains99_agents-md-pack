@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jains99.github.io/agents-md-pack/sitemap.xml

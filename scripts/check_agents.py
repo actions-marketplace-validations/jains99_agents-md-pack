@@ -170,6 +170,7 @@ def score_file(path: Path) -> tuple[int, list[Note]]:
     else:
         notes.append(("ok", "no vague filler rules", ""))
 
+    notes.append(review_rules_note(lines))
     return max(0, min(100, score)), notes
 
 
@@ -180,6 +181,36 @@ def template_note(text: str) -> str | None:
         return (f"copied from agents-md-pack template v{m.group(1)}; v{PACK_VERSION} is out. "
                 "See what changed: https://github.com/jains99/agents-md-pack/releases")
     return None
+
+
+REVIEW_HEADING_RE = re.compile(r"^##\s+code\s+review\s+rules\s*$", re.IGNORECASE)
+BULLET_RE = re.compile(r"^\s{0,3}[-*+]\s+\S")
+
+
+def review_rules_note(lines: list[str]) -> Note:
+    """Report whether the optional Code Review Rules section is there. Never changes the score.
+
+    Codex code review reads a `## Code Review Rules` section from the AGENTS.md closest to the
+    code under review. Other agents ignore it, so it costs nothing to leave out.
+    """
+    start = next((i for i, line in enumerate(lines) if REVIEW_HEADING_RE.match(line.strip())), None)
+    if start is None:
+        return ("note", "no `## Code Review Rules` section (optional; Codex code review reads it)",
+                "Only needed if you use Codex code review. Add a `## Code Review Rules` heading to the AGENTS.md closest to the code, with two or three short rules under it.")
+    count, fenced = 0, False
+    for line in lines[start + 1:]:
+        stripped = line.strip()
+        if stripped.startswith("```"):
+            fenced = not fenced
+            continue
+        if not fenced and re.match(r"^#{1,2}\s", stripped):
+            break
+        if not fenced and BULLET_RE.match(line):
+            count += 1
+    if count >= 2:
+        return ("note", f"code review rules: {count} rules under `## Code Review Rules`", "")
+    return ("note", "`## Code Review Rules` has fewer than two rules",
+            "Codex code review reads this section. Add two or three bullets under `## Code Review Rules` in the AGENTS.md closest to the code they govern.")
 
 
 # ---------------------------------------------------------------------------
