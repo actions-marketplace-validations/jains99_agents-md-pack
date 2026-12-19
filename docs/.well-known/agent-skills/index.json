@@ -4,9 +4,9 @@
     {
       "name": "agents-md",
       "type": "archive",
-      "description": "Write, score and fix the AGENTS.md for the current repository. Use when the user asks to create, improve, audit or lint an AGENTS.md (or agent instructions for Codex, Claude Code, Cursor, Copilot or Gemini CLI), or when a repo has no AGENTS.md and an agent keeps guessing its commands.",
+      "description": "Write, score and fix an AGENTS.md agent-instructions file. Use when the user asks to create, improve, audit or lint an AGENTS.md (or agent instructions for Claude Code, Codex, Cursor, Copilot or Gemini CLI), pastes an AGENTS.md for scoring, or when a repo has no AGENTS.md and an agent keeps guessing its commands.",
       "url": "agents-md.tar.gz",
-      "digest": "sha256:cc309b24207c42549cdb38a60abd9c369693bc25d4346a5ac11e31765edf2248"
+      "digest": "sha256:48af109ec8870135b6ec6a05c01306214be62be16b3ae21b9ec636c74b4216e2"
     }
   ]
 }

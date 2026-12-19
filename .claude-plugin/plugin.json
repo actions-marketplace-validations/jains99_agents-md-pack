@@ -1,0 +1,11 @@
+{
+  "name": "agents-md-pack",
+  "displayName": "AGENTS.md Pack",
+  "description": "Write, score and fix the AGENTS.md for your repository, with a bundled linter that scores it out of 100.",
+  "version": "1.1.0",
+  "author": { "name": "Sachin Jain" },
+  "license": "MIT",
+  "homepage": "https://github.com/jains99/agents-md-pack",
+  "repository": "https://github.com/jains99/agents-md-pack",
+  "keywords": ["agents-md", "coding-agents", "linter", "claude-code", "codex"]
+}
