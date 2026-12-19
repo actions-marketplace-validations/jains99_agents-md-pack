@@ -44,6 +44,7 @@ Then edit two things: your package manager and your test command. Everything els
 | Example | Stack | What it enforces |
 |---|---|---|
 | `nextjs-app` | Next.js App Router, TypeScript, pnpm, Playwright | Server components by default, typed boundaries, screenshot proof for UI changes |
+| `astro` | Astro, TypeScript, content collections, Playwright | Zero JS by default, islands only where interactive, schema changes need a migration note |
 | `fastapi-service` | FastAPI, SQLAlchemy, Alembic, pytest, ruff, mypy | Routers stay thin, migrations are reversible, every endpoint has 4xx tests |
 | `django` | Django 5, Python 3.12, uv, pytest-django, ruff | Views stay thin, settings come from the environment, migrations are never hand-edited |
 | `go-service` | Go, chi, sqlc, golangci-lint | Error wrapping, context propagation, generated code is never hand-edited |
