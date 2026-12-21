@@ -1,8 +1,8 @@
 {
  "pinned": 200,
- "generated_at": "2026-12-14T19:13Z",
+ "generated_at": "2026-12-21T10:34Z",
  "scanned": 1000,
- "found": 369,
+ "found": 374,
  "listed": 200,
  "median": 60.0,
  "passing": 48,
@@ -10,29 +10,31 @@
  "repos": [
   {
    "repo": "deepseek-ai/deepseek-harness",
-   "stars": 295005,
+   "stars": 298153,
    "description": "DeepSeek Harness: Everything is a Plugin.",
-   "sha": "5cbf6b8d614020bb10f4c1343b0f26c61a40767f",
+   "sha": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b",
    "branch": "master",
    "score": 95,
    "lines": 129,
    "symlink_to": null,
    "missing": [
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "infiniflow/ragflow",
-   "stars": 95541,
+   "stars": 95755,
    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-   "sha": "d10fbff9754966daf296fd71c7faeb3e7fcadee0",
+   "sha": "16a376fbc86da7e3312d8c3ad96af2b50b38acf0",
    "branch": "main",
    "score": 95,
-   "lines": 173,
+   "lines": 175,
    "symlink_to": null,
    "missing": [
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 74: `web/src/ee` was not found in the repo",
@@ -42,36 +44,38 @@
   },
   {
    "repo": "tw93/Mole",
-   "stars": 78129,
+   "stars": 78673,
    "description": "\ud83d\udc39 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-   "sha": "48482cbd13727ce19fbf38b6887b4379cf684164",
+   "sha": "dd9159179fed02aa51e91bb5439cebb67336d3c3",
    "branch": "main",
    "score": 95,
    "lines": 155,
    "symlink_to": null,
    "missing": [
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "microsoft/PowerToys",
-   "stars": 142253,
+   "stars": 142642,
    "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-   "sha": "1fe15a521dbab7b16b93fe40a1d055268b9f31c0",
+   "sha": "934ac25413d5caa0c9130085f10544e74e304e2d",
    "branch": "main",
    "score": 90,
    "lines": 198,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "long: 198 lines (over 180 misses the length points)"
+    "long: 198 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ruvnet/RuView",
-   "stars": 107390,
+   "stars": 107966,
    "description": "\u03c0 RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection \u2014 all without a sin",
    "sha": "ac573401e290f894bae13bf01d4b7cbda71b5995",
    "branch": "main",
@@ -80,37 +84,40 @@
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "long: 215 lines (over 180 misses the length points)"
+    "long: 215 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ChrisTitusTech/winutil",
-   "stars": 67759,
+   "stars": 68420,
    "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
-   "sha": "7a08b9683b053f75883619d59b4a65645e7b6284",
+   "sha": "6d226a595713d75e18d9f9ca8a6de9b89d49208a",
    "branch": "main",
    "score": 90,
    "lines": 193,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "long: 193 lines (over 180 misses the length points)"
+    "long: 193 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "2dust/v2rayNG",
-   "stars": 67724,
+   "stars": 68150,
    "description": "A V2Ray client for Android, support Xray core and v2fly core",
-   "sha": "acffdd53f168905607303ba848f05f56648f1307",
+   "sha": "c149b06cdcc7b548e83e2146be3cf268db8442b0",
    "branch": "master",
    "score": 90,
    "lines": 188,
    "symlink_to": null,
    "missing": [
     "fewer than four commands listed",
-    "long: 188 lines (over 180 misses the length points)"
+    "long: 188 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 15: `V2rayNG/app/src/main/java/com/v2ray/ang/ui/AGENTS.md` was not found in the repo"
@@ -118,22 +125,45 @@
   },
   {
    "repo": "usememos/memos",
-   "stars": 65084,
+   "stars": 65228,
    "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays you",
-   "sha": "390e815dc6ea0ecb0eb592aa28775fc61056e100",
+   "sha": "3f0390d2f876fa0fb08e70809b42e5151d422dfd",
    "branch": "main",
    "score": 90,
    "lines": 192,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "long: 192 lines (over 180 misses the length points)"
+    "long: 192 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
+   "repo": "vercel/next.js",
+   "stars": 144091,
+   "description": "The React Framework",
+   "sha": "bd02ac6828eae4869bfb14425901515afc2173e9",
+   "branch": "canary",
+   "score": 85,
+   "lines": 559,
+   "symlink_to": null,
+   "missing": [
+    "too long: 559 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": [
+    "line 50: `turbopack/crates/README.md` was not found in the repo",
+    "line 285: `vercel/next.js` was not found in the repo",
+    "line 355: `.husky/post-checkout` was not found in the repo",
+    "line 532: `packages/next-swc/native` was not found in the repo",
+    "line 555: `docs/README.md` was not found in the repo",
+    "line 557: `crates/turborepo-cli/src/cli/agent_guidance.rs` was not found in the repo"
+   ]
+  },
+  {
    "repo": "herdrdev/herdr",
-   "stars": 55472,
+   "stars": 56077,
    "description": "the runtime your coding agents live on",
    "sha": "fc0f99a5c54e40e60270c4f91c20ebaef03bb924",
    "branch": "master",
@@ -141,7 +171,8 @@
    "lines": 329,
    "symlink_to": null,
    "missing": [
-    "too long: 329 lines (agents will skim or truncate it)"
+    "too long: 329 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 284: `just preview`, but no `preview` target is defined"
@@ -149,16 +180,17 @@
   },
   {
    "repo": "NousResearch/hermes-agent",
-   "stars": 272181,
+   "stars": 275046,
    "description": "The agent that grows with you",
-   "sha": "9a8f5e4f4c97d445bf555fec11b80fecbc801f0b",
+   "sha": "389370cbe1003618a6dbf48fff8bb5cc24d8e119",
    "branch": "main",
    "score": 80,
    "lines": 171,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 158: `hermes_cli/plugins` was not found in the repo",
@@ -167,16 +199,17 @@
   },
   {
    "repo": "ultraworkers/claw-code",
-   "stars": 194488,
+   "stars": 194223,
    "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex \u2014 developed and maintained with no human intervention.",
-   "sha": "f52aebb5c26738edb32bb5f55d7fbbb0010dcc66",
+   "sha": "19afd4ba3331f7234544a9c29621595416fae6c2",
    "branch": "main",
    "score": 80,
    "lines": 92,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 64: `assets/clawd-hero.jpeg` was not found in the repo"
@@ -184,166 +217,153 @@
   },
   {
    "repo": "langchain-ai/langchain",
-   "stars": 150797,
+   "stars": 151023,
    "description": "The agent engineering platform.",
-   "sha": "5273feafcef3bb996aedbd1ba518778817c3e542",
+   "sha": "e6a683b7326f4403254f879779ee017f4bbd8790",
    "branch": "master",
    "score": 80,
    "lines": 376,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 376 lines (agents will skim or truncate it)"
+    "too long: 376 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
-   "repo": "vercel/next.js",
-   "stars": 144022,
-   "description": "The React Framework",
-   "sha": "5de43cc0db275f11c57d0e154ae3ebd6f350c94f",
-   "branch": "canary",
-   "score": 80,
-   "lines": 537,
-   "symlink_to": null,
-   "missing": [
-    "no scope line or scope heading",
-    "too long: 537 lines (agents will skim or truncate it)"
-   ],
-   "stale": [
-    "line 50: `turbopack/crates/README.md` was not found in the repo",
-    "line 264: `vercel/next.js` was not found in the repo",
-    "line 334: `.husky/post-checkout` was not found in the repo",
-    "line 510: `packages/next-swc/native` was not found in the repo",
-    "line 533: `docs/README.md` was not found in the repo",
-    "line 535: `crates/turborepo-cli/src/cli/agent_guidance.rs` was not found in the repo"
-   ]
-  },
-  {
    "repo": "ggml-org/llama.cpp",
-   "stars": 139254,
+   "stars": 140051,
    "description": "LLM inference in C/C++",
-   "sha": "db5c8a04f6c143eab10a606a52c8ed47a45b74de",
+   "sha": "ca717f3052fc52acb9c0849df901ced6dab34150",
    "branch": "master",
    "score": 80,
-   "lines": 259,
+   "lines": 264,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 259 lines (agents will skim or truncate it)"
+    "too long: 264 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "pbakaus/impeccable",
-   "stars": 126505,
+   "stars": 129044,
    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "sha": "18e651c0df336f40b6950aac4f59471803ee5161",
+   "sha": "509ebf43a9540fce3ce67f904ce05768db76649d",
    "branch": "main",
    "score": 80,
-   "lines": 117,
+   "lines": 129,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
-    "line 56: `skill/scripts/live-browser` was not found in the repo"
+    "line 58: `skill/scripts/live-browser` was not found in the repo"
    ]
   },
   {
    "repo": "microsoft/generative-ai-for-beginners",
-   "stars": 125404,
+   "stars": 125758,
    "description": "21 Lessons, Get Started Building with Generative AI ",
-   "sha": "0402ad36af1378cd1d226750e69ae3e5d27d4a36",
+   "sha": "899f0de456385848e639b37ec639ad6ea097f97a",
    "branch": "main",
    "score": 80,
-   "lines": 343,
+   "lines": 346,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 343 lines (agents will skim or truncate it)"
+    "too long: 346 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "microsoft/TypeScript",
-   "stars": 112049,
+   "stars": 112117,
    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-   "sha": "c8be1578c92abc221c94c6e8d9a7a6749a377e11",
+   "sha": "fa381208a351c8293d38ea796aed80374e92b87a",
    "branch": "main",
    "score": 80,
    "lines": 164,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": null
   },
   {
    "repo": "microsoft/ML-For-Beginners",
-   "stars": 92817,
+   "stars": 92938,
    "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
-   "sha": "85988824debace5f01a9fef79f1f5cb9f862f81a",
+   "sha": "8bc5d13acf7062099b8fdc9330bbe41253fdf132",
    "branch": "main",
    "score": 80,
    "lines": 141,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "mermaid-js/mermaid",
-   "stars": 91450,
+   "stars": 91605,
    "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
-   "sha": "e2e06a77f4848819172415fadcc1640fd97d216e",
+   "sha": "d5e2d361a51ef8cbaf3b1e2b8c25564dc441d866",
    "branch": "develop",
    "score": 80,
-   "lines": 166,
+   "lines": 165,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "microsoft/ai-agents-for-beginners",
-   "stars": 83199,
+   "stars": 83714,
    "description": "18 Lessons to Get Started Building AI Agents",
-   "sha": "645f056ee3d15485211d1a0347d233931f35356b",
+   "sha": "f0de570ad689264df1af32b379bc1c1fce498363",
    "branch": "main",
    "score": 80,
    "lines": 314,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 314 lines (agents will skim or truncate it)"
+    "too long: 314 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "netdata/netdata",
-   "stars": 81909,
+   "stars": 81973,
    "description": "Full-stack observability \u00b7 Metrics \u00b7 Logs \u00b7 Traces \u00b7 Flows \u00b7 Topology \u00b7 Infrastructure \u00b7 APM \u00b7 NPM \u00b7 DBM \u00b7 RUM \u00b7 Synthetics \u00b7 Cloud \u00b7 AI SRE",
-   "sha": "a6d6426111ee1808af4b83a0b62f7464582804d0",
+   "sha": "791203baa3a8ca66b818672e7ba801fcd06f3e7b",
    "branch": "master",
    "score": 80,
    "lines": 127,
    "symlink_to": null,
    "missing": [
     "no fenced block with commands",
-    "fewer than four commands listed"
+    "fewer than four commands listed",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "colbymchenry/codegraph",
-   "stars": 80191,
+   "stars": 80617,
    "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, ",
    "sha": "6b9839fe13e62d8ea2836f49dbd043b0ef05b398",
    "branch": "main",
@@ -352,7 +372,8 @@
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 309 lines (agents will skim or truncate it)"
+    "too long: 309 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 46: `lib/adapter.js` was not found in the repo"
@@ -360,55 +381,58 @@
   },
   {
    "repo": "docling-project/docling",
-   "stars": 71960,
+   "stars": 72235,
    "description": "Get your documents ready for gen AI",
-   "sha": "180f9de72daf20f7c5d04a336f8dc7438d3f6910",
+   "sha": "21103b7cee765d54e070a1d04af859c0f9337330",
    "branch": "main",
    "score": 80,
    "lines": 107,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ansible/ansible",
-   "stars": 71723,
+   "stars": 71868,
    "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everyt",
-   "sha": "22fb71e0379977604b7dc213709242c87623c294",
+   "sha": "8d6e64f2b9fe2c8177b9951dac499df04227ea64",
    "branch": "devel",
    "score": 80,
    "lines": 175,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "coollabsio/coolify",
-   "stars": 68304,
+   "stars": 68520,
    "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack a",
-   "sha": "0dd856f40e9b132ab09f4f76048aa62f3bef2d6c",
+   "sha": "24a9b15e607ff1816e5aceacbf44d6cb09554c0f",
    "branch": "main",
    "score": 80,
-   "lines": 630,
+   "lines": 631,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 630 lines (agents will skim or truncate it)"
+    "too long: 631 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
-    "line 506: `.ai/rules` was not found in the repo",
-    "line 506: `.ai/rules/boost` was not found in the repo"
+    "line 507: `.ai/rules` was not found in the repo",
+    "line 507: `.ai/rules/boost` was not found in the repo"
    ]
   },
   {
    "repo": "ayghri/i-have-adhd",
-   "stars": 66473,
+   "stars": 67286,
    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
    "sha": "658a9d0ff51e087300d864d8fa3569426337f997",
    "branch": "main",
@@ -417,7 +441,8 @@
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 70: uses `bun`, but the repo is locked with package-lock.json (npm)"
@@ -425,108 +450,115 @@
   },
   {
    "repo": "marktext/marktext",
-   "stars": 64941,
+   "stars": 65150,
    "description": "\ud83d\udcddA simple and elegant markdown editor, available for Linux, macOS and Windows.",
-   "sha": "285d14d72eea79c3f223c48517670ac779bf9edc",
+   "sha": "b35418715b83cc1f83b66014a1d12c52886966fb",
    "branch": "develop",
    "score": 80,
    "lines": 301,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 301 lines (agents will skim or truncate it)"
+    "too long: 301 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ultralytics/ultralytics",
-   "stars": 64257,
+   "stars": 64413,
    "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 \u2014 object detection, instance segmentation, semantic segmentation, image classification, pose esti",
-   "sha": "7f12771e555e4aba3baf9d44da5ddfe1b1631e7f",
+   "sha": "e0e85e0bc7a181b9315774e90830377c9d93be97",
    "branch": "main",
    "score": 80,
    "lines": 89,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "pathwaycom/pathway",
-   "stars": 61878,
+   "stars": 61852,
    "description": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
-   "sha": "895d11dc746c86f30803433a3b40d9ec1b8eb404",
+   "sha": "2bef13082299f5137bde119ab422d33c7637f499",
    "branch": "main",
    "score": 80,
-   "lines": 523,
+   "lines": 556,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 523 lines (agents will skim or truncate it)"
+    "too long: 556 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "rclone/rclone",
-   "stars": 61762,
+   "stars": 61829,
    "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azur",
-   "sha": "ef60470c51e7256375de14f0cf7276f2b32e230a",
+   "sha": "d4681adba8e7573263827483f2b61f73973863c6",
    "branch": "master",
    "score": 80,
    "lines": 136,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
+   "repo": "multica-ai/multica",
+   "stars": 61146,
+   "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+   "sha": "bd76c98ed268180518da6c217ea1fe35f3a6db10",
+   "branch": "main",
+   "score": 80,
+   "lines": 74,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": [
+    "line 25: `apps/docs/content/docs/developers/conventions` was not found in the repo"
+   ]
+  },
+  {
    "repo": "MemPalace/mempalace",
-   "stars": 60933,
+   "stars": 61058,
    "description": "The best-benchmarked open-source AI memory system. And it's free.",
-   "sha": "bcfca4e6cfe6f060912d5cd87ca771d5e7babe7a",
+   "sha": "cf4cbcad042e71bc20333d6afe71ee164ae92ef6",
    "branch": "develop",
    "score": 80,
    "lines": 136,
    "symlink_to": "CLAUDE.md",
    "missing": [
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
-   "repo": "multica-ai/multica",
-   "stars": 60441,
-   "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-   "sha": "ed01369eac1a75de0bf2c033bf6e18b3f9d92acb",
-   "branch": "main",
-   "score": 80,
-   "lines": 66,
-   "symlink_to": null,
-   "missing": [
-    "no fenced block with commands",
-    "fewer than four commands listed"
-   ],
-   "stale": [
-    "line 17: `apps/docs/content/docs/developers/conventions` was not found in the repo"
-   ]
-  },
-  {
    "repo": "aaif-goose/goose",
-   "stars": 57656,
+   "stars": 57964,
    "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
-   "sha": "6c4ab23bb97632e3a166c87c98bfd5fdb9c194a8",
+   "sha": "d7dcf763dfddd8e2fe123320fcee593c555406e6",
    "branch": "main",
    "score": 80,
    "lines": 132,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 105: `ui/desktop/src/api` was not found in the repo"
@@ -534,41 +566,43 @@
   },
   {
    "repo": "avelino/awesome-go",
-   "stars": 199583,
+   "stars": 200870,
    "description": "A curated list of awesome Go frameworks, libraries and software",
-   "sha": "d3d517bf8eb44120c565ccb225db11c3a4163761",
+   "sha": "05168b355fe2377cbf39485994c1523c13e268e9",
    "branch": "main",
    "score": 75,
-   "lines": 54,
+   "lines": 61,
    "symlink_to": null,
    "missing": [
     "no fenced block with commands",
     "fewer than four commands listed",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "koala73/worldmonitor",
-   "stars": 94718,
+   "stars": 95902,
    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, ",
-   "sha": "054411a6ad21e6dbfe5a396d63abe7ae3acc74f4",
+   "sha": "fc6385fa28e912635e49daad3eeb36b9dfb3a067",
    "branch": "main",
    "score": 75,
-   "lines": 125,
+   "lines": 126,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "fewer than four commands listed",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "lobehub/lobehub",
-   "stars": 86671,
+   "stars": 86808,
    "description": "\ud83e\udd2f LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better e",
-   "sha": "6bfec753ecc7484901ae3136185337f3cbbd7f69",
+   "sha": "ed829178f39eed9ea69b341985169c49c9613626",
    "branch": "canary",
    "score": 75,
    "lines": 201,
@@ -576,31 +610,33 @@
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading",
-    "long: 201 lines (over 180 misses the length points)"
+    "long: 201 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "mvanhorn/last30days-skill",
-   "stars": 84414,
+   "stars": 86321,
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ source",
-   "sha": "930df75c30e135cb812d0284cbf1a33d536b7f07",
+   "sha": "827d1080b3dfde26158dc8705176d3dfbef8061c",
    "branch": "main",
    "score": 75,
-   "lines": 119,
+   "lines": 120,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "vague rule: \"best practices\" (line 10)"
+    "vague rule: \"best practices\" (line 10)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "grafana/grafana",
-   "stars": 78546,
+   "stars": 78643,
    "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Promet",
-   "sha": "f293200029fa95d6a11f2e41be737520e671df44",
+   "sha": "245bff35ca89776c537c1ed55b659210c4298789",
    "branch": "main",
    "score": 75,
    "lines": 190,
@@ -608,15 +644,16 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "long: 190 lines (over 180 misses the length points)"
+    "long: 190 lines (over 180 misses the length points)",
+    "`## Code Review Rules` has fewer than two rules"
    ],
    "stale": []
   },
   {
    "repo": "coreyhaines31/marketingskills",
-   "stars": 66300,
+   "stars": 67516,
    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-   "sha": "913b9028f33948979784d5fe012f604d42eb9b7c",
+   "sha": "90606af73c0848bc7d86e011a2e305c83961e0b3",
    "branch": "main",
    "score": 75,
    "lines": 293,
@@ -624,15 +661,16 @@
    "missing": [
     "no scope line or scope heading",
     "too long: 293 lines (agents will skim or truncate it)",
-    "vague rule: \"best practices\" (line 147)"
+    "vague rule: \"best practices\" (line 147)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "tw93/Pake",
-   "stars": 64453,
+   "stars": 64629,
    "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
-   "sha": "5bbee0a7ebf4f3cbea5f06ba315efaf87a23e82b",
+   "sha": "d16d66f6670b83e90fa851755285671f03555dd0",
    "branch": "main",
    "score": 75,
    "lines": 141,
@@ -640,22 +678,24 @@
    "missing": [
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "rustdesk/rustdesk",
-   "stars": 135352,
+   "stars": 136684,
    "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-   "sha": "8405eaedbe4d817a3bd7dc1defe109944f9cd64c",
+   "sha": "51e32937abebe71d2c797188e14c411c8791a03b",
    "branch": "master",
    "score": 70,
-   "lines": 248,
+   "lines": 259,
    "symlink_to": null,
    "missing": [
     "no done/verify/validation section",
-    "too long: 248 lines (agents will skim or truncate it)"
+    "too long: 259 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 94: `flutter/web/js` was not found in the repo",
@@ -664,31 +704,33 @@
   },
   {
    "repo": "paperclipai/paperclip",
-   "stars": 121885,
+   "stars": 123424,
    "description": "The open-source app everyone uses to manage agents at work",
-   "sha": "f2310483434c548385e897b7ebea182f8ea447cd",
+   "sha": "cb18bbeb6779bd4fb996d410b829a3dd6e23b2b0",
    "branch": "master",
    "score": 70,
-   "lines": 222,
+   "lines": 226,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
-    "too long: 222 lines (agents will skim or truncate it)"
+    "too long: 226 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "nexu-io/open-design",
-   "stars": 112234,
+   "stars": 112971,
    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, present",
-   "sha": "b7b1fc18b5e15c70f8fc50b183a04c4325bcea8b",
+   "sha": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
    "branch": "main",
    "score": 70,
    "lines": 504,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
-    "too long: 504 lines (agents will skim or truncate it)"
+    "too long: 504 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 21: `apps/nextjs` was not found in the repo",
@@ -699,9 +741,9 @@
   },
   {
    "repo": "zed-industries/zed",
-   "stars": 96843,
+   "stars": 97340,
    "description": "Code at the speed of thought \u2013 Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-   "sha": "635c316ad0416d98d06e4d6f2262bb8b85fc6e43",
+   "sha": "424843ec7fd80495be12ed3d7daaa4f4dbc4dacf",
    "branch": "main",
    "score": 70,
    "lines": 186,
@@ -710,13 +752,14 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "long: 186 lines (over 180 misses the length points)",
-    "vague rule: \"be careful\" (line 7)"
+    "vague rule: \"be careful\" (line 7)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "nvm-sh/nvm",
-   "stars": 96336,
+   "stars": 96497,
    "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
    "sha": "2c3c81460220c3164d991cfcd68f130dc85e25e2",
    "branch": "master",
@@ -727,45 +770,48 @@
     "no scope line or scope heading",
     "too long: 471 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 382)",
-    "vague rule: \"be careful\" (line 422)"
+    "vague rule: \"be careful\" (line 422)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "career-ops-hq/career-ops",
-   "stars": 88489,
-   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly",
-   "sha": "51f070815866c31d53b59750bc60e1df2cb54af3",
+   "stars": 89774,
+   "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of compani",
+   "sha": "757b68f34aa7d89dc204a55b9b7f52f8c1962211",
    "branch": "main",
    "score": 70,
-   "lines": 273,
+   "lines": 278,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
-    "too long: 273 lines (agents will skim or truncate it)"
+    "too long: 278 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "apache/superset",
-   "stars": 75921,
+   "stars": 76046,
    "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
-   "sha": "53b8637fdd37466dbf38c34ee1562409b230e053",
+   "sha": "b8a25ee5c71a222352eff43c22a1e559013d700a",
    "branch": "master",
    "score": 70,
-   "lines": 335,
+   "lines": 336,
    "symlink_to": null,
    "missing": [
     "no scope line or scope heading",
-    "too long: 335 lines (agents will skim or truncate it)",
+    "too long: 336 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 42)",
-    "vague rule: \"best practices\" (line 255)"
+    "vague rule: \"best practices\" (line 256)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "thedaviddias/Front-End-Checklist",
-   "stars": 75013,
+   "stars": 75065,
    "description": "\ud83d\uddc2 The essential checklist for modern web development, for humans and AI agents",
    "sha": "4bab469fa87246679a299596e619e730a174e1f9",
    "branch": "main",
@@ -776,15 +822,16 @@
     "no scope line or scope heading",
     "too long: 330 lines (agents will skim or truncate it)",
     "vague rule: \"best practices\" (line 141)",
-    "vague rule: \"best practices\" (line 203)"
+    "vague rule: \"best practices\" (line 203)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "affaan-m/ECC",
-   "stars": 322836,
+   "stars": 325957,
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code",
-   "sha": "a708b41a936c9aeb073f5cf0baaa4b5ff003f7ad",
+   "sha": "6dbeeef5bfb97ecfca22fd1b4f3653cf6945af12",
    "branch": "main",
    "score": 65,
    "lines": 223,
@@ -792,29 +839,31 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 223 lines (agents will skim or truncate it)"
+    "too long: 223 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "anomalyco/opencode",
-   "stars": 233055,
+   "stars": 234925,
    "description": "The open source coding agent.",
-   "sha": "4c71b4768e725fbc71c39a58a43428ca2a08b0fe",
+   "sha": "415d217bc37d036d50723182dcf48aa2b53aa76a",
    "branch": "dev",
    "score": 65,
-   "lines": 232,
+   "lines": 233,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading",
-    "too long: 232 lines (agents will skim or truncate it)"
+    "too long: 233 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "f/prompts.chat",
-   "stars": 180027,
+   "stars": 180461,
    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organizat",
    "sha": "0b5fb18b0302d9d49e22eb5b7c9ab071885bf468",
    "branch": "main",
@@ -824,45 +873,31 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 268 lines (agents will skim or truncate it)"
+    "too long: 268 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "garrytan/gstack",
-   "stars": 144015,
+   "stars": 145201,
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and ot",
-   "sha": "895b7a52e33e0f5da6e0bfb819523bfba284c29c",
+   "sha": "6c7cbe33ea3b2b79799c6a38b6604b89a47fe9ca",
    "branch": "main",
    "score": 65,
-   "lines": 278,
+   "lines": 280,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading",
-    "too long: 278 lines (agents will skim or truncate it)"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "kubernetes/kubernetes",
-   "stars": 128900,
-   "description": "Production-Grade Container Scheduling and Management",
-   "sha": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210",
-   "branch": "master",
-   "score": 65,
-   "lines": 39,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
+    "too long: 280 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "JuliusBrussee/caveman",
-   "stars": 126742,
+   "stars": 127960,
    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original reco",
    "sha": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
    "branch": "main",
@@ -872,17 +907,35 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 101: uses `npm`, but the repo is locked with pnpm-lock.yaml (pnpm)"
    ]
   },
   {
+   "repo": "kubernetes/kubernetes",
+   "stars": 127850,
+   "description": "Production-Grade Container Scheduling and Management",
+   "sha": "3d02f0c1aebc4900ac74f1f108d62d1f89ed10c9",
+   "branch": "master",
+   "score": 65,
+   "lines": 39,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
    "repo": "browser-use/browser-use",
-   "stars": 123462,
+   "stars": 124020,
    "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
-   "sha": "b9e14693e63f32154d30ba1959d7f83ac35800ab",
+   "sha": "68dd14f0b5203a086dac0f50acee6b3322e4bd7f",
    "branch": "main",
    "score": 65,
    "lines": 50,
@@ -890,15 +943,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "mrdoob/three.js",
-   "stars": 121170,
+   "stars": 121872,
    "description": "JavaScript 3D Library.",
-   "sha": "3aa5a9dd62b4f17087edbcc8a60a2477f12662d5",
+   "sha": "37a5bebd9840d0841e189a6fcdc811bc76bb1981",
    "branch": "dev",
    "score": 65,
    "lines": 43,
@@ -906,15 +960,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no fenced block with commands",
-    "fewer than four commands listed"
+    "fewer than four commands listed",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "supabase/supabase",
-   "stars": 115972,
+   "stars": 116256,
    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-   "sha": "e9556b7752affe9891c16e0e2671a8045ac4c34f",
+   "sha": "9e70cd824f7344e63479f01fc021457c6ad02dc0",
    "branch": "master",
    "score": 65,
    "lines": 72,
@@ -922,7 +977,8 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 46: `supabase/functions/common/database-types.ts` was not found in the repo"
@@ -930,7 +986,7 @@
   },
   {
    "repo": "localsend/localsend",
-   "stars": 103910,
+   "stars": 105266,
    "description": "An open-source cross-platform alternative to AirDrop",
    "sha": "c9c3e3fc01fbf96a835838b067a30f51787344bc",
    "branch": "main",
@@ -940,15 +996,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "microsoft/playwright",
-   "stars": 102509,
+   "stars": 103032,
    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
-   "sha": "5b2e4316f09a0dd4f2284ada2fbbbdd5eac1efb2",
+   "sha": "f0ced22adb5b4f34c082e198f99ac033b08c89be",
    "branch": "main",
    "score": 65,
    "lines": 195,
@@ -956,15 +1013,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "long: 195 lines (over 180 misses the length points)"
+    "long: 195 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "mui/material-ui",
-   "stars": 99485,
+   "stars": 99520,
    "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
-   "sha": "18d0d93883e52ef6ce731b00105ef40b811315a2",
+   "sha": "23c3ded7d057b9f561f4901fdd65fd0b1376296b",
    "branch": "master",
    "score": 65,
    "lines": 268,
@@ -972,15 +1030,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading",
-    "too long: 268 lines (agents will skim or truncate it)"
+    "too long: 268 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "Stirling-Tools/Stirling-PDF",
-   "stars": 98840,
+   "stars": 99369,
    "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
-   "sha": "bc6f10b5f00bc3b0d723ad5fa32b8ffbbf8c2a54",
+   "sha": "f579bac465c3b599f10b042863349127a7cd3de5",
    "branch": "main",
    "score": 65,
    "lines": 563,
@@ -988,33 +1047,18 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 563 lines (agents will skim or truncate it)"
+    "too long: 563 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 463: `scripts/convert_properties_to_json.py` was not found in the repo"
    ]
   },
   {
-   "repo": "Ebony-Vinyl/dsh-our-free-model",
-   "stars": 98300,
-   "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, ",
-   "sha": "f1445642d010f7b262e1b6347259a759df068de1",
-   "branch": "main",
-   "score": 65,
-   "lines": 76,
-   "symlink_to": null,
-   "missing": [
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no testing instructions"
-   ],
-   "stale": []
-  },
-  {
    "repo": "cheaper-inference/OmniRoute",
-   "stars": 94068,
-   "description": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware ",
-   "sha": "e78369b51c62d2012dd5c6fdb946ad1da474b9c4",
+   "stars": 95343,
+   "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware ",
+   "sha": "58f77542f032eadf51ca06b19947dd2cbfc2aa9c",
    "branch": "release/v3.8.56",
    "score": 65,
    "lines": 333,
@@ -1022,15 +1066,16 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 333 lines (agents will skim or truncate it)"
+    "too long: 333 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "sveltejs/svelte",
-   "stars": 90240,
+   "stars": 90300,
    "description": "web development for the rest of us",
-   "sha": "d45ebd9cbd32f35fe87addef609491f4a4857cdf",
+   "sha": "bd4f4bd3d451ededfea2fdbb43f9d4cb497b3645",
    "branch": "main",
    "score": 65,
    "lines": 53,
@@ -1038,15 +1083,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "storytold/photocraft",
-   "stars": 84510,
+   "stars": 85362,
    "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-   "sha": "3dfa69e08820bc35a672e5a2cbedf3ee7e8c5b1d",
+   "sha": "0c80f4851759069546d227658a0bcba34a8895d8",
    "branch": "main",
    "score": 65,
    "lines": 99,
@@ -1054,13 +1100,14 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ruvnet/ruflo",
-   "stars": 84320,
+   "stars": 84854,
    "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. ",
    "sha": "9c032d260830b225d9c75e995d664b1a8cdfe625",
    "branch": "main",
@@ -1070,7 +1117,8 @@
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading",
-    "too long: 707 lines (agents will skim or truncate it)"
+    "too long: 707 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 169: runs `hello.js`, which was not found in the repo"
@@ -1078,9 +1126,9 @@
   },
   {
    "repo": "rohitg00/ai-engineering-from-scratch",
-   "stars": 83243,
+   "stars": 83790,
    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-   "sha": "ac53ac7987889b1889f08c5a34f339c024f314cd",
+   "sha": "33726353c8f555baa3bc2800ae3e5a920983af5a",
    "branch": "main",
    "score": 65,
    "lines": 359,
@@ -1088,15 +1136,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading",
-    "too long: 359 lines (agents will skim or truncate it)"
+    "too long: 359 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "caddyserver/caddy",
-   "stars": 80193,
+   "stars": 80301,
    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
-   "sha": "23ef0d17ecbf79da414e48e2918886d4d1356d34",
+   "sha": "5e8b49ad6fd12e6509f48b92b66b8c1416917f09",
    "branch": "master",
    "score": 65,
    "lines": 241,
@@ -1104,51 +1153,54 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 241 lines (agents will skim or truncate it)"
+    "too long: 241 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "elastic/elasticsearch",
-   "stars": 79499,
+   "stars": 79629,
    "description": "Free and Open Source, Distributed, RESTful Search Engine",
-   "sha": "deb3d99552f3920e3941d7a3fd77ff049906003e",
+   "sha": "713d8f587df5fb272c7b0ea90cd4c0e4c1dd07fa",
    "branch": "main",
    "score": 65,
-   "lines": 201,
+   "lines": 204,
    "symlink_to": null,
    "missing": [
     "no fenced block with commands",
     "fewer than four commands listed",
     "no scope line or scope heading",
-    "long: 201 lines (over 180 misses the length points)",
-    "vague rule: \"best practices\" (line 157)"
+    "long: 204 lines (over 180 misses the length points)",
+    "vague rule: \"best practices\" (line 157)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": null
   },
   {
    "repo": "strapi/strapi",
-   "stars": 73629,
+   "stars": 73627,
    "description": "\ud83d\ude80 Strapi is the leading open-source headless CMS. It\u2019s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
-   "sha": "384e51578c1bbdaecb128a4281f4ba044b330101",
+   "sha": "d7dc428a40ae6aa75f3f86dc993ff7fe613a4c5a",
    "branch": "develop",
    "score": 65,
-   "lines": 271,
+   "lines": 270,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no scope line or scope heading",
-    "too long: 271 lines (agents will skim or truncate it)"
+    "too long: 270 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
-    "line 63: `packages/core/content-manager/server/src/content-types` was not found in the repo"
+    "line 62: `packages/core/content-manager/server/src/content-types` was not found in the repo"
    ]
   },
   {
    "repo": "microsoft/AI-For-Beginners",
-   "stars": 71837,
+   "stars": 72104,
    "description": "12 Weeks, 24 Lessons, AI for All!",
-   "sha": "433206068533e1c1e8703b5ddfc3a621f540867c",
+   "sha": "46ee499a1a394a39e0dede586361d477fa982d25",
    "branch": "main",
    "score": 65,
    "lines": 238,
@@ -1156,50 +1208,14 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 238 lines (agents will skim or truncate it)"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "code-yeongyu/oh-my-openagent",
-   "stars": 71518,
-   "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
-   "sha": "781bb06b8c5062d9602c32dafe80093e9ddb662f",
-   "branch": "dev",
-   "score": 65,
-   "lines": 471,
-   "symlink_to": null,
-   "missing": [
-    "no done/verify/validation section",
-    "no scope line or scope heading",
-    "too long: 471 lines (agents will skim or truncate it)"
-   ],
-   "stale": [
-    "line 223: `.agents/plugins/marketplace.json` was not found in the repo",
-    "line 462: `.cursor/rules` was not found in the repo",
-    "line 462: `.github/instructions` was not found in the repo",
-    "line 462: `.github/copilot-instructions.md` was not found in the repo"
-   ]
-  },
-  {
-   "repo": "mem0ai/mem0",
-   "stars": 70486,
-   "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-   "sha": "50d6f4435b39a94fcc410fc25b45e237849d3bc5",
-   "branch": "main",
-   "score": 65,
-   "lines": 175,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
+    "too long: 238 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "Nutlope/hallmark",
-   "stars": 70267,
+   "stars": 71770,
    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
    "sha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
    "branch": "main",
@@ -1209,15 +1225,55 @@
    "missing": [
     "no heading saying what this repo is",
     "fewer than two explicit never/do-not rules",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "code-yeongyu/oh-my-openagent",
+   "stars": 71614,
+   "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+   "sha": "e8df72e701fb75d6b38f728e7fee7fb21a6822df",
+   "branch": "dev",
+   "score": 65,
+   "lines": 468,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 468 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": [
+    "line 223: `.agents/plugins/marketplace.json` was not found in the repo",
+    "line 459: `.cursor/rules` was not found in the repo",
+    "line 459: `.github/instructions` was not found in the repo",
+    "line 459: `.github/copilot-instructions.md` was not found in the repo"
+   ]
+  },
+  {
+   "repo": "mem0ai/mem0",
+   "stars": 70777,
+   "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+   "sha": "01e71093f862b7a76d83384433f7be3a955da06e",
+   "branch": "main",
+   "score": 65,
+   "lines": 175,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "prometheus/prometheus",
-   "stars": 68455,
+   "stars": 68478,
    "description": "The Prometheus monitoring system and time series database.",
-   "sha": "c7aa3888fe32ff20ef13a0c40c3a1e291b2f20fc",
+   "sha": "032e10b20723050d460ef9c273c4321e5af207b5",
    "branch": "main",
    "score": 65,
    "lines": 176,
@@ -1225,15 +1281,33 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "vague rule: \"best practices\" (line 128)"
+    "vague rule: \"best practices\" (line 128)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "Niko1221/Strata",
+   "stars": 67097,
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia",
+   "sha": "69332f62ec804194c8c32070e49c8bf4610a96a8",
+   "branch": "main",
+   "score": 65,
+   "lines": 135,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "warpdotdev/warp",
-   "stars": 66321,
+   "stars": 66378,
    "description": "Warp is an agentic development environment, born out of the terminal.",
-   "sha": "54f0b85805bb112c7b23693bd81753bc1897d731",
+   "sha": "1250905b1310caea993c354b5a902bcdabbca590",
    "branch": "master",
    "score": 65,
    "lines": 252,
@@ -1242,15 +1316,16 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "too long: 252 lines (agents will skim or truncate it)",
-    "vague rule: \"best practices\" (line 226)"
+    "vague rule: \"best practices\" (line 226)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "traefik/traefik",
-   "stars": 66049,
+   "stars": 66065,
    "description": "The Cloud Native Application Proxy",
-   "sha": "6b49c6ccf77487cdbf05b3ff225d0b0721797d50",
+   "sha": "65afa7ef5788e1bbbb4f2185d05ab6d473f06ee5",
    "branch": "master",
    "score": 65,
    "lines": 148,
@@ -1258,31 +1333,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "Niko1221/Strata",
-   "stars": 63365,
-   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia",
-   "sha": "53f58154dc32c889d34be7ccd2a0985fc4fa97c7",
-   "branch": "main",
-   "score": 65,
-   "lines": 104,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "twentyhq/twenty",
-   "stars": 62251,
+   "stars": 62500,
    "description": "The open alternative to Salesforce, designed for AI.",
-   "sha": "8f77c52463cdbba53083e5497785623cf61e4853",
+   "sha": "93eee11a71c8ab550b5f6db75bb80a50c35767c0",
    "branch": "main",
    "score": 65,
    "lines": 62,
@@ -1290,34 +1350,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": null
   },
   {
-   "repo": "router-for-me/CLIProxyAPI",
-   "stars": 60665,
-   "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing",
-   "sha": "466d4c96b57575601b078317a09e5ee12a142f54",
-   "branch": "main",
-   "score": 65,
-   "lines": 64,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": [
-    "line 28: `internal/api/modules/amp` was not found in the repo",
-    "line 38: `internal/usage` was not found in the repo"
-   ]
-  },
-  {
    "repo": "K-Dense-AI/scientific-agent-skills",
-   "stars": 60550,
+   "stars": 61179,
    "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use val",
-   "sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+   "sha": "e4e38c16181e688f379e7fbe287a9fae882b447d",
    "branch": "main",
    "score": 65,
    "lines": 380,
@@ -1325,15 +1367,36 @@
    "missing": [
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 380 lines (agents will skim or truncate it)"
+    "too long: 380 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
+   "repo": "router-for-me/CLIProxyAPI",
+   "stars": 61074,
+   "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing",
+   "sha": "d5188c8374c4d56b4981921ce016b9be9680dd3b",
+   "branch": "main",
+   "score": 65,
+   "lines": 68,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": [
+    "line 28: `internal/api/modules/amp` was not found in the repo",
+    "line 38: `internal/usage` was not found in the repo"
+   ]
+  },
+  {
    "repo": "ultralytics/yolov5",
-   "stars": 58381,
+   "stars": 58392,
    "description": "Ultralytics YOLOv5 in PyTorch for object detection, instance segmentation, classification, training, and export.",
-   "sha": "97def9862e929708fa79f680ce9292490de75543",
+   "sha": "8d8270161800e06d0220d7440aeab335aa2446ba",
    "branch": "master",
    "score": 65,
    "lines": 56,
@@ -1341,15 +1404,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "remix-run/react-router",
-   "stars": 56669,
+   "stars": 56671,
    "description": "Declarative routing for React",
-   "sha": "aac4c5987ae2ed537d38f1e26279d12b65805595",
+   "sha": "0cdfce8f8ce17b8cacf7fdc5ce1cdb09d16237ea",
    "branch": "main",
    "score": 65,
    "lines": 167,
@@ -1357,15 +1421,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "vercel-labs/agent-browser",
-   "stars": 56271,
+   "stars": 56625,
    "description": "Browser automation CLI for AI agents",
-   "sha": "d0f06133e8e30f699c6ac7d435e4dd04c899beea",
+   "sha": "04a1760c08d130cb8d2da1073d1f9cb5a7b6503d",
    "branch": "main",
    "score": 65,
    "lines": 170,
@@ -1373,13 +1438,14 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "obra/superpowers",
-   "stars": 337779,
+   "stars": 341539,
    "description": "An agentic skills framework & software development methodology that works.",
    "sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "branch": "main",
@@ -1390,13 +1456,14 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "TheAlgorithms/Python",
-   "stars": 226809,
+   "stars": 226889,
    "description": "All Algorithms implemented in Python",
    "sha": "9059f70e80e3be3c987b9e7c20d63f5053b0d440",
    "branch": "master",
@@ -1407,15 +1474,16 @@
     "no heading saying what this repo is",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ohmyzsh/ohmyzsh",
-   "stars": 191205,
+   "stars": 191435,
    "description": "\ud83d\ude43 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git,",
-   "sha": "119916dfc2629d3878b9b7ab33282249ac1856e1",
+   "sha": "ed33bfec5bad16c62298af5b2a45a18c41eff314",
    "branch": "master",
    "score": 60,
    "lines": 34,
@@ -1424,32 +1492,34 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "Significant-Gravitas/AutoGPT",
-   "stars": 188511,
+   "stars": 188660,
    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own inf",
-   "sha": "985cf6eeb973637f7b77c41e94830c247014b891",
+   "sha": "4fe1e32e4814e7f5f0984c1188d273627c16398c",
    "branch": "master",
    "score": 60,
-   "lines": 150,
+   "lines": 151,
    "symlink_to": null,
    "missing": [
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "langflow-ai/langflow",
-   "stars": 157278,
+   "stars": 157407,
    "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-   "sha": "cd11f71272941a78ba40f7139026988d90a47eaf",
+   "sha": "28adacade959d86f06041b86154a5cdefc86b3f1",
    "branch": "main",
    "score": 60,
    "lines": 259,
@@ -1458,7 +1528,8 @@
     "no done/verify/validation section",
     "no scope line or scope heading",
     "too long: 259 lines (agents will skim or truncate it)",
-    "vague rule: \"best practices\" (line 209)"
+    "vague rule: \"best practices\" (line 209)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 187: `src/frontend/src/icons/YourIcon` was not found in the repo",
@@ -1467,9 +1538,9 @@
   },
   {
    "repo": "yangshun/tech-interview-handbook",
-   "stars": 143955,
+   "stars": 144054,
    "description": "Curated coding interview preparation materials for busy software engineers",
-   "sha": "e1d28e8886c0b6ff3e50da991ce0e895134ddc59",
+   "sha": "6828445a762d4bdb5bc614c4affeb41535714e0f",
    "branch": "main",
    "score": 60,
    "lines": 76,
@@ -1478,32 +1549,34 @@
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "react/react-native",
-   "stars": 127120,
+   "stars": 127177,
    "description": "A framework for building native applications using React",
-   "sha": "29bc5eae94a3263f43e280c468e934ce8d40c91d",
+   "sha": "3d75688d9b0da8150ad9c88a05bb18dc762701b8",
    "branch": "main",
    "score": 60,
-   "lines": 97,
+   "lines": 98,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "addyosmani/agent-skills",
-   "stars": 124739,
+   "stars": 126004,
    "description": "Production-grade engineering skills for AI coding agents.",
-   "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
    "branch": "main",
    "score": 60,
    "lines": 93,
@@ -1512,30 +1585,32 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "vllm-project/vllm",
-   "stars": 98878,
+   "stars": 99252,
    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-   "sha": "5ebc2038b252942fcd2a7c50f688deedf48dea31",
+   "sha": "d743315c93bb45410426d4e819dbd9f076092cf9",
    "branch": "main",
    "score": 60,
-   "lines": 67,
+   "lines": 72,
    "symlink_to": null,
    "missing": [
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "microsoft/Web-Dev-For-Beginners",
-   "stars": 97332,
+   "stars": 97348,
    "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
    "sha": "7e700814d51ec0ad2fad6e17283db404c1130733",
    "branch": "main",
@@ -1546,15 +1621,16 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "OpenHands/OpenHands",
-   "stars": 95547,
+   "stars": 95988,
    "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
-   "sha": "ac6aaa08b3795f7bcbf6342fe9fa2f5f7a5ec553",
+   "sha": "e0e833d08c8694f62eed11fe80cf8715852c5023",
    "branch": "main",
    "score": 60,
    "lines": 136,
@@ -1563,34 +1639,16 @@
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
-   "repo": "modelcontextprotocol/servers",
-   "stars": 92867,
-   "description": "Model Context Protocol Reference Servers",
-   "sha": "172e0d52ae4add9ce7bbade3bfa842fce34157ce",
-   "branch": "main",
-   "score": 60,
-   "lines": 849,
-   "symlink_to": null,
-   "missing": [
-    "no done/verify/validation section",
-    "no scope line or scope heading",
-    "too long: 849 lines (agents will skim or truncate it)",
-    "vague rule: \"best practices\" (line 454)"
-   ],
-   "stale": [
-    "line 244: `.github/dependabot.yml` was not found in the repo"
-   ]
-  },
-  {
    "repo": "home-assistant/core",
-   "stars": 92860,
+   "stars": 93062,
    "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
-   "sha": "3c7ba817d7a7439c4f8e299aa23ee8b3945ac29c",
+   "sha": "6aff90117c186fd6245c19eecdf16d6caea3c8bc",
    "branch": "dev",
    "score": 60,
    "lines": 83,
@@ -1599,15 +1657,36 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
+   "repo": "modelcontextprotocol/servers",
+   "stars": 93057,
+   "description": "Model Context Protocol Reference Servers",
+   "sha": "27190e142ff46b7795382ebdb54bff916d751726",
+   "branch": "main",
+   "score": 60,
+   "lines": 851,
+   "symlink_to": null,
+   "missing": [
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "too long: 851 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 456)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": [
+    "line 246: `.github/dependabot.yml` was not found in the repo"
+   ]
+  },
+  {
    "repo": "protocolbuffers/protobuf",
-   "stars": 72226,
+   "stars": 72253,
    "description": "Protocol Buffers - Google's data interchange format",
-   "sha": "a97ef5618e399db962d9504693ed969030e65a22",
+   "sha": "41d7076d14aea03dfac99e5f4553504ce5a188c0",
    "branch": "main",
    "score": 60,
    "lines": 160,
@@ -1616,15 +1695,16 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "apache/echarts",
-   "stars": 67946,
+   "stars": 67998,
    "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
-   "sha": "0be78660a549db06a1539282430509ba92ab8dfe",
+   "sha": "51b1f214ab522b2737f2833b43a55b42fa219dc2",
    "branch": "master",
    "score": 60,
    "lines": 82,
@@ -1633,7 +1713,8 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "fewer than two explicit never/do-not rules",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 59: `src/echarts` was not found in the repo"
@@ -1641,9 +1722,9 @@
   },
   {
    "repo": "ChromeDevTools/chrome-devtools-mcp",
-   "stars": 63627,
+   "stars": 64030,
    "description": "Chrome DevTools for coding agents",
-   "sha": "111def7863257b7a41e67f84f6a59dbb005f639a",
+   "sha": "b395df2b7ee4c4f8f1713e813cc05d71806c9b64",
    "branch": "main",
    "score": 60,
    "lines": 152,
@@ -1652,7 +1733,8 @@
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 52: runs `McpContext.js`, which was not found in the repo"
@@ -1660,9 +1742,9 @@
   },
   {
    "repo": "penpot/penpot",
-   "stars": 63471,
+   "stars": 63665,
    "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
-   "sha": "1e4ee553129f09ca604859244bece37bbb647d6d",
+   "sha": "71af86029e2d12d4b59e862bd53840972ac8ad29",
    "branch": "develop",
    "score": 60,
    "lines": 103,
@@ -1671,15 +1753,16 @@
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "pi-hole/pi-hole",
-   "stars": 62735,
+   "stars": 62925,
    "description": "A black hole for Internet advertisements",
-   "sha": "f7c0220e63e753c664a1ec08d42d6b647b86005d",
+   "sha": "f961c0b318cbfdb2e3e628e2f60c35952a915968",
    "branch": "master",
    "score": 60,
    "lines": 55,
@@ -1688,15 +1771,16 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "alibaba/open-code-review",
-   "stars": 59416,
+   "stars": 59742,
    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis",
-   "sha": "868682e1f1e2203a330e5f1b1ea10741ecfec850",
+   "sha": "b3d51d1260798705a67a6e771b5d2c1b35d1bc79",
    "branch": "main",
    "score": 60,
    "lines": 72,
@@ -1705,49 +1789,34 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "rails/rails",
-   "stars": 59068,
+   "stars": 59139,
    "description": "Ruby on Rails",
-   "sha": "4c82917a1c498b5c8d4538b4a73d0441107eed3b",
+   "sha": "48ee3e8dc44d4d274cee94c5f1931f4796b1d824",
    "branch": "main",
    "score": 60,
-   "lines": 200,
+   "lines": 202,
    "symlink_to": null,
    "missing": [
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "long: 200 lines (over 180 misses the length points)"
+    "long: 202 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 193: `tools/release.rb` was not found in the repo"
    ]
   },
   {
-   "repo": "FuelLabs/fuel-core",
-   "stars": 56711,
-   "description": "Rust full node implementation of the Fuel v2 protocol.",
-   "sha": "e8288c121da2ada2210ded38a3aeec2c979ab108",
-   "branch": "master",
-   "score": 60,
-   "lines": 42,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "fewer than four commands listed",
-    "no testing instructions",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
    "repo": "bmad-code-org/BMAD-METHOD",
-   "stars": 56688,
+   "stars": 57108,
    "description": "Breakthrough Method for Agile Ai Driven Development",
    "sha": "466d3822ba28eeff215d08a52500b2aa4df06cf3",
    "branch": "main",
@@ -1758,52 +1827,34 @@
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
-   "repo": "CherryHQ/cherry-studio",
-   "stars": 54424,
-   "description": "Your AI workspace for models, agents, and productivity.",
-   "sha": "b16ccf0464fc91565ba7b3a90f1373bbb000c4b6",
-   "branch": "main",
-   "score": 60,
-   "lines": 71,
-   "symlink_to": "CLAUDE.md",
-   "missing": [
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "fewer than two explicit never/do-not rules",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "mozilla/pdf.js",
-   "stars": 54289,
-   "description": "PDF Reader in JavaScript",
-   "sha": "9c6a8476a30115733b887ae7b4ba5b7d0bdd6f40",
+   "repo": "FuelLabs/fuel-core",
+   "stars": 56706,
+   "description": "Rust full node implementation of the Fuel v2 protocol.",
+   "sha": "0eb050349fba3a2b41699e524427c8b0eb6c0d1a",
    "branch": "master",
    "score": 60,
-   "lines": 204,
+   "lines": 42,
    "symlink_to": null,
    "missing": [
-    "fewer than two explicit never/do-not rules",
-    "no done/verify/validation section",
+    "no heading saying what this repo is",
+    "fewer than four commands listed",
+    "no testing instructions",
     "no scope line or scope heading",
-    "long: 204 lines (over 180 misses the length points)"
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
-   "stale": [
-    "line 118: `web/viewer.mjs` was not found in the repo",
-    "line 180: `test/ref` was not found in the repo"
-   ]
+   "stale": []
   },
   {
    "repo": "huggingface/transformers",
-   "stars": 169815,
+   "stars": 170081,
    "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, f",
-   "sha": "0f49b1993d31c9fa375b8d224783ac0ed821e182",
+   "sha": "686b2359a1d06ad295afa08cd6f6751ce9b579e0",
    "branch": "main",
    "score": 55,
    "lines": 48,
@@ -1813,33 +1864,35 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "vague rule: \"be careful\" (line 20)"
+    "vague rule: \"be careful\" (line 20)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "pingdotgg/t3code",
-   "stars": 100417,
+   "stars": 107081,
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "sha": "e7db19382281c708eda98c300fc618bb0ddb9fbe",
+   "sha": "ae1d1ebca8ff66ae8a2d00cc9224be5e8452b232",
    "branch": "main",
    "score": 55,
-   "lines": 157,
+   "lines": 159,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
     "no scope line or scope heading",
-    "vague rule: \"be careful\" (line 41)"
+    "vague rule: \"be careful\" (line 41)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "jesseduffield/lazygit",
-   "stars": 84507,
+   "stars": 84586,
    "description": "simple terminal UI for git commands",
-   "sha": "1b9b9c4289f1dc62db863c7ebb3914a5e5cc4bc6",
+   "sha": "0747dc69c4e983e6acf2a7f80bcdf9aa1b3161ad",
    "branch": "master",
    "score": 55,
    "lines": 274,
@@ -1847,15 +1900,16 @@
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
-    "too long: 274 lines (agents will skim or truncate it)"
+    "too long: 274 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "usestrix/strix",
-   "stars": 80431,
+   "stars": 81436,
    "description": "Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
-   "sha": "394a652971850271bb838fd6e3976199bc7415ef",
+   "sha": "352d8da049f565b261fb0d9c90e52542358e51be",
    "branch": "main",
    "score": 55,
    "lines": 69,
@@ -1864,15 +1918,16 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "crewAIInc/crewAI",
-   "stars": 61871,
+   "stars": 62097,
    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work toge",
-   "sha": "f80a0fc2ef2704db64432ff11b74a7ee33db0915",
+   "sha": "1371d6078524ca511ceba7a005d350cf4485b84c",
    "branch": "main",
    "score": 55,
    "lines": 45,
@@ -1882,7 +1937,8 @@
     "no testing instructions",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "vague rule: \"best practices\" (line 8)"
+    "vague rule: \"best practices\" (line 8)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 38: `docs/v` was not found in the repo"
@@ -1890,27 +1946,28 @@
   },
   {
    "repo": "stablyai/orca",
-   "stars": 182595,
+   "stars": 200804,
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r",
-   "sha": "32e0e731254ee7bec8899a09f9d5ced9fd49d568",
+   "sha": "8c8eb4cc87bc1516979635c2a9f6ba86adb77700",
    "branch": "main",
    "score": 50,
-   "lines": 53,
+   "lines": 60,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "github/spec-kit",
-   "stars": 155541,
+   "stars": 156438,
    "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
-   "sha": "bc409e192640678d744d52857b557ae1a798b63c",
+   "sha": "ef49c03881f773da55019f50bc41156a6334ec43",
    "branch": "main",
    "score": 50,
    "lines": 82,
@@ -1919,33 +1976,53 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "fewer than two explicit never/do-not rules",
-    "no done/verify/validation section"
+    "no done/verify/validation section",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "pytorch/pytorch",
-   "stars": 105988,
+   "stars": 106217,
    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-   "sha": "cc9022f112bf4e428e788385cd51314b3b194334",
+   "sha": "b42b51a1b38ef2e68d0a444e69f1476b9339e108",
    "branch": "main",
    "score": 50,
-   "lines": 381,
+   "lines": 386,
    "symlink_to": "CLAUDE.md",
    "missing": [
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "too long: 381 lines (agents will skim or truncate it)",
-    "vague rule: \"best practices\" (line 346)"
+    "too long: 386 lines (agents will skim or truncate it)",
+    "vague rule: \"best practices\" (line 346)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "Ebony-Vinyl/dsh-our-free-model",
+   "stars": 100444,
+   "description": "\u65e0\u9700\u5176\u5b83\u64cd\u4f5c\uff0c\u5b89\u88c5\u5373\u53ef\u514d\u8d39\u4f7f\u7528kimi k3.1pro\uff0cdeepseek v4.1 flash\u7b49\u524d\u6cbf\u6a21\u578b\uff0c\u5b8c\u5168\u514d\u8d39\u4e0d\u9650\u91cf\uff0c\u672c\u5730 AI \u8def\u7531\u7f51\u5173 + Agent \u5ba2\u6237\u7aef\u63a5\u7ba1\uff1a\u590d\u7528\u5404\u5bb6\u5ba2\u6237\u7aef\u767b\u5f55\u6001\uff0c\u4e00\u952e\u4e3a\u4f60\u8bbe\u5907\u672c\u5730\u7684agent\u63a5\u5165 170+ \u5bb6\u6a21\u578b\u989d\u5ea6\uff0c\u7edf\u4e00 OpenAI / Ant",
+   "sha": "ae16a71cf651ecc25c1b55d7aeb3577dce963724",
+   "branch": "main",
+   "score": 50,
+   "lines": 78,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "oven-sh/bun",
-   "stars": 97368,
+   "stars": 97505,
    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager \u2013 all in one",
-   "sha": "390ff3d114005d990c20c00f8c5828caed93e5bc",
+   "sha": "00feebc7061abdae77a031a121d8e2faaf31297a",
    "branch": "main",
    "score": 50,
    "lines": 248,
@@ -1954,15 +2031,16 @@
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 248 lines (agents will skim or truncate it)"
+    "too long: 248 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": null
   },
   {
    "repo": "bytedance/deer-flow",
-   "stars": 86448,
+   "stars": 86665,
    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, suba",
-   "sha": "f9b8a5936662b1ae33973ca0b6519c8abc3f9b1c",
+   "sha": "13896534e833fff52022f63ffd7ff44147958351",
    "branch": "main",
    "score": 50,
    "lines": 126,
@@ -1971,7 +2049,8 @@
     "no heading saying what this repo is",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 50: `skills/custom` was not found in the repo"
@@ -1979,9 +2058,9 @@
   },
   {
    "repo": "remotion-dev/remotion",
-   "stars": 79484,
+   "stars": 80656,
    "description": "\ud83c\udfa5      Make videos programmatically with React",
-   "sha": "6334849095ea853a2a3b1ef50c96ec52372b801c",
+   "sha": "e3378694b32dbda5ca7224641d7bd24f5303a281",
    "branch": "main",
    "score": 50,
    "lines": 49,
@@ -1990,15 +2069,16 @@
     "no heading saying what this repo is",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ZhuLinsen/daily_stock_analysis",
-   "stars": 77340,
+   "stars": 77795,
    "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time n",
-   "sha": "c3baa0690c4043e7ce240bda608554fa1d10d58c",
+   "sha": "793ab637ea63d504260c4c7beae4385996dcc7c3",
    "branch": "main",
    "score": 50,
    "lines": 124,
@@ -2007,15 +2087,16 @@
     "no heading saying what this repo is",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "cline/cline",
-   "stars": 72252,
+   "stars": 72267,
    "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-   "sha": "df56020eed56a6f375e39f04746968d41d0b4df6",
+   "sha": "9989d14323e87ca176c90916100e9437751b9129",
    "branch": "main",
    "score": 50,
    "lines": 34,
@@ -2025,7 +2106,8 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 21: `apps/vscode/bin` was not found in the repo"
@@ -2033,9 +2115,9 @@
   },
   {
    "repo": "withastro/astro",
-   "stars": 64676,
+   "stars": 64773,
    "description": "The web framework for content-driven websites.",
-   "sha": "92e75abb84820c3882dadfc02afe98b7bae371b2",
+   "sha": "a41bed2d5dc202a17f3b8766083438bf0ee01e44",
    "branch": "main",
    "score": 50,
    "lines": 173,
@@ -2045,142 +2127,36 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "appwrite/appwrite",
-   "stars": 58911,
+   "stars": 59110,
    "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-   "sha": "788300e6bb0374a093d9201a4171bd06f3d5c785",
+   "sha": "0c6c6ec95fc9ebd15c9fcbb1e3fb5780dcd91e53",
    "branch": "main",
    "score": 50,
-   "lines": 335,
+   "lines": 334,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 335 lines (agents will skim or truncate it)"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "morluto/rea",
-   "stars": 499352,
-   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://",
-   "sha": "8484551fbb1d00cafe77460425f727d003ccb4d3",
-   "branch": "main",
-   "score": 45,
-   "lines": 99,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "openclaw/openclaw",
-   "stars": 396165,
-   "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-   "sha": "8721f1fa83378533e48f5ca82c3b50134d2ce9f5",
-   "branch": "main",
-   "score": 45,
-   "lines": 51,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": null
-  },
-  {
-   "repo": "twbs/bootstrap",
-   "stars": 175194,
-   "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-   "sha": "8fa855b5e91124cf57e43dfe6545450b7d23fb61",
-   "branch": "main",
-   "score": 45,
-   "lines": 112,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "clash-verge-rev/clash-verge-rev",
-   "stars": 164472,
-   "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-   "sha": "bc185b9465bfa9d17ed76c15641df4eebdb2149f",
-   "branch": "dev",
-   "score": 45,
-   "lines": 81,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 163710,
-   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "sha": "8b1c52645dde6310ec1e2635b26ee59cd54a28c1",
-   "branch": "main",
-   "score": 45,
-   "lines": 86,
-   "symlink_to": null,
-   "missing": [
-    "fewer than four commands listed",
-    "no testing instructions",
-    "fewer than two explicit never/do-not rules",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
+    "too long: 334 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
-    "line 47: runs `.agents/skills/ui-ux-pro-max/scripts/search.py`, which was not found in the repo"
+    "line 302: `app/config/collections/projects.php` was not found in the repo"
    ]
   },
   {
-   "repo": "harry0703/MoneyPrinterTurbo",
-   "stars": 149177,
-   "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
-   "sha": "7f2ab08431a6c2c867852418a40554f37c1830f5",
-   "branch": "main",
-   "score": 45,
-   "lines": 27,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "debpalash/VoiceStudio",
-   "stars": 127781,
-   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & ",
-   "sha": "a9855fc026b9344b87f33d2ed39dc3a520329451",
+   "repo": "morluto/rea",
+   "stars": 506152,
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://",
+   "sha": "195c78736a99b0353d7d375eb1baadc27ea8dd55",
    "branch": "main",
    "score": 45,
    "lines": 111,
@@ -2190,33 +2166,132 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
-   "repo": "earendil-works/pi",
-   "stars": 127134,
-   "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-   "sha": "2950b7420264c0f81581fd78f12ac5ef5bc21371",
+   "repo": "openclaw/openclaw",
+   "stars": 396554,
+   "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
+   "sha": "c17676d02e76a8b59f88a01907447f16c7340558",
    "branch": "main",
    "score": 45,
-   "lines": 162,
+   "lines": 52,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": null
+  },
+  {
+   "repo": "twbs/bootstrap",
+   "stars": 175221,
+   "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+   "sha": "c0ccacfea607fcb5258dbc013b3b35219c42b861",
+   "branch": "main",
+   "score": 45,
+   "lines": 112,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 166251,
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "sha": "3e3f09bd454a282ca9e23d13b6d9a427f97ad169",
+   "branch": "main",
+   "score": 45,
+   "lines": 86,
+   "symlink_to": null,
+   "missing": [
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": [
+    "line 47: runs `.agents/skills/ui-ux-pro-max/scripts/search.py`, which was not found in the repo"
+   ]
+  },
+  {
+   "repo": "harry0703/MoneyPrinterTurbo",
+   "stars": 150084,
+   "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
+   "sha": "3140927f3357baf0e6c5d7cde2c3a790fe787d6d",
+   "branch": "main",
+   "score": 45,
+   "lines": 27,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "stars": 132264,
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & ",
+   "sha": "9a4bdeb85c02bdc60c7f1378c03da728a2177d3e",
+   "branch": "main",
+   "score": 45,
+   "lines": 116,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "earendil-works/pi",
+   "stars": 127967,
+   "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "sha": "76fa27cec5eca0cf3e514d126476c47de3907308",
+   "branch": "main",
+   "score": 45,
+   "lines": 170,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "nodejs/node",
-   "stars": 123677,
+   "stars": 122653,
    "description": "Node.js JavaScript runtime \u2728\ud83d\udc22\ud83d\ude80\u2728",
-   "sha": "cd30a4c66fdb047c7bbb8bb025b4a83b9aa8935c",
+   "sha": "a24a9e0336ce688e73e94e570c47c229e99eaf27",
    "branch": "main",
    "score": 45,
    "lines": 60,
@@ -2226,33 +2301,16 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "papers-we-love/papers-we-love",
-   "stars": 112386,
-   "description": "Papers from the computer science community to read and discuss.",
-   "sha": "17d2a55e256274004544529f562a5d98c18085b7",
-   "branch": "main",
-   "score": 45,
-   "lines": 58,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no testing instructions",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "tt-a1i/archify",
-   "stars": 110222,
+   "stars": 112861,
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P",
-   "sha": "3383334ae2d443457af080e4f611e94c26cf12a6",
+   "sha": "35b223035dc0f99287838ed3d51f9ac373877ffe",
    "branch": "main",
    "score": 45,
    "lines": 23,
@@ -2262,15 +2320,35 @@
     "fewer than four commands listed",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "papers-we-love/papers-we-love",
+   "stars": 112581,
+   "description": "Papers from the computer science community to read and discuss.",
+   "sha": "d72bb9fe1f3336db963e2b3ddb4184e81f342687",
+   "branch": "main",
+   "score": 45,
+   "lines": 58,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "axios/axios",
-   "stars": 109394,
+   "stars": 109514,
    "description": "Promise based HTTP client for the browser and node.js",
-   "sha": "26fd9fd43a0c8690341a4254abcd60649c27e9c2",
+   "sha": "ff6f62894640782779f6aeefdc752f02acbed3b4",
    "branch": "v1.x",
    "score": 45,
    "lines": 129,
@@ -2280,13 +2358,14 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "iluwatar/java-design-patterns",
-   "stars": 94909,
+   "stars": 94990,
    "description": "Design patterns implemented in Java",
    "sha": "4cabb204f240240bea319605a5ffa46ded728001",
    "branch": "master",
@@ -2298,15 +2377,16 @@
     "fewer than four commands listed",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "storybookjs/storybook",
-   "stars": 91947,
+   "stars": 92014,
    "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
-   "sha": "d366992e94c789bf564faf7daee692283e7e0a6e",
+   "sha": "3318858d4a520e188c6eb4e3b54158c04cc05ed8",
    "branch": "next",
    "score": 45,
    "lines": 51,
@@ -2316,15 +2396,16 @@
     "fewer than four commands listed",
     "no testing instructions",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "hugohe3/ppt-master",
-   "stars": 84624,
+   "stars": 85976,
    "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and table",
-   "sha": "ed319aafd559e41cf7980ef70ab84ec24f68c059",
+   "sha": "54e7cf09fe9ce31d82360ab84c9e54a20865c460",
    "branch": "main",
    "score": 45,
    "lines": 28,
@@ -2334,13 +2415,14 @@
     "fewer than four commands listed",
     "no testing instructions",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "abi/screenshot-to-code",
-   "stars": 81789,
+   "stars": 81879,
    "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
    "sha": "f2e5bbdd1dd5d93c259548d9bccf54e2a5f06a30",
    "branch": "main",
@@ -2352,15 +2434,16 @@
     "fewer than four commands listed",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "openai/openai-cookbook",
-   "stars": 78053,
+   "stars": 78605,
    "description": "Examples and guides for using the OpenAI API",
-   "sha": "70ddb44b10ae224e8ae03e4c8a046c41957a7462",
+   "sha": "e072c7cf5ba84d0a63ca509ecb797e194715c4e9",
    "branch": "main",
    "score": 45,
    "lines": 50,
@@ -2370,13 +2453,14 @@
     "fewer than four commands listed",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "nektos/act",
-   "stars": 72930,
+   "stars": 72982,
    "description": "Run your GitHub Actions locally \ud83d\ude80",
    "sha": "9ae6f10002ba61c3af7112d2a2df1458e22d872a",
    "branch": "main",
@@ -2388,125 +2472,16 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "concord-net/FlClash",
-   "stars": 69387,
+   "stars": 71918,
    "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
-   "sha": "3a209900f81149df978c3daa5052bc05b38975d1",
-   "branch": "main",
-   "score": 45,
-   "lines": 65,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": [
-    "line 50: `prism_ui/lib/shape.dart` was not found in the repo"
-   ]
-  },
-  {
-   "repo": "HKUDS/DeepTutor",
-   "stars": 67431,
-   "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
-   "sha": "1961fbe95a16f03c9e0b79834c4b9344454e42a0",
-   "branch": "main",
-   "score": 45,
-   "lines": 190,
-   "symlink_to": null,
-   "missing": [
-    "no testing instructions",
-    "fewer than two explicit never/do-not rules",
-    "no done/verify/validation section",
-    "no scope line or scope heading",
-    "long: 190 lines (over 180 misses the length points)"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "webpack/webpack",
-   "stars": 66024,
-   "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the applicati",
-   "sha": "cc328b4d454f3cb1af2aa9c7e66089fd550fbc1f",
-   "branch": "main",
-   "score": 45,
-   "lines": 343,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no scope line or scope heading",
-    "too long: 343 lines (agents will skim or truncate it)"
-   ],
-   "stale": null
-  },
-  {
-   "repo": "scrapy/scrapy",
-   "stars": 65889,
-   "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
-   "sha": "d890731bd74d2da560df5d1e77e7004400fc1e82",
-   "branch": "master",
-   "score": 45,
-   "lines": 99,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "ghostty-org/ghostty",
-   "stars": 65245,
-   "description": "\ud83d\udc7b Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-   "sha": "c390e717dcda5a6ea85895c5bb3de9b768de85f2",
-   "branch": "main",
-   "score": 45,
-   "lines": 40,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "makeplane/plane",
-   "stars": 64230,
-   "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs,",
-   "sha": "af01bf06263484716ebf021602f069062dee184d",
-   "branch": "preview",
-   "score": 45,
-   "lines": 67,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "spring-projects/spring-framework",
-   "stars": 60358,
-   "description": "Spring Framework",
-   "sha": "0f5917c1f22796e71dfaba6b81f2afd563e2c64c",
+   "sha": "d488ab617865816df06690b39a98f5a14c9b7f46",
    "branch": "main",
    "score": 45,
    "lines": 72,
@@ -2516,33 +2491,133 @@
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": [
+    "line 56: `plugins/prism_ui/lib/shape.dart` was not found in the repo",
+    "line 65: `concord/rust-toolchain.toml` was not found in the repo"
+   ]
+  },
+  {
+   "repo": "HKUDS/DeepTutor",
+   "stars": 68518,
+   "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
+   "sha": "37d9d984683e014a17c01751baf391dbe2933eec",
+   "branch": "main",
+   "score": 45,
+   "lines": 190,
+   "symlink_to": null,
+   "missing": [
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "long: 190 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
-   "repo": "TryGhost/Ghost",
-   "stars": 56040,
-   "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
-   "sha": "a6db6c8e0896437fcb8dc6e1299637f576939a09",
+   "repo": "webpack/webpack",
+   "stars": 66013,
+   "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the applicati",
+   "sha": "c9ec206948865d153fe3ce47c9fcfabe3105e130",
    "branch": "main",
    "score": 45,
-   "lines": 118,
+   "lines": 355,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no scope line or scope heading",
+    "too long: 355 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": null
+  },
+  {
+   "repo": "scrapy/scrapy",
+   "stars": 65964,
+   "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
+   "sha": "585bfeca02fe6a089d431439958ff8b7c7ac610c",
+   "branch": "master",
+   "score": 45,
+   "lines": 99,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "ghostty-org/ghostty",
+   "stars": 65357,
+   "description": "\ud83d\udc7b Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
+   "sha": "5123a918e0fcac363bbeeb8fbb906a72eaa7a6d8",
+   "branch": "main",
+   "score": 45,
+   "lines": 40,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "makeplane/plane",
+   "stars": 64478,
+   "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs,",
+   "sha": "ef7e45f82c3112b301bf57e22b749607ba9196dd",
+   "branch": "preview",
+   "score": 45,
+   "lines": 67,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "spring-projects/spring-framework",
+   "stars": 60363,
+   "description": "Spring Framework",
+   "sha": "fd5db19a18adc89b37b1c0be89d0167698660b5b",
+   "branch": "main",
+   "score": 45,
+   "lines": 72,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "angular/angular",
-   "stars": 101555,
+   "stars": 101612,
    "description": "Deliver web apps with confidence \ud83d\ude80",
-   "sha": "7364b427d6f29441a0e62ff4756051b97636a210",
+   "sha": "ae3ba1570b77ecde842cba82328b52274db0a197",
    "branch": "main",
    "score": 40,
    "lines": 41,
@@ -2553,15 +2628,16 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "vague rule: \"best practices\" (line 21)"
+    "vague rule: \"best practices\" (line 21)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "headroomlabs-ai/headroom",
-   "stars": 82072,
+   "stars": 82410,
    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JS",
-   "sha": "05dbaa127d21d807e4ae0890dcc88bdfb946a630",
+   "sha": "33b1fbfd908631b030f1267ac5aa5b04977f6bd5",
    "branch": "main",
    "score": 40,
    "lines": 41,
@@ -2571,15 +2647,16 @@
     "no testing instructions",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "meta/docusaurus",
-   "stars": 66906,
+   "stars": 66970,
    "description": "Easy to maintain open source documentation websites.",
-   "sha": "b8aafafdb7e5fc621926b8f409c928a2931af89b",
+   "sha": "4d1c82ae4c1acf012b0743f6bc0d3224f2c51d2a",
    "branch": "main",
    "score": 40,
    "lines": 197,
@@ -2590,15 +2667,16 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "long: 197 lines (over 180 misses the length points)"
+    "long: 197 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "Gathin23/cleanyourtv",
-   "stars": 64787,
+   "stars": 65759,
    "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-   "sha": "30b33f18004ff56db85a6c015cdfa75e6cf711fd",
+   "sha": "2dddc26058c59f5b308a4064d20b17be1346b105",
    "branch": "main",
    "score": 40,
    "lines": 186,
@@ -2609,32 +2687,14 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "long: 186 lines (over 180 misses the length points)"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "n8n-io/n8n",
-   "stars": 214145,
-   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ",
-   "sha": "b8ff973a875211ae94221516877afbe91aff97e3",
-   "branch": "master",
-   "score": 35,
-   "lines": 21,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "long: 186 lines (over 180 misses the length points)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "DietrichGebert/ponytail",
-   "stars": 213070,
+   "stars": 217469,
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
    "branch": "main",
@@ -2647,18 +2707,19 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
-   "repo": "thedotmack/claude-mem",
-   "stars": 122907,
-   "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and inject",
-   "sha": "68927ba2ebfc1053f7930629a8a1b34b72b187fe",
-   "branch": "main",
+   "repo": "n8n-io/n8n",
+   "stars": 214825,
+   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ",
+   "sha": "4cff5e8498d16a94d7093ad4779e8a95c2ef3d4a",
+   "branch": "master",
    "score": 35,
-   "lines": 39,
+   "lines": 28,
    "symlink_to": null,
    "missing": [
     "no heading saying what this repo is",
@@ -2666,34 +2727,36 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
-   "repo": "rust-lang/rust",
-   "stars": 122682,
-   "description": "Empowering everyone to build reliable and efficient software.",
-   "sha": "302d110fc42b0fea59a6282c00584462f2d7d541",
+   "repo": "thedotmack/claude-mem",
+   "stars": 123662,
+   "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and inject",
+   "sha": "a52101a9ebc791310902c9b066b2e26248da4918",
    "branch": "main",
    "score": 35,
-   "lines": 278,
+   "lines": 48,
    "symlink_to": null,
    "missing": [
+    "no heading saying what this repo is",
     "no fenced block with commands",
     "fewer than four commands listed",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "too long: 278 lines (agents will skim or truncate it)"
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
-   "stale": null
+   "stale": []
   },
   {
    "repo": "immich-app/immich",
-   "stars": 121435,
+   "stars": 123325,
    "description": "High performance self-hosted photo and video management solution.",
-   "sha": "b7f4c807a1bd94d3569484bc5a6d0265df8631b0",
+   "sha": "8e015820abe48ffabb04109da737ae049a4ddd1c",
    "branch": "main",
    "score": 35,
    "lines": 21,
@@ -2704,15 +2767,36 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
+   "repo": "rust-lang/rust",
+   "stars": 121920,
+   "description": "Empowering everyone to build reliable and efficient software.",
+   "sha": "361f5fbf3dfb9e552d9871f22b6633d0bdbcde50",
+   "branch": "main",
+   "score": 35,
+   "lines": 278,
+   "symlink_to": null,
+   "missing": [
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "too long: 278 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": null
+  },
+  {
    "repo": "ant-design/ant-design",
-   "stars": 100587,
+   "stars": 100679,
    "description": "An enterprise-class UI design language and React UI library",
-   "sha": "faa7d54054edd75a51cc3038871c3e54701a8ef0",
+   "sha": "36c34aba6e36b05581d47836d8ef3ba2d36f20e4",
    "branch": "master",
    "score": 35,
    "lines": 298,
@@ -2722,7 +2806,8 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 298 lines (agents will skim or truncate it)"
+    "too long: 298 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 51: `.dumi/hooks/useLocale` was not found in the repo",
@@ -2731,9 +2816,9 @@
   },
   {
    "repo": "astral-sh/uv",
-   "stars": 93293,
+   "stars": 93568,
    "description": "An extremely fast Python package and project manager, written in Rust.",
-   "sha": "4f534b810d38a466d065f7e99b8931ed9e66c30e",
+   "sha": "cb34a65a28e3f44e3fc2f2f4df026345965c654e",
    "branch": "main",
    "score": 35,
    "lines": 55,
@@ -2744,15 +2829,16 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "gohugoio/hugo",
-   "stars": 90722,
+   "stars": 90796,
    "description": "The world\u2019s fastest framework for building websites.",
-   "sha": "2e8494f12b74cc8201807a00e6273aec00972f08",
+   "sha": "883e6a2e7da82b8f08fb3d6ac0f5604329c0e1bc",
    "branch": "master",
    "score": 35,
    "lines": 26,
@@ -2763,7 +2849,8 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": [
     "line 15: `layouts/_default/single.html` was not found in the repo",
@@ -2772,9 +2859,9 @@
   },
   {
    "repo": "python/cpython",
-   "stars": 77947,
+   "stars": 76896,
    "description": "The Python programming language",
-   "sha": "0446d208f301395a8dae1a2734029d874024eda9",
+   "sha": "bb5dc89854e9a31360b07594a0b23541cb5ef2b2",
    "branch": "main",
    "score": 35,
    "lines": 29,
@@ -2785,15 +2872,36 @@
     "no testing instructions",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "boykopovar/AnyPS5",
+   "stars": 63991,
+   "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+   "sha": "f8eb50667e39522b51ac691f8b6c197f1998167a",
+   "branch": "main",
+   "score": 35,
+   "lines": 29,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "go-gitea/gitea",
-   "stars": 59632,
+   "stars": 59734,
    "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration,",
-   "sha": "3a5634350e41b24abd74551521a4fb3a6a15bf4e",
+   "sha": "150902dd2ce4cd0d001818cf7af0585920cf9032",
    "branch": "main",
    "score": 35,
    "lines": 27,
@@ -2804,15 +2912,16 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "Comfy-Org/ComfyUI",
-   "stars": 151319,
+   "stars": 152274,
    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the w",
-   "sha": "e397b0e0dc042f392df32aa03f6ae94638980bd2",
+   "sha": "7a2fcaf028d3cd1a87e91d1d3832c3704b762ed5",
    "branch": "master",
    "score": 30,
    "lines": 404,
@@ -2823,7 +2932,8 @@
     "fewer than four commands listed",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 404 lines (agents will skim or truncate it)"
+    "too long: 404 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
@@ -2831,7 +2941,7 @@
    "repo": "fatedier/frp",
    "stars": 111225,
    "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
-   "sha": "435405bc61c4c5b816a14c012a38ddc56537f3b7",
+   "sha": "a1eb0ee0b006795f1e616363b43ed15d8748c58c",
    "branch": "dev",
    "score": 30,
    "lines": 39,
@@ -2842,15 +2952,16 @@
     "fewer than four commands listed",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "microsoft/terminal",
-   "stars": 105658,
+   "stars": 105708,
    "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
-   "sha": "669b3e3ce1aaf0bfe5ae2a96f4fd1ea693e6b21d",
+   "sha": "296816d52f92b1180df5502ecffc8d14a0d61a91",
    "branch": "main",
    "score": 30,
    "lines": 39,
@@ -2861,15 +2972,16 @@
     "no testing instructions",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "louislam/uptime-kuma",
-   "stars": 95549,
+   "stars": 95768,
    "description": "A fancy self-hosted monitoring tool",
-   "sha": "43ee942d84296e34a64399821987b7abe77d9356",
+   "sha": "40e3957cdcfda5ae4e32750d8f723bfa664123d3",
    "branch": "master",
    "score": 30,
    "lines": 70,
@@ -2880,34 +2992,16 @@
     "fewer than four commands listed",
     "no testing instructions",
     "no done/verify/validation section",
-    "no scope line or scope heading"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "spring-projects/spring-boot",
-   "stars": 81915,
-   "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
-   "sha": "cdbfc33cddc8d1809f6b8c343ce824c30aa5cb10",
-   "branch": "main",
-   "score": 30,
-   "lines": 53,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no testing instructions",
-    "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "blader/humanizer",
-   "stars": 80675,
+   "stars": 83067,
    "description": "Agent skill that removes signs of AI-generated writing from text",
-   "sha": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
+   "sha": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
    "branch": "main",
    "score": 30,
    "lines": 56,
@@ -2918,13 +3012,54 @@
     "fewer than four commands listed",
     "no testing instructions",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "spring-projects/spring-boot",
+   "stars": 82023,
+   "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
+   "sha": "6079c87c2c96827b02f10fcb065fad51ba7205d3",
+   "branch": "main",
+   "score": 30,
+   "lines": 53,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "stars": 68045,
+   "description": "dsh-go \u2014 DeepSeek Harness \u88c5\u8fdb\u53e3\u888b\uff1a\u624b\u673a\u672c\u673a\u8fd0\u884c\uff0c\u4e5f\u80fd\u9065\u63a7\u4f60\u7684\u7535\u8111\u3002",
+   "sha": "9e3c1e2ef990824d5272cf49e04a2ae84faefa9b",
+   "branch": "main",
+   "score": 30,
+   "lines": 42,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ggml-org/whisper.cpp",
-   "stars": 56188,
+   "stars": 56310,
    "description": "Port of OpenAI's Whisper model in C/C++",
    "sha": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
    "branch": "master",
@@ -2937,15 +3072,16 @@
     "no testing instructions",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ollama/ollama",
-   "stars": 190234,
+   "stars": 190921,
    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "sha": "b02e68f02fdd82ac8ec696137a16f712d5a73454",
+   "sha": "660a5de9ac871df5414594320a133d21b101f6d6",
    "branch": "main",
    "score": 25,
    "lines": 21,
@@ -2956,15 +3092,16 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "laravel/laravel",
-   "stars": 85442,
+   "stars": 85555,
    "description": "Laravel is a web application framework with expressive, elegant syntax. We\u2019ve already laid the foundation for your next big idea \u2014 freeing y",
-   "sha": "9a374465724e2e6d2d6c93ed4a607748dedafc89",
+   "sha": "238e7861b16b8ee97a20488fc239e4c614e2793e",
    "branch": "13.x",
    "score": 25,
    "lines": 47,
@@ -2975,15 +3112,16 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "BerriAI/litellm",
-   "stars": 65110,
+   "stars": 65433,
    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l",
-   "sha": "b6c9b1e24757174856f43f2796cdc29e70ffab0b",
+   "sha": "18414b517f4a120286cfdb5699a80882031db6ab",
    "branch": "main",
    "score": 25,
    "lines": 154,
@@ -2996,15 +3134,16 @@
     "fewer than three level-2 headings",
     "no scope line or scope heading",
     "vague rule: \"high quality\" (line 10)",
-    "vague rule: \"best practices\" (line 82)"
+    "vague rule: \"best practices\" (line 82)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "mattpocock/skills",
-   "stars": 347079,
+   "stars": 354213,
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-   "sha": "665a2d04a818b88e57e5f535f958794134857c25",
+   "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
    "branch": "main",
    "score": 20,
    "lines": 33,
@@ -3016,15 +3155,16 @@
     "no testing instructions",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "vinta/awesome-python",
-   "stars": 340104,
+   "stars": 341432,
    "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-   "sha": "f2af461e0d43c89e5999f8c9c4fc3671fe8b0f90",
+   "sha": "88d23107dff867173667f8073613d7345b99f07a",
    "branch": "master",
    "score": 20,
    "lines": 20,
@@ -3036,15 +3176,16 @@
     "no testing instructions",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "firecrawl/firecrawl",
-   "stars": 220349,
+   "stars": 222509,
    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of",
-   "sha": "3f2a2b64f582cdd7c313852d9594f13194ffe2de",
+   "sha": "9d4422dcd4fd8894a565bffa9d9dfecc3dff73c0",
    "branch": "main",
    "score": 20,
    "lines": 19,
@@ -3056,15 +3197,37 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 19 lines, too little for an agent to act on"
+    "very thin: 19 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "clash-verge-rev/clash-verge-rev",
+   "stars": 166388,
+   "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+   "sha": "b22195febea873c248714e1fd244b6449d713c73",
+   "branch": "dev",
+   "score": 20,
+   "lines": 41,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "opencv/opencv",
-   "stars": 92049,
+   "stars": 92123,
    "description": "Open Source Computer Vision Library",
-   "sha": "96c6e045db12e19df5d92cac33de7bee18a17667",
+   "sha": "09e7a0e826dcb6d42f0330dda56091a6e3a38195",
    "branch": "5.x",
    "score": 20,
    "lines": 35,
@@ -3076,13 +3239,14 @@
     "no testing instructions",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "opendatalab/MinerU",
-   "stars": 85197,
+   "stars": 85500,
    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "sha": "b9dce50fb3e5abd057003d83032cc7728e776df7",
    "branch": "master",
@@ -3095,35 +3259,16 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "no scope line or scope heading",
-    "too long: 239 lines (agents will skim or truncate it)"
-   ],
-   "stale": []
-  },
-  {
-   "repo": "boykopovar/AnyPS5",
-   "stars": 63928,
-   "description": "Tool for automatic PS5 executables porting to Linux and Windows",
-   "sha": "29a25f914149b7c06b0aad9255d13c313c110e93",
-   "branch": "main",
-   "score": 20,
-   "lines": 16,
-   "symlink_to": null,
-   "missing": [
-    "no heading saying what this repo is",
-    "no fenced block with commands",
-    "fewer than four commands listed",
-    "no done/verify/validation section",
-    "fewer than three level-2 headings",
-    "no scope line or scope heading",
-    "very thin: 16 lines, too little for an agent to act on"
+    "too long: 239 lines (agents will skim or truncate it)",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "meilisearch/meilisearch",
-   "stars": 60215,
+   "stars": 60276,
    "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
-   "sha": "2044d3f2cd3844e0375c0b0e8ca34ae16c5b0092",
+   "sha": "39c216961cd83b8f4e29272c3a4455d6db32ae7f",
    "branch": "main",
    "score": 20,
    "lines": 31,
@@ -3135,15 +3280,16 @@
     "no testing instructions",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "scikit-learn/scikit-learn",
-   "stars": 68509,
+   "stars": 68633,
    "description": "scikit-learn: machine learning in Python",
-   "sha": "2bd2297bd3b211633ebdb77ff5e01163ef3f4e6f",
+   "sha": "3426b1c6a974eff135d8a36291f96203fad0a4db",
    "branch": "main",
    "score": 15,
    "lines": 28,
@@ -3155,15 +3301,16 @@
     "no testing instructions",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "topjohnwu/Magisk",
-   "stars": 64783,
+   "stars": 64982,
    "description": "The Magic Mask for Android",
-   "sha": "5ac1a11142c4211d371b08edf2a60d67650d0adc",
+   "sha": "abfc69364d5b8b9ea39c4cd2f0b3e13c534bc3d6",
    "branch": "master",
    "score": 15,
    "lines": 25,
@@ -3175,15 +3322,16 @@
     "no testing instructions",
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "torvalds/linux",
-   "stars": 257958,
+   "stars": 257441,
    "description": "Linux kernel source tree",
-   "sha": "741be8d29b7ed4f9410ff8e70589e93b816f150a",
+   "sha": "64d0b2eb8742862beb59c400a33fafcf924f1165",
    "branch": "master",
    "score": 5,
    "lines": 168,
@@ -3196,15 +3344,16 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": null
   },
   {
    "repo": "microsoft/vscode",
-   "stars": 195590,
+   "stars": 194621,
    "description": "Visual Studio Code",
-   "sha": "2c904cd7119bb37fc72594287a859d307ca03706",
+   "sha": "e07c493374d7c26cf0e095e12977033f81c11469",
    "branch": "main",
    "score": 5,
    "lines": 7,
@@ -3217,15 +3366,38 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 7 lines, too little for an agent to act on"
+    "very thin: 7 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "Snailclimb/JavaGuide",
+   "stars": 159933,
+   "description": "\u540e\u7aef+AI \u5168\u6808\u9762\u8bd5\u6307\u5357\uff0c\u8986\u76d6Java\u3001Go\u3001\u8ba1\u7b97\u673a\u57fa\u7840\u3001\u6570\u636e\u5e93\u3001\u5206\u5e03\u5f0f\u3001\u9ad8\u5e76\u53d1\u3001\u7cfb\u7edf\u8bbe\u8ba1\u3001 AI \u5e94\u7528\u5f00\u53d1\u548c AI \u7f16\u7a0b\u3002",
+   "sha": "6e958c53bcfbc4cda42a93ae1b6a73aa70456d4e",
+   "branch": "main",
+   "score": 5,
+   "lines": 28,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "fewer than two explicit never/do-not rules",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "excalidraw/excalidraw",
-   "stars": 137416,
+   "stars": 137763,
    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-   "sha": "3eeb6026bc7f25884491fbadc1941aaffe0ed104",
+   "sha": "9743fa54f920249a594305c9306e8204b6dbeaf7",
    "branch": "master",
    "score": 5,
    "lines": 20,
@@ -3238,15 +3410,16 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "neovim/neovim",
-   "stars": 104364,
+   "stars": 104508,
    "description": "Vim-fork focused on extensibility and usability",
-   "sha": "f6ee388daee1c62c023de6107b1886764b5942e4",
+   "sha": "6a667ad731be85c0b50c25caa56aa787551c57cb",
    "branch": "master",
    "score": 5,
    "lines": 7,
@@ -3259,15 +3432,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 7 lines, too little for an agent to act on"
+    "very thin: 7 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "cathrynlavery/diagram-design",
-   "stars": 82093,
+   "stars": 83313,
    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML",
-   "sha": "649625125295c9befca4151a6c06838d2f735fd4",
+   "sha": "95425ddeaa260935288e498ac36f1a8a7cbd90e6",
    "branch": "main",
    "score": 5,
    "lines": 24,
@@ -3280,15 +3454,38 @@
     "fewer than two explicit never/do-not rules",
     "no done/verify/validation section",
     "fewer than three level-2 headings",
-    "no scope line or scope heading"
+    "no scope line or scope heading",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
+   ],
+   "stale": []
+  },
+  {
+   "repo": "laurent22/joplin",
+   "stars": 57740,
+   "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+   "sha": "725a3d1d9a38597e1a86339cde99613920fdc84d",
+   "branch": "dev",
+   "score": 5,
+   "lines": 13,
+   "symlink_to": null,
+   "missing": [
+    "no heading saying what this repo is",
+    "no fenced block with commands",
+    "fewer than four commands listed",
+    "no testing instructions",
+    "no done/verify/validation section",
+    "fewer than three level-2 headings",
+    "no scope line or scope heading",
+    "very thin: 13 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "langgenius/dify",
-   "stars": 163059,
+   "stars": 163446,
    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho",
-   "sha": "e3f7da09e621a7a526a4adecba8cc9a2124b783d",
+   "sha": "60201186d57a9fbcca54e89fec8d776940ab4ad8",
    "branch": "main",
    "score": 0,
    "lines": 19,
@@ -3302,15 +3499,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 19 lines, too little for an agent to act on"
+    "very thin: 19 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "Graphify-Labs/graphify",
-   "stars": 160902,
+   "stars": 163392,
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Curso",
-   "sha": "27692ddcecec0e183315329e8f418a7c1ff62244",
+   "sha": "2229fd5871a460d383406b889fe3ba1f7108a418",
    "branch": "v8",
    "score": 0,
    "lines": 8,
@@ -3324,15 +3522,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 8 lines, too little for an agent to act on"
+    "very thin: 8 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ripienaar/free-for-dev",
-   "stars": 145557,
+   "stars": 146203,
    "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-   "sha": "8a48cafae538f9c027381f5763f5fd1981f849a5",
+   "sha": "204552e086c97be2e1a33b85a814f163b7845e68",
    "branch": "master",
    "score": 0,
    "lines": 9,
@@ -3346,15 +3545,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 9 lines, too little for an agent to act on"
+    "very thin: 9 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "heygen-com/hyperframes",
-   "stars": 103728,
+   "stars": 111296,
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM",
-   "sha": "e0a4b0c22b87814ccaff510751074a779c33cd75",
+   "sha": "b9c201737a7bb17cbef37eb00f79937ab266fee3",
    "branch": "main",
    "score": 0,
    "lines": 7,
@@ -3368,15 +3568,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 7 lines, too little for an agent to act on"
+    "very thin: 7 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "OpenMontageInc/OpenMontage",
-   "stars": 87595,
-   "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge f",
-   "sha": "f0daa67bde51d5b018c095a0ebb175379cf3cc15",
+   "stars": 90111,
+   "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete",
+   "sha": "4daa0566053be270ee6109dee0b0c940bcce7301",
    "branch": "main",
    "score": 0,
    "lines": 9,
@@ -3390,15 +3591,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 9 lines, too little for an agent to act on"
+    "very thin: 9 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "eternity4719/HowToLiveBetter",
-   "stars": 79238,
+   "stars": 79798,
    "description": "\u9ad8\u6027\u4ef7\u6bd4\u4eba\u751f\u6307\u5357: \u957f\u5bff\u9632\u75c5\u3001\u6025\u6551\u3001\u7701\u94b1\u7406\u8d22\u3001\u6cd5\u5f8b\u7ea2\u7ebf\u3001\u5931\u4e1a\u4e0e\u5de5\u4f24\u3001\u533b\u4fdd\u793e\u4fdd\u3001\u604b\u7231\u5a5a\u80b2\u3001\u6000\u5b55\u80b2\u513f\u3001\u521b\u4e1a\u4e0e\u505a\u5e73\u53f0\u5408\u89c4\u3001\u51fa\u56fd\u4e0e\u6280\u80fd\u3002\u6bcf\u6761\u5199\u660e\u6210\u672c\u3001\u6536\u76ca\u3001\u8bc1\u636e\u7b49\u7ea7\u548c\u539f\u59cb\u51fa\u5904\uff0c\u53ea\u5f15\u671f\u520a\u8bba\u6587\u4e0e\u5b98\u65b9\u6587\u4ef6\u3002",
-   "sha": "2e42ee1ff7cc41a76794dea07e78f6efb6226cc4",
+   "sha": "c19aac97cb9c62febafe869342fe123722e667b0",
    "branch": "main",
    "score": 0,
    "lines": 6,
@@ -3412,15 +3614,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 6 lines, too little for an agent to act on"
+    "very thin: 6 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "Fission-AI/OpenSpec",
-   "stars": 77076,
+   "stars": 77515,
    "description": "Spec-driven development (SDD) for AI coding assistants.",
-   "sha": "f0c26a9584064f615d520e5589d070adaaaafc78",
+   "sha": "b63cc4fb9a9c57b3685d2189113107eefca8ffcb",
    "branch": "main",
    "score": 0,
    "lines": 0,
@@ -3434,15 +3637,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 0 lines, too little for an agent to act on"
+    "very thin: 0 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "ai-job-search-dev/ai-job-search",
-   "stars": 75953,
+   "stars": 76711,
    "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover lett",
-   "sha": "dcab18872bcddce5147ccfa95cdc9b14be95b051",
+   "sha": "54c0e22350adba0f9a3638ebcc398650903d7258",
    "branch": "master",
    "score": 0,
    "lines": 19,
@@ -3456,15 +3660,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 19 lines, too little for an agent to act on"
+    "very thin: 19 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "hindsightai/hindsight",
-   "stars": 73190,
+   "stars": 75537,
    "description": "Hindsight: Agent Memory That Learns",
-   "sha": "49085270bc55a0170b03d5a01460766e7ec16bbf",
+   "sha": "924e61eedfd0086c6031fd62fbd7c25cdfb15da4",
    "branch": "main",
    "score": 0,
    "lines": 3,
@@ -3478,15 +3683,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 3 lines, too little for an agent to act on"
+    "very thin: 3 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "moby/moby",
-   "stars": 72381,
+   "stars": 72431,
    "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
-   "sha": "30f94a5c7fc70fcffdcd9fa6db6095adc72b334f",
+   "sha": "a59bf47e8f118800c6bb0b71b5e7872f64f5da6b",
    "branch": "master",
    "score": 0,
    "lines": 12,
@@ -3500,15 +3706,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 12 lines, too little for an agent to act on"
+    "very thin: 12 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "nuxt/nuxt",
-   "stars": 61138,
+   "stars": 61142,
    "description": "The full-stack Vue framework.",
-   "sha": "6a5746121ca6ef8c5cf9c1f6e98558d0621c22d0",
+   "sha": "4d13846b5a167942aa7bb630961fb12950cc2689",
    "branch": "main",
    "score": 0,
    "lines": 11,
@@ -3522,15 +3729,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 11 lines, too little for an agent to act on"
+    "very thin: 11 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "agalwood/Motrix",
-   "stars": 59647,
+   "stars": 59918,
    "description": "A full-featured download manager.",
-   "sha": "2131cfae68b645e22af59c96ad1fb96c32e5dee5",
+   "sha": "df815ca0056ade28dd255c25b4c8f356dd50df95",
    "branch": "main",
    "score": 0,
    "lines": 18,
@@ -3544,15 +3752,16 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 18 lines, too little for an agent to act on"
+    "very thin: 18 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   },
   {
    "repo": "WerWolv/ImHex",
-   "stars": 56318,
+   "stars": 56400,
    "description": "\ud83d\udd0d A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
-   "sha": "e58bb51bac498f01e7594b009ed7c23734165f7e",
+   "sha": "d07e366506766f095d0313b354ee2645e8c9dd53",
    "branch": "master",
    "score": 0,
    "lines": 7,
@@ -3566,7 +3775,8 @@
     "no done/verify/validation section",
     "fewer than three level-2 headings",
     "no scope line or scope heading",
-    "very thin: 7 lines, too little for an agent to act on"
+    "very thin: 7 lines, too little for an agent to act on",
+    "no `## Code Review Rules` section (optional; Codex code review reads it)"
    ],
    "stale": []
   }
