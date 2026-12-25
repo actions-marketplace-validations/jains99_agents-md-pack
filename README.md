@@ -57,6 +57,7 @@ Then edit two things: your package manager and your test command. Everything els
 | `python-library` | Python library, uv, pytest, ruff, mypy, nox | Public API is frozen without a deprecation, no runtime dependencies, doctested examples |
 | `typescript-library` | TypeScript npm package, pnpm, tsup, Vitest, changesets | Named exports only, ESM and CJS types checked, no hand version bumps |
 | `spring-boot-service` | Spring Boot 3, Java 21, Gradle, JPA, Flyway, Testcontainers | Append-only migrations, DTOs not entities, real Postgres in integration tests |
+| `dotnet` | ASP.NET Core, .NET 10, EF Core, PostgreSQL, xUnit, Testcontainers | DTOs not entities, append-only migrations, real Postgres in integration tests |
 
 Each file is 50-90 lines. Long enough to be useful, short enough that an agent actually follows it.
 
